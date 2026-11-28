@@ -406,13 +406,40 @@
       "file": "eedb168b7f98e657ad7ecb7c7aff55988fe33010caa0fc416e1b1ef50c2dc831.json"
     },
     {
-      "id": "7979f909d6c6f1a08f06b20171f3eecbac6388d165b07b39fa14dcc76221d64d",
-      "uid": "426828.e8cQ2aVIJRVhoB+GVT5590ZqjR7ToWYke6a6mY24TQk=",
+      "id": "aca6c3595bcdc53277f1f569173cc340c10398ca3b031f35e5218873d6af5511",
+      "uid": "428479.,DvJKBxcAuS4PMK0ciF,60sIHutP+I2126EnIaw1+Xg=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
       "subject": "Today's Wall Street Journal Print Edition",
-      "date": "Sat, 21 Nov 2026 19:09:46 +1100",
-      "is_read": true,
-      "file": "7979f909d6c6f1a08f06b20171f3eecbac6388d165b07b39fa14dcc76221d64d.json"
+      "date": "Sat, 28 Nov 2026 19:09:46 +1100",
+      "is_read": false,
+      "file": "aca6c3595bcdc53277f1f569173cc340c10398ca3b031f35e5218873d6af5511.json"
+    },
+    {
+      "id": "9d60a2abc46d229be429aa149b602dc9d4828307d213b617c41335467f40b23a",
+      "uid": "428517.MozOAreEBn7T7,FzxW8tkjZifhgOmcv2Cc6vqh6xrak=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🦾 Axios AM: AI tackles the impossible",
+      "date": "Sat, 28 Nov 2026 08:39:58 -0500",
+      "is_read": false,
+      "file": "9d60a2abc46d229be429aa149b602dc9d4828307d213b617c41335467f40b23a.json"
+    },
+    {
+      "id": "df578bf7bfdeac11031c58a9fa4ee54b6d7ed9e864870ff46528357049de73ef",
+      "uid": "428513.fumG43+zSMv9KCdl3oonOjaVtlK69POlwjq9ogZ1gVQ=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: The $450 Billion Rush Into Stocks",
+      "date": "Sat, 28 Nov 2026 07:16:22 -0500",
+      "is_read": false,
+      "file": "df578bf7bfdeac11031c58a9fa4ee54b6d7ed9e864870ff46528357049de73ef.json"
+    },
+    {
+      "id": "d541cb5a7666ac4b1e9787a14618e7dd6228787dce0f44b5658d544c097fdaab",
+      "uid": "428509.XQ,DVOvDq6uJ6YMlUsDebi9fD2Rqwf1Fg1z2eWfTiL4=",
+      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
+      "subject": "What Moved Markets This Week",
+      "date": "Sat, 28 Nov 2026 06:56:44 -0500",
+      "is_read": false,
+      "file": "d541cb5a7666ac4b1e9787a14618e7dd6228787dce0f44b5658d544c097fdaab.json"
     },
     {
       "id": "b43a8d45b716744e2df3eb76455016e0e6926de7c915b5a3bd1620618f9096b7",
@@ -431,33 +458,6 @@
       "date": "Sat, 21 Nov 2026 11:59:17 -0500",
       "is_read": true,
       "file": "6e33a1e3f48813729ca0bc0e3bd0b7115adca21ecaaf84d96def53d21c259d41.json"
-    },
-    {
-      "id": "50a719b147cf3f74a59e4d37b434ece1143d13eae50b3cae96a46ffb47f09441",
-      "uid": "426874.BWXpYCOAS4A6w0oissaIPAxjkC2w6IyPn3GkwjqmMpM=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🌡️ Axios AM: AI fever breaks",
-      "date": "Sat, 21 Nov 2026 09:09:48 -0500",
-      "is_read": true,
-      "file": "50a719b147cf3f74a59e4d37b434ece1143d13eae50b3cae96a46ffb47f09441.json"
-    },
-    {
-      "id": "445b5280821a551232cb6eb653e6826aedf1c69f0e64736917faf5adce1fe7b5",
-      "uid": "426868.xYAK+Wfdbxc260l,1iqs5WsvwcShzso+JK+CsDlB1,0=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: Anthropic’s IPO Sparks a Blame Game",
-      "date": "Sat, 21 Nov 2026 07:18:17 -0500",
-      "is_read": true,
-      "file": "445b5280821a551232cb6eb653e6826aedf1c69f0e64736917faf5adce1fe7b5.json"
-    },
-    {
-      "id": "79cd86d10622a6bcbf92491fb0029b9ec8ab55c5fd88f3c268a9dab927c2f4d4",
-      "uid": "426865.R+uXZsU4O7LXScNNKsZ5L61hXHlvrkExVWISEylv3ys=",
-      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
-      "subject": "What Moved Markets This Week",
-      "date": "Sat, 21 Nov 2026 06:44:51 -0500",
-      "is_read": true,
-      "file": "79cd86d10622a6bcbf92491fb0029b9ec8ab55c5fd88f3c268a9dab927c2f4d4.json"
     },
     {
       "id": "5068101f3ff64beb4c5b16b43219d8ebc3d7b8a5a2f2b91f34e189e97a261301",
