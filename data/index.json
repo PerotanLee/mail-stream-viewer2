@@ -375,7 +375,7 @@
       "from_addr": "Alpha Picks <subscriptions@seekingalpha.com>",
       "subject": "New Alpha Pick drops soon—save $100",
       "date": "Sun, 29 Nov 2026 09:23:20 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "d754d084498ef9bdf6a8efd4a8dc4b9e12b500627d8d021d963384dcf19081b2.json"
     },
     {
