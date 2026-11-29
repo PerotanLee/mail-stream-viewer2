@@ -370,6 +370,42 @@
       "file": "7e12cad7df600b2f4f3c3fc8fbcf59eaee387bdbd89771e16e31435ffdb72949.json"
     },
     {
+      "id": "d754d084498ef9bdf6a8efd4a8dc4b9e12b500627d8d021d963384dcf19081b2",
+      "uid": "428642.VSXTpEqtoD,P8UqQn1kPPkB1rhpTggY6S5pULortKFw=",
+      "from_addr": "Alpha Picks <subscriptions@seekingalpha.com>",
+      "subject": "New Alpha Pick drops soon—save $100",
+      "date": "Sun, 29 Nov 2026 09:23:20 -0500",
+      "is_read": false,
+      "file": "d754d084498ef9bdf6a8efd4a8dc4b9e12b500627d8d021d963384dcf19081b2.json"
+    },
+    {
+      "id": "7cce2b57dafd2ae7f643ca71d60bdc60dcd13a4e3396bafedd2c62e7d3512b7c",
+      "uid": "428640.l3w2RJE2U1XpGUcaTnpEpD81eJQIuXUUrdX3XNNQK9E=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🗿 Axios AM: Cult of the founder",
+      "date": "Sun, 29 Nov 2026 08:50:37 -0500",
+      "is_read": false,
+      "file": "7cce2b57dafd2ae7f643ca71d60bdc60dcd13a4e3396bafedd2c62e7d3512b7c.json"
+    },
+    {
+      "id": "c9ba117f730f40851b2645da57db9abbdb64dd77a0eb7d84a8d05d7cd822e5bb",
+      "uid": "428639.sZKLy8+6a7y7zezZ6t,A,Y4wNXkskMTiJV+hhM7nwuM=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: The Mystery of Flight-School Planes Losing Power",
+      "date": "Sun, 29 Nov 2026 07:24:35 -0500",
+      "is_read": false,
+      "file": "c9ba117f730f40851b2645da57db9abbdb64dd77a0eb7d84a8d05d7cd822e5bb.json"
+    },
+    {
+      "id": "5bf628f25d91d39d83368f8a9fd2a34ee5741c3bba3631133a733cf48658a4ca",
+      "uid": "428635.5cjidsmsNGDdUFkwmdErBLyb,9NOYHiTxoNPPia+mY0=",
+      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
+      "subject": "Wall Street Week Ahead",
+      "date": "Sun, 29 Nov 2026 06:19:25 -0500",
+      "is_read": false,
+      "file": "5bf628f25d91d39d83368f8a9fd2a34ee5741c3bba3631133a733cf48658a4ca.json"
+    },
+    {
       "id": "413314b0419aca6fd84b30c6bb3982331eeea1caca99e580fe5993558eca1068",
       "uid": "427020.wYkRH4HKtd,27gk8K96va78AaBKmM3zs9Tzac2VslmE=",
       "from_addr": "Must Reads <account@seekingalpha.com>",
@@ -379,33 +415,6 @@
       "file": "413314b0419aca6fd84b30c6bb3982331eeea1caca99e580fe5993558eca1068.json"
     },
     {
-      "id": "ebdb3afb531f99e2da0791f90374ca533b108a6cb29541a0d0775f4086d35096",
-      "uid": "427005.9kRlljpgukr6xSPAyan0Ptcd3ULKw82yxXpoqZc9mVQ=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🧨 Axios AM: AI's 2027 reckoning",
-      "date": "Sun, 22 Nov 2026 08:50:26 -0500",
-      "is_read": true,
-      "file": "ebdb3afb531f99e2da0791f90374ca533b108a6cb29541a0d0775f4086d35096.json"
-    },
-    {
-      "id": "bf1f5dfe636ccd80dafe887679019747445d892c503001e5f7562f4db047be91",
-      "uid": "427003.m0P8CIRbPgXE0fVBlFv1HjnmLlrgD1KmmfluLaSkT4U=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: Kim Jong Un Isn't Returning Trump's Calls",
-      "date": "Sun, 22 Nov 2026 07:08:43 -0500",
-      "is_read": true,
-      "file": "bf1f5dfe636ccd80dafe887679019747445d892c503001e5f7562f4db047be91.json"
-    },
-    {
-      "id": "eedb168b7f98e657ad7ecb7c7aff55988fe33010caa0fc416e1b1ef50c2dc831",
-      "uid": "426997.sVdtwy9WkRyuovN64bO8jBQauvWkMR2Dj8j2PpNk5t8=",
-      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
-      "subject": "Wall Street Week Ahead",
-      "date": "Sun, 22 Nov 2026 06:28:33 -0500",
-      "is_read": true,
-      "file": "eedb168b7f98e657ad7ecb7c7aff55988fe33010caa0fc416e1b1ef50c2dc831.json"
-    },
-    {
       "id": "aca6c3595bcdc53277f1f569173cc340c10398ca3b031f35e5218873d6af5511",
       "uid": "428479.,DvJKBxcAuS4PMK0ciF,60sIHutP+I2126EnIaw1+Xg=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -413,6 +422,15 @@
       "date": "Sat, 28 Nov 2026 19:09:46 +1100",
       "is_read": true,
       "file": "aca6c3595bcdc53277f1f569173cc340c10398ca3b031f35e5218873d6af5511.json"
+    },
+    {
+      "id": "3165ea7901b6abf1b7e699d3f1c60801f0f5bdae20f433db8cb997a29b48b055",
+      "uid": "428530.cLsNkYj0BqsQskWfYztqYmwz7femWiowW7V77rDeGCw=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "The Next Decade Belongs To Boring Cash Flow",
+      "date": "Sat, 28 Nov 2026 16:06:37 -0500",
+      "is_read": false,
+      "file": "3165ea7901b6abf1b7e699d3f1c60801f0f5bdae20f433db8cb997a29b48b055.json"
     },
     {
       "id": "9d60a2abc46d229be429aa149b602dc9d4828307d213b617c41335467f40b23a",
@@ -440,15 +458,6 @@
       "date": "Sat, 28 Nov 2026 06:56:44 -0500",
       "is_read": false,
       "file": "d541cb5a7666ac4b1e9787a14618e7dd6228787dce0f44b5658d544c097fdaab.json"
-    },
-    {
-      "id": "b43a8d45b716744e2df3eb76455016e0e6926de7c915b5a3bd1620618f9096b7",
-      "uid": "426883.vwnbGjLiUNqR31OzIx20JZJROnijiS20zzBwuRpTuts=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Nvidia: Forget The Controversies, Focus On The Flatlining Token Spend",
-      "date": "Sat, 21 Nov 2026 16:06:30 -0500",
-      "is_read": false,
-      "file": "b43a8d45b716744e2df3eb76455016e0e6926de7c915b5a3bd1620618f9096b7.json"
     },
     {
       "id": "5068101f3ff64beb4c5b16b43219d8ebc3d7b8a5a2f2b91f34e189e97a261301",
