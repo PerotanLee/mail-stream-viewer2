@@ -1,19 +1,19 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=19598 from=Alpha Picks <subscriptions@seekingalpha.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-11-29T19:41:25.256934+00:00",
-  "added": 0,
+  "updated_at": "2026-11-29T19:41:26.529365+00:00",
+  "added": 1,
   "skipped": 3,
   "scanned": 4,
-  "current": "Alpha Picks <subscriptions@seekingalpha.com>",
+  "current": "New Alpha Pick drops soon—save $100",
   "added_by_filter": {
     "wsj": 0,
     "axios": 0,
-    "seekingalpha": 0
+    "seekingalpha": 1
   },
   "last_newest_num": 19501,
   "newest_num": 19601,
