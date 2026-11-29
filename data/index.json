@@ -370,6 +370,15 @@
       "file": "7e12cad7df600b2f4f3c3fc8fbcf59eaee387bdbd89771e16e31435ffdb72949.json"
     },
     {
+      "id": "eab58e9ddb3fb2ec82029981c360bc9280a5649f86617dbb61cf8e506e069285",
+      "uid": "428656.bHjI+CVi4aeXNnUifAbNdl5+Lpmx206Q9tqUVTKjpp4=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "Proven 9-10% Yields To Supercharge Your Early Retirement",
+      "date": "Sun, 29 Nov 2026 16:06:30 -0500",
+      "is_read": false,
+      "file": "eab58e9ddb3fb2ec82029981c360bc9280a5649f86617dbb61cf8e506e069285.json"
+    },
+    {
       "id": "d754d084498ef9bdf6a8efd4a8dc4b9e12b500627d8d021d963384dcf19081b2",
       "uid": "428642.VSXTpEqtoD,P8UqQn1kPPkB1rhpTggY6S5pULortKFw=",
       "from_addr": "Alpha Picks <subscriptions@seekingalpha.com>",
@@ -404,15 +413,6 @@
       "date": "Sun, 29 Nov 2026 06:19:25 -0500",
       "is_read": true,
       "file": "5bf628f25d91d39d83368f8a9fd2a34ee5741c3bba3631133a733cf48658a4ca.json"
-    },
-    {
-      "id": "413314b0419aca6fd84b30c6bb3982331eeea1caca99e580fe5993558eca1068",
-      "uid": "427020.wYkRH4HKtd,27gk8K96va78AaBKmM3zs9Tzac2VslmE=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Nvidia: This Has Gone Too Far",
-      "date": "Sun, 22 Nov 2026 16:06:28 -0500",
-      "is_read": false,
-      "file": "413314b0419aca6fd84b30c6bb3982331eeea1caca99e580fe5993558eca1068.json"
     },
     {
       "id": "aca6c3595bcdc53277f1f569173cc340c10398ca3b031f35e5218873d6af5511",
