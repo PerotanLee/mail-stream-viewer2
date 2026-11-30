@@ -469,6 +469,15 @@
       "file": "b885e7b8889744e4b127078d5ec028cab181d997360ebd6ec4ab330d7eb216c3.json"
     },
     {
+      "id": "6dd121269b2d1d25089c535e71226fb4097b72df003c7313de375b8e36f984ee",
+      "uid": "428949.VZHBxGFtE+H7XWySP43g6TRZHv5dQPkfcVk6ud46dmQ=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "A Successful Retest Of The Correction Low",
+      "date": "Mon, 30 Nov 2026 16:06:35 -0500",
+      "is_read": false,
+      "file": "6dd121269b2d1d25089c535e71226fb4097b72df003c7313de375b8e36f984ee.json"
+    },
+    {
       "id": "9855dc8e3ae12e9c7563167f4a10ce8f24300a766a183b7ebc78038cd54ac75b",
       "uid": "428940.aUehTZOKW5Rz0HQJS+JjPZHH,58N2cAHoqtUJysXm0k=",
       "from_addr": "Mike Allen <mike@axios.com>",
@@ -593,24 +602,6 @@
       "date": "Mon, 23 Nov 2026 17:56:16 -0500",
       "is_read": true,
       "file": "61ac8af4ab5e9f942c397d116df8bfacc7b1f0beece5b30fb6f3290ee6500b44.json"
-    },
-    {
-      "id": "37e3acb57bbdb8fbc31e934ecb2f923e71dfa794d3d221ac77604b62df3944dd",
-      "uid": "427215.9rlfsKdBW7GNMzSUvCUSq,wlSut1BYi6tTyVdiQnewo=",
-      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
-      "subject": "Back in Black",
-      "date": "Mon, 23 Nov 2026 16:21:05 -0500",
-      "is_read": true,
-      "file": "37e3acb57bbdb8fbc31e934ecb2f923e71dfa794d3d221ac77604b62df3944dd.json"
-    },
-    {
-      "id": "86429e20f57b89418e3912baa56b5640bbc998580fa8e8fd859bfb8edd42d185",
-      "uid": "427210.MlxzxNQejiem1ZQgxp93SS+S3KGZib9WYChiLDAjE+o=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Nvidia: Crisis Prices Won't Last (Rating Upgrade)",
-      "date": "Mon, 23 Nov 2026 16:06:40 -0500",
-      "is_read": false,
-      "file": "86429e20f57b89418e3912baa56b5640bbc998580fa8e8fd859bfb8edd42d185.json"
     },
     {
       "id": "03086d964e82fc7409b86ead1cbf8948e51d8740f849edb82b68d88c759682db",
