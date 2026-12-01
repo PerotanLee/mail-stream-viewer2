@@ -501,7 +501,7 @@
       "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
       "subject": "Tech's Recovery Continues",
       "date": "Mon, 30 Nov 2026 16:33:48 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "4484bed5489a832681f0285c1d0a25bf6a43bc4fe7241c497796bbfc53fd52c9.json"
     },
     {
