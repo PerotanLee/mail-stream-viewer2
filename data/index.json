@@ -465,7 +465,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "🚗 Axios Finish Line: Better drive time",
       "date": "Mon, 30 Nov 2026 21:29:25 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "316bd9d5a792f068fd4320db28e5c7838b80ef50af09b5ce17f51b85a3052293.json"
     },
     {
