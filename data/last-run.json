@@ -1,23 +1,15 @@
 {
-  "ok": true,
-  "running": false,
-  "step": "完了",
-  "phase": "done",
+  "ok": false,
+  "running": true,
+  "step": "設定読み込み",
+  "phase": "setup",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-11-30T21:31:06.705175+00:00",
-  "finished_at": "2026-11-30T21:31:06.705175+00:00",
-  "added": 1,
-  "skipped": 9,
-  "scanned": 10,
+  "updated_at": "2026-12-01T08:16:05.040308+00:00",
+  "added": 0,
+  "skipped": 0,
+  "scanned": 0,
   "current": "",
-  "added_by_filter": {
-    "wsj": 0,
-    "axios": 0,
-    "seekingalpha": 1
-  },
-  "last_newest_num": 19857,
-  "newest_num": 19867,
-  "scan_mode": "new",
-  "since": "2026-11-30T20:11:02.377113+00:00"
+  "added_by_filter": {},
+  "last_newest_num": 19867
 }
