@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20110 from=Dan Primack <dan@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-02T09:43:01.761138+00:00",
-  "added": 11,
+  "updated_at": "2026-12-02T09:43:03.022940+00:00",
+  "added": 12,
   "skipped": 183,
   "scanned": 195,
-  "current": "Dan Primack <dan@axios.com>",
+  "current": "Axios Pro Rata: Trump Account math",
   "added_by_filter": {
     "wsj": 6,
-    "axios": 4,
+    "axios": 5,
     "seekingalpha": 1
   },
   "last_newest_num": 20022,
