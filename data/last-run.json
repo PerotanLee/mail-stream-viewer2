@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20080 from=WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-02T09:43:27.988059+00:00",
-  "added": 19,
+  "updated_at": "2026-12-02T09:43:29.070462+00:00",
+  "added": 20,
   "skipped": 205,
   "scanned": 225,
-  "current": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+  "current": "Investors Seek Shelter in Housing Stocks",
   "added_by_filter": {
-    "wsj": 9,
+    "wsj": 10,
     "axios": 7,
     "seekingalpha": 3
   },
