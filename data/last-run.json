@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20112 from=\"Jason Zweig, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-02T09:42:58.877215+00:00",
-  "added": 10,
+  "updated_at": "2026-12-02T09:43:00.138504+00:00",
+  "added": 11,
   "skipped": 182,
   "scanned": 193,
-  "current": "\"Jason Zweig, WSJ\" <access@interactive.wsj.com>",
+  "current": "The Intelligent Investor: The Forgotten Prehistory of Private Funds",
   "added_by_filter": {
-    "wsj": 5,
+    "wsj": 6,
     "axios": 4,
     "seekingalpha": 1
   },
