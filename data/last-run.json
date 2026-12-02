@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20349 from=Dan Primack <dan@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-02T15:30:05.083300+00:00",
-  "added": 2,
+  "updated_at": "2026-12-02T15:30:06.231521+00:00",
+  "added": 3,
   "skipped": 0,
   "scanned": 3,
-  "current": "Dan Primack <dan@axios.com>",
+  "current": "Axios Pro Rata: The last legend",
   "added_by_filter": {
     "wsj": 1,
-    "axios": 1,
+    "axios": 2,
     "seekingalpha": 0
   },
   "last_newest_num": 20348,
