@@ -204,7 +204,7 @@
       "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
       "subject": "Huang on the Hill",
       "date": "Tue, 01 Dec 2026 16:41:15 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "d0c60ea62b8634aae783ecb9a517c41e2211a2b5d28f179250c579fe91f5a12d.json"
     },
     {
