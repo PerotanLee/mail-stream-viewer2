@@ -204,7 +204,7 @@
       "from_addr": "Must Reads <account@seekingalpha.com>",
       "subject": "The Fed Isn't Coming To Save Us This Time",
       "date": "Tue, 01 Dec 2026 16:06:33 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "705804037c4f169850b962b594584888e3600e9119b336a51de04c0ffbb4d3aa.json"
     },
     {
