@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20109 from=Axios AI+ <ai.plus@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-02T09:43:04.608558+00:00",
-  "added": 12,
+  "updated_at": "2026-12-02T09:43:05.809726+00:00",
+  "added": 13,
   "skipped": 183,
   "scanned": 196,
-  "current": "Axios AI+ <ai.plus@axios.com>",
+  "current": "🔐 AI's lockpick",
   "added_by_filter": {
     "wsj": 6,
-    "axios": 5,
+    "axios": 6,
     "seekingalpha": 1
   },
   "last_newest_num": 20022,
