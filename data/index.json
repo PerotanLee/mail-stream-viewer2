@@ -19,33 +19,6 @@
       "file": "85c95d90e1b80f4e88a4bb2c2d2e3404c3ed7e22f677a6eb3f6a841539781cf3.json"
     },
     {
-      "id": "9db7183200d5cd899c9592cbfa91b6589f9d19d2d9feacdd99678acc64d44793",
-      "uid": "427790.SBXZ1rgs1P4M4G6D0s6qPfKcFmEBeQtP0v5gUVmQJ9s=",
-      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
-      "subject": "Midday Bounce",
-      "date": "Wed, 25 Nov 2026 16:25:42 -0500",
-      "is_read": true,
-      "file": "9db7183200d5cd899c9592cbfa91b6589f9d19d2d9feacdd99678acc64d44793.json"
-    },
-    {
-      "id": "15e14d9fade9d1b51d8bf7ec5a67efa6818f8aa7b42f16cb62aa1e54d2b2dc26",
-      "uid": "427785.WxiIL6t7wh+ujN5f1isGGE5eJYedE9l6ojEPVTvuMhE=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Don't Be A Hero: The Wrong Way To Buy The Tech Dip",
-      "date": "Wed, 25 Nov 2026 16:06:40 -0500",
-      "is_read": false,
-      "file": "15e14d9fade9d1b51d8bf7ec5a67efa6818f8aa7b42f16cb62aa1e54d2b2dc26.json"
-    },
-    {
-      "id": "7c622a8850ac3a7bedbb1125addaeef23d5bb15d0ffcfb2a5847cb3f0783506e",
-      "uid": "427773.hEdsDMlb2yT2WU0Yoq30tqYVKegdvFIHSjshKoI7hIY=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🌽 Axios PM: Iowa's tense detonation",
-      "date": "Wed, 25 Nov 2026 15:01:11 -0500",
-      "is_read": true,
-      "file": "7c622a8850ac3a7bedbb1125addaeef23d5bb15d0ffcfb2a5847cb3f0783506e.json"
-    },
-    {
       "id": "502a6de6b4c9c6881536b49b7e6efd69a47dfa9ded70aabc99266a7a86e2d339",
       "uid": "429402.n1emzHUA2rZ+kCOddKXXx9Xfi+HbbYov64Yv+K0zG0M=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -53,6 +26,42 @@
       "date": "Wed, 02 Dec 2026 19:09:48 +1100",
       "is_read": true,
       "file": "502a6de6b4c9c6881536b49b7e6efd69a47dfa9ded70aabc99266a7a86e2d339.json"
+    },
+    {
+      "id": "be411e027bf0ef40c2f206bca519e279ceb56b5eb52e9593fd69849415b18406",
+      "uid": "429512.1veNNc1NAuNaNf9w4Yl8BsHIn8ruOe00swNguCpbmHY=",
+      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+      "subject": "Nvidia Under Scrutiny",
+      "date": "Wed, 02 Dec 2026 16:28:28 -0500",
+      "is_read": false,
+      "file": "be411e027bf0ef40c2f206bca519e279ceb56b5eb52e9593fd69849415b18406.json"
+    },
+    {
+      "id": "ca51df2c0a272dd891a070d600912707529373430ead549fa6d84458d49588aa",
+      "uid": "429506.i3LL4AhhhOPxbJzhsrz9ugfFAyGVZTsAou1jPMP1r1o=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "Micron Stock: I'm Betting Big That History Repeats Itself",
+      "date": "Wed, 02 Dec 2026 16:06:46 -0500",
+      "is_read": false,
+      "file": "ca51df2c0a272dd891a070d600912707529373430ead549fa6d84458d49588aa.json"
+    },
+    {
+      "id": "b5ac0e3dc415ac8790b0571fc83d76105671491a69db3502dffa346fd4549da7",
+      "uid": "429496.SWnk8qgCYemmbkgBkwCqQwY,epptXs0qbPu2OVmlBpA=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🇮🇷 Axios PM: Iran hack threat",
+      "date": "Wed, 02 Dec 2026 15:15:31 -0500",
+      "is_read": false,
+      "file": "b5ac0e3dc415ac8790b0571fc83d76105671491a69db3502dffa346fd4549da7.json"
+    },
+    {
+      "id": "8e566870a5e7f837c5500a26a1239fcddc1fbc9d462babc85753ffef25a0aaf5",
+      "uid": "429494.WdAjtLJZJFb3NsV8tuR8vXiT3,WJyFRTvfd4gPh,Gtw=",
+      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+      "subject": "Jason Zweig: How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
+      "date": "Wed, 02 Dec 2026 15:07:16 -0500",
+      "is_read": false,
+      "file": "8e566870a5e7f837c5500a26a1239fcddc1fbc9d462babc85753ffef25a0aaf5.json"
     },
     {
       "id": "8bb8791fe1f7af0dfba10c209d6243d473f785c4ea520381f7a7559ac4979451",
