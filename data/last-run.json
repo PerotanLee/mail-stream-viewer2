@@ -1,19 +1,19 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20085 from=Seeking Alpha <subscriptions@seekingalpha.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-02T09:43:21.640289+00:00",
-  "added": 17,
+  "updated_at": "2026-12-02T09:43:22.788695+00:00",
+  "added": 18,
   "skipped": 202,
   "scanned": 220,
-  "current": "Seeking Alpha <subscriptions@seekingalpha.com>",
+  "current": "Last chance! Get 20% off all services",
   "added_by_filter": {
     "wsj": 8,
     "axios": 7,
-    "seekingalpha": 2
+    "seekingalpha": 3
   },
   "last_newest_num": 20022,
   "newest_num": 20304,
