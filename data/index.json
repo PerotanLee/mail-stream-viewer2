@@ -46,15 +46,6 @@
       "file": "7c622a8850ac3a7bedbb1125addaeef23d5bb15d0ffcfb2a5847cb3f0783506e.json"
     },
     {
-      "id": "333ece3e3485e82871bd03b4e0e5377c3afd3ba8383473f2db41d63047f252b1",
-      "uid": "427766.sktMJGoLa2Xa5X0FGd2gNeHcEy,aztJ1SEkZKd,e5RI=",
-      "from_addr": "Axios Macro <macro@axios.com>",
-      "subject": "🏎️ All cylinders",
-      "date": "Wed, 25 Nov 2026 11:58:18 -0500",
-      "is_read": true,
-      "file": "333ece3e3485e82871bd03b4e0e5377c3afd3ba8383473f2db41d63047f252b1.json"
-    },
-    {
       "id": "502a6de6b4c9c6881536b49b7e6efd69a47dfa9ded70aabc99266a7a86e2d339",
       "uid": "429402.n1emzHUA2rZ+kCOddKXXx9Xfi+HbbYov64Yv+K0zG0M=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -62,6 +53,24 @@
       "date": "Wed, 02 Dec 2026 19:09:48 +1100",
       "is_read": true,
       "file": "502a6de6b4c9c6881536b49b7e6efd69a47dfa9ded70aabc99266a7a86e2d339.json"
+    },
+    {
+      "id": "8bb8791fe1f7af0dfba10c209d6243d473f785c4ea520381f7a7559ac4979451",
+      "uid": "429490.MtEjkMl8bho9Q0dwXHq3ULpCdsb8vcWZtJDNq29qW00=",
+      "from_addr": "Axios Macro <macro@axios.com>",
+      "subject": "Buffettonomics 101",
+      "date": "Wed, 02 Dec 2026 11:58:24 -0500",
+      "is_read": false,
+      "file": "8bb8791fe1f7af0dfba10c209d6243d473f785c4ea520381f7a7559ac4979451.json"
+    },
+    {
+      "id": "137aa7e28a646ea92f3982be3191c383dddb4e4668e983540477da5f7f7e71f0",
+      "uid": "429487.BRyhDAhujqH1Zk0+bxHgaLDLqpZiHQEGVOk3HWs9+B4=",
+      "from_addr": "Axios <newsletters@axios.com>",
+      "subject": "🤖 Mustafa Suleyman on “The Axios Show”",
+      "date": "Wed, 02 Dec 2026 11:34:13 -0500",
+      "is_read": false,
+      "file": "137aa7e28a646ea92f3982be3191c383dddb4e4668e983540477da5f7f7e71f0.json"
     },
     {
       "id": "ffdd665d071f38c432e0cbdfe5597f01f7c264651b294d7f93f7da5e9ef2419f",
