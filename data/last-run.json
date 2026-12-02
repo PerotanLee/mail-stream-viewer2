@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20100 from=Axios Markets <markets@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-02T09:43:11.235993+00:00",
-  "added": 14,
+  "updated_at": "2026-12-02T09:43:12.408220+00:00",
+  "added": 15,
   "skipped": 190,
   "scanned": 205,
-  "current": "Axios Markets <markets@axios.com>",
+  "current": "📈 Oh, Gluts!",
   "added_by_filter": {
     "wsj": 6,
-    "axios": 6,
+    "axios": 7,
     "seekingalpha": 2
   },
   "last_newest_num": 20022,
