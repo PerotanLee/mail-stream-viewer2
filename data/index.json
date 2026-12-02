@@ -55,15 +55,6 @@
       "file": "333ece3e3485e82871bd03b4e0e5377c3afd3ba8383473f2db41d63047f252b1.json"
     },
     {
-      "id": "1e5f83927ffd83968eecdc6c8fc90a6dec4b8b064e529a07a19a6bdb3dabf6c3",
-      "uid": "427757.50rPAf5lAkQPqz7UCmAYHR,kvTRmoZsc604NvwSeUDU=",
-      "from_addr": "Dan Primack <dan@axios.com>",
-      "subject": "Axios Pro Rata: Thud",
-      "date": "Wed, 25 Nov 2026 09:59:25 -0500",
-      "is_read": true,
-      "file": "1e5f83927ffd83968eecdc6c8fc90a6dec4b8b064e529a07a19a6bdb3dabf6c3.json"
-    },
-    {
       "id": "502a6de6b4c9c6881536b49b7e6efd69a47dfa9ded70aabc99266a7a86e2d339",
       "uid": "429402.n1emzHUA2rZ+kCOddKXXx9Xfi+HbbYov64Yv+K0zG0M=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -71,6 +62,33 @@
       "date": "Wed, 02 Dec 2026 19:09:48 +1100",
       "is_read": true,
       "file": "502a6de6b4c9c6881536b49b7e6efd69a47dfa9ded70aabc99266a7a86e2d339.json"
+    },
+    {
+      "id": "ffdd665d071f38c432e0cbdfe5597f01f7c264651b294d7f93f7da5e9ef2419f",
+      "uid": "429483.bKCs2QOxlUGlNRPka564cNbLM+FNR122xgg1yygyElA=",
+      "from_addr": "WSJ Real Estate <access@interactive.wsj.com>",
+      "subject": "A Lending Trap Is Punishing Apartment Investors",
+      "date": "Wed, 02 Dec 2026 10:06:05 -0500",
+      "is_read": false,
+      "file": "ffdd665d071f38c432e0cbdfe5597f01f7c264651b294d7f93f7da5e9ef2419f.json"
+    },
+    {
+      "id": "a0a37fe34d05a9b952f7000e57e6e776a099a19136fb337575833e1a0f90b843",
+      "uid": "429482.p4CDp71,pJ0bJQeKFoCUAgztWNcybBG+qL5Fl2kHBfM=",
+      "from_addr": "Axios AI+ <ai.plus@axios.com>",
+      "subject": "💰 Our millionaire futures",
+      "date": "Wed, 02 Dec 2026 09:56:20 -0500",
+      "is_read": false,
+      "file": "a0a37fe34d05a9b952f7000e57e6e776a099a19136fb337575833e1a0f90b843.json"
+    },
+    {
+      "id": "e888cc80609a0c22181e242b6fd38ab0a151f4658888617eb9863964eb4b1ecf",
+      "uid": "429481.BYu5iESAT33,8MtZ,ZcCgoXYYsQd8m3mxH2g+etn5Ig=",
+      "from_addr": "Dan Primack <dan@axios.com>",
+      "subject": "Axios Pro Rata: The last legend",
+      "date": "Wed, 02 Dec 2026 09:55:36 -0500",
+      "is_read": false,
+      "file": "e888cc80609a0c22181e242b6fd38ab0a151f4658888617eb9863964eb4b1ecf.json"
     },
     {
       "id": "22e4415f4450a9914e9d4759bf1b31b679cbe6d6d0623f37dce13d2cc2d2ed41",
