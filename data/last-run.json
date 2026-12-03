@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20412 from=\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-03T09:15:34.079696+00:00",
-  "added": 2,
+  "updated_at": "2026-12-03T09:15:35.405291+00:00",
+  "added": 3,
   "skipped": 124,
   "scanned": 127,
-  "current": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+  "current": "Mansion Deals Alert: An Aspen Home Designed by the Architect Behind Neverland Ranch Asks $65 Million",
   "added_by_filter": {
-    "wsj": 1,
+    "wsj": 2,
     "axios": 1,
     "seekingalpha": 0
   },
