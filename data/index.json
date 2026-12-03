@@ -474,7 +474,7 @@
       "from_addr": "Axios Defense <defense@axios.com>",
       "subject": "🏭 Spacecraft surge",
       "date": "Thu, 03 Dec 2026 06:30:13 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "ba93205e2ff66e8f9c593cd1c7ea64d1a3b262cb8ef32c52aec18bb282434a1c.json"
     },
     {
