@@ -456,7 +456,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "⚠️ Axios AM Deep Dive: Don't panic. Prepare",
       "date": "Thu, 03 Dec 2026 09:45:36 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "82364b453bd3e6574f075f88f3b3cd833729724de78c8da85f58577a66a30141.json"
     },
     {
