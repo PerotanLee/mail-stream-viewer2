@@ -415,15 +415,6 @@
       "file": "e1442e2de7cfb3e2223140e85fcda71ffda238796654feeb9972cab7977cf4c9.json"
     },
     {
-      "id": "7e12cad7df600b2f4f3c3fc8fbcf59eaee387bdbd89771e16e31435ffdb72949",
-      "uid": "428031.3hXSkvE7kuPmBh8IP5W0MqfcvDVrEKB57vF0oAHhLTA=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🦃 Axios AM: Grateful for growth",
-      "date": "Thu, 26 Nov 2026 07:50:07 -0500",
-      "is_read": true,
-      "file": "7e12cad7df600b2f4f3c3fc8fbcf59eaee387bdbd89771e16e31435ffdb72949.json"
-    },
-    {
       "id": "ae69c2241fb0feb52ac8b3a9604ef2be889bcfc173eb6e5de7fbdfa577a0c065",
       "uid": "429676.igBuFk6RHOrXkC5XZ5sBKI2ZtWq+uIjtlByBIokU0V0=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -431,6 +422,33 @@
       "date": "Thu, 03 Dec 2026 19:09:48 +1100",
       "is_read": true,
       "file": "ae69c2241fb0feb52ac8b3a9604ef2be889bcfc173eb6e5de7fbdfa577a0c065.json"
+    },
+    {
+      "id": "c2ecbf71e9d16e94ba43c310a086bd94aa9df9f9d34f617dc18b34f70ff6f925",
+      "uid": "429748.tMrHomE9fVAAa0+M3PYLG6kXct8Y7gs61Wo7wlM+i40=",
+      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
+      "subject": "Congress Prepares To Slam The Door On Chinese Vehicles",
+      "date": "Thu, 03 Dec 2026 07:56:07 -0500",
+      "is_read": false,
+      "file": "c2ecbf71e9d16e94ba43c310a086bd94aa9df9f9d34f617dc18b34f70ff6f925.json"
+    },
+    {
+      "id": "f6a364af1336e3d1c1c074c8bef3d747221b2f1549b286a5f5a115513854848c",
+      "uid": "429746.6VGULPCrndHu1J5SgTrwVnNappCM7zdu94czgW8KbtE=",
+      "from_addr": "Axios Markets <markets@axios.com>",
+      "subject": "👨‍⚕️Dr. Copper is in",
+      "date": "Thu, 03 Dec 2026 07:29:01 -0500",
+      "is_read": false,
+      "file": "f6a364af1336e3d1c1c074c8bef3d747221b2f1549b286a5f5a115513854848c.json"
+    },
+    {
+      "id": "8df134e5e99c6b15707153f9f2a5edc86e70355018392490d23ddec69a0c07ce",
+      "uid": "429743.i9c4BiOV098NAZrJzl,64mEXHPzrBI0W,+IssKqoYeo=",
+      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
+      "subject": "WSJ Politics: Here Are the Lawmakers to Watch at Jensen Huang’s Senate Hearing",
+      "date": "Thu, 03 Dec 2026 07:06:20 -0500",
+      "is_read": false,
+      "file": "8df134e5e99c6b15707153f9f2a5edc86e70355018392490d23ddec69a0c07ce.json"
     },
     {
       "id": "e7c3141ae4aa1d33c02935bff18c67901074596d0137ca165f6945cd3e36ed03",
