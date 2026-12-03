@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20572 from=Axios Defense <defense@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-03T11:59:13.005838+00:00",
-  "added": 2,
+  "updated_at": "2026-12-03T11:59:14.566326+00:00",
+  "added": 3,
   "skipped": 1,
   "scanned": 4,
-  "current": "Axios Defense <defense@axios.com>",
+  "current": "🏭 Spacecraft surge",
   "added_by_filter": {
     "wsj": 2,
-    "axios": 0,
+    "axios": 1,
     "seekingalpha": 0
   },
   "last_newest_num": 20561,
