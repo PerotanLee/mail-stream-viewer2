@@ -406,15 +406,6 @@
       "file": "b61d60a6b4a2cea33228d096fd31512f8a80853ee5df6a45c2d197c879863fc2.json"
     },
     {
-      "id": "e1442e2de7cfb3e2223140e85fcda71ffda238796654feeb9972cab7977cf4c9",
-      "uid": "428048.RhrPP+00VxVDg9bbEDrTGlBJYZ3TzuDem2vTmzIRYic=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🎮 Axios PM: The GTA bump",
-      "date": "Thu, 26 Nov 2026 14:30:52 -0500",
-      "is_read": true,
-      "file": "e1442e2de7cfb3e2223140e85fcda71ffda238796654feeb9972cab7977cf4c9.json"
-    },
-    {
       "id": "ae69c2241fb0feb52ac8b3a9604ef2be889bcfc173eb6e5de7fbdfa577a0c065",
       "uid": "429676.igBuFk6RHOrXkC5XZ5sBKI2ZtWq+uIjtlByBIokU0V0=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -422,6 +413,60 @@
       "date": "Thu, 03 Dec 2026 19:09:48 +1100",
       "is_read": true,
       "file": "ae69c2241fb0feb52ac8b3a9604ef2be889bcfc173eb6e5de7fbdfa577a0c065.json"
+    },
+    {
+      "id": "da91a78fb6a5a81e31e569bde1ba4a181588e5683830e9045e9544c62bb02f11",
+      "uid": "429773.uLy0pCwpad4zIgKU5,nXdYJQmrFNdDT+o2+gDLpW5N8=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🔥 Axios PM: Jensen gets torched",
+      "date": "Thu, 03 Dec 2026 15:05:55 -0500",
+      "is_read": false,
+      "file": "da91a78fb6a5a81e31e569bde1ba4a181588e5683830e9045e9544c62bb02f11.json"
+    },
+    {
+      "id": "18d4c2f6f53b04da0fc20bbdf1d6455878075cbaa745190e30b6953025bee1e8",
+      "uid": "429767.RP60jmpWqPFXyGS5KwVosumda3UZe0quhx5kuwSaJm0=",
+      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+      "subject": "Mansion Deals Alert: A 347-Acre Ranch Overlooking the California Coast Lists for $28.5 million",
+      "date": "Thu, 03 Dec 2026 14:45:12 -0500",
+      "is_read": false,
+      "file": "18d4c2f6f53b04da0fc20bbdf1d6455878075cbaa745190e30b6953025bee1e8.json"
+    },
+    {
+      "id": "4803fc19692ae19e8b87408ffa8d337c19f2c70ad7e0e15c04698f6ec3d0c3f3",
+      "uid": "429761.1uJtyRpJ07RxrfL54XnMJLhvUoNZfOshECHkz+LR6rY=",
+      "from_addr": "Axios Macro <macro@axios.com>",
+      "subject": "🏦 Thorny ECB challenges",
+      "date": "Thu, 03 Dec 2026 11:58:28 -0500",
+      "is_read": false,
+      "file": "4803fc19692ae19e8b87408ffa8d337c19f2c70ad7e0e15c04698f6ec3d0c3f3.json"
+    },
+    {
+      "id": "7c6f5a0d650a04d47beb7027da3c0f957338556a8bb1a0e1cc5ac1543e9ac447",
+      "uid": "429755.PuGbV3oR95TxjNeCyawV8xskWQKmgPRp4kDy6BctLVc=",
+      "from_addr": "Dan Primack <dan@axios.com>",
+      "subject": "🌱 Axios Pro Rata: Seedstrapping",
+      "date": "Thu, 03 Dec 2026 09:56:16 -0500",
+      "is_read": false,
+      "file": "7c6f5a0d650a04d47beb7027da3c0f957338556a8bb1a0e1cc5ac1543e9ac447.json"
+    },
+    {
+      "id": "82364b453bd3e6574f075f88f3b3cd833729724de78c8da85f58577a66a30141",
+      "uid": "429754.,bVRun,hlUccZkLpOkC0yOTZSCRrXi6k6B87yEVYnnU=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "⚠️ Axios AM Deep Dive: Don't panic. Prepare",
+      "date": "Thu, 03 Dec 2026 09:45:36 -0500",
+      "is_read": false,
+      "file": "82364b453bd3e6574f075f88f3b3cd833729724de78c8da85f58577a66a30141.json"
+    },
+    {
+      "id": "e4d11e8fb9052fecdc67148d16be6895722eaec68dd1faac92ab7dde1e936009",
+      "uid": "429753.oS9gXrKXDxBYLfr4EmjZZ9ITwF1VNS4U,JlylF6ck6Y=",
+      "from_addr": "Axios AI+ <ai.plus@axios.com>",
+      "subject": "🔍 Beyond the affair",
+      "date": "Thu, 03 Dec 2026 09:28:17 -0500",
+      "is_read": false,
+      "file": "e4d11e8fb9052fecdc67148d16be6895722eaec68dd1faac92ab7dde1e936009.json"
     },
     {
       "id": "c2ecbf71e9d16e94ba43c310a086bd94aa9df9f9d34f617dc18b34f70ff6f925",
