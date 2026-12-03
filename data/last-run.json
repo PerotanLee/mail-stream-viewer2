@@ -1,15 +1,22 @@
 {
   "ok": false,
   "running": true,
-  "step": "フィルタ開始",
-  "phase": "scan",
+  "step": "本文取得 num=20575 from=\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+  "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-03T11:59:04.925020+00:00",
+  "updated_at": "2026-12-03T11:59:06.605854+00:00",
   "added": 0,
   "skipped": 0,
-  "scanned": 0,
-  "current": "",
-  "added_by_filter": {},
-  "last_newest_num": 20561
+  "scanned": 1,
+  "current": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+  "added_by_filter": {
+    "wsj": 0,
+    "axios": 0,
+    "seekingalpha": 0
+  },
+  "last_newest_num": 20561,
+  "newest_num": 20575,
+  "scan_mode": "new",
+  "since": "2026-12-03T10:25:06.301535+00:00"
 }
