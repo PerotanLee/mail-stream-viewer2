@@ -1,22 +1,22 @@
 {
   "emails": [
     {
-      "id": "9c822cffb48f3b346c5054a16c9547e3c1579a6ec30a05f0bb188cd2dac00e4a",
-      "uid": "427864.,iwbxKfcCJ0N1yT+WN4GDx0vlJU3+qYG1P5DNQ3m0uI=",
+      "id": "91fb009323683f611ddd1c94e5cd2bc91118eae40c35aba481cebaf51b9ec5e6",
+      "uid": "429581.MG2TV5dfCPFnl6txV9iNInV9UtqnUYo6bWqsjO2X6Go=",
       "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🎸 Axios Finish Line: Fan letters",
-      "date": "Wed, 25 Nov 2026 21:29:28 -0500",
-      "is_read": true,
-      "file": "9c822cffb48f3b346c5054a16c9547e3c1579a6ec30a05f0bb188cd2dac00e4a.json"
+      "subject": "💡 Axios Finish Line: Pithy Buffett",
+      "date": "Wed, 02 Dec 2026 21:30:18 -0500",
+      "is_read": false,
+      "file": "91fb009323683f611ddd1c94e5cd2bc91118eae40c35aba481cebaf51b9ec5e6.json"
     },
     {
-      "id": "85c95d90e1b80f4e88a4bb2c2d2e3404c3ed7e22f677a6eb3f6a841539781cf3",
-      "uid": "427806.Cx1F21Xmj4hPbu,4EBMss82ZOTiN2lz94GQ,f5d,Brw=",
-      "from_addr": "Axios Closer <closer@axios.com>",
-      "subject": "🦃 Tech turkeys",
-      "date": "Wed, 25 Nov 2026 17:25:55 -0500",
-      "is_read": true,
-      "file": "85c95d90e1b80f4e88a4bb2c2d2e3404c3ed7e22f677a6eb3f6a841539781cf3.json"
+      "id": "797f1ddfcd3caeb929dfe9305eab3d97f7f3e904ce76aa9f62ce08c08ccb7ff6",
+      "uid": "429551.UNqNMcxtNULGw7guaw7sY3aPzXYsaP7DcCyrl4dLibs=",
+      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+      "subject": "Mansion Deals Alert: An Aspen Home Designed by the Architect Behind Neverland Ranch Asks $65 Million",
+      "date": "Wed, 02 Dec 2026 19:45:13 -0500",
+      "is_read": false,
+      "file": "797f1ddfcd3caeb929dfe9305eab3d97f7f3e904ce76aa9f62ce08c08ccb7ff6.json"
     },
     {
       "id": "502a6de6b4c9c6881536b49b7e6efd69a47dfa9ded70aabc99266a7a86e2d339",
@@ -26,6 +26,15 @@
       "date": "Wed, 02 Dec 2026 19:09:48 +1100",
       "is_read": true,
       "file": "502a6de6b4c9c6881536b49b7e6efd69a47dfa9ded70aabc99266a7a86e2d339.json"
+    },
+    {
+      "id": "d777280ddda05a41e05ec3beae532f2dbd7a4108ccf6bc1d281e2368cc157812",
+      "uid": "429525.XMGUPVMwCBV30X9lHgKbAJwFiBpxcpv7bzOySV5h1KM=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "🤨 Buffett's superstar aversion",
+      "date": "Wed, 02 Dec 2026 17:13:00 -0500",
+      "is_read": false,
+      "file": "d777280ddda05a41e05ec3beae532f2dbd7a4108ccf6bc1d281e2368cc157812.json"
     },
     {
       "id": "be411e027bf0ef40c2f206bca519e279ceb56b5eb52e9593fd69849415b18406",
@@ -406,15 +415,6 @@
       "file": "e1442e2de7cfb3e2223140e85fcda71ffda238796654feeb9972cab7977cf4c9.json"
     },
     {
-      "id": "b69ce9cb8473f112a427150f6c827ddb0ba0e1281d6ec78416ea542fc959a11a",
-      "uid": "427958.7B+1cLxFR37LYMX9,a,lRWTza,+UJXewUmmJpq5xL9o=",
-      "from_addr": "The Wall Street Journal <WallStreetJournal@em.wsj.com>",
-      "subject": "Invest Smarter With the WSJ App",
-      "date": "Thu, 26 Nov 2026 08:30:05 +0000",
-      "is_read": true,
-      "file": "b69ce9cb8473f112a427150f6c827ddb0ba0e1281d6ec78416ea542fc959a11a.json"
-    },
-    {
       "id": "7e12cad7df600b2f4f3c3fc8fbcf59eaee387bdbd89771e16e31435ffdb72949",
       "uid": "428031.3hXSkvE7kuPmBh8IP5W0MqfcvDVrEKB57vF0oAHhLTA=",
       "from_addr": "Mike Allen <mike@axios.com>",
@@ -422,6 +422,15 @@
       "date": "Thu, 26 Nov 2026 07:50:07 -0500",
       "is_read": true,
       "file": "7e12cad7df600b2f4f3c3fc8fbcf59eaee387bdbd89771e16e31435ffdb72949.json"
+    },
+    {
+      "id": "ae69c2241fb0feb52ac8b3a9604ef2be889bcfc173eb6e5de7fbdfa577a0c065",
+      "uid": "429676.igBuFk6RHOrXkC5XZ5sBKI2ZtWq+uIjtlByBIokU0V0=",
+      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
+      "subject": "Today's Wall Street Journal Print Edition",
+      "date": "Thu, 03 Dec 2026 19:09:48 +1100",
+      "is_read": false,
+      "file": "ae69c2241fb0feb52ac8b3a9604ef2be889bcfc173eb6e5de7fbdfa577a0c065.json"
     },
     {
       "id": "eab58e9ddb3fb2ec82029981c360bc9280a5649f86617dbb61cf8e506e069285",
