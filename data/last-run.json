@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20389 from=Axios Closer <closer@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-03T09:15:41.069209+00:00",
-  "added": 3,
+  "updated_at": "2026-12-03T09:15:42.268564+00:00",
+  "added": 4,
   "skipped": 146,
   "scanned": 150,
-  "current": "Axios Closer <closer@axios.com>",
+  "current": "🤨 Buffett's superstar aversion",
   "added_by_filter": {
     "wsj": 2,
-    "axios": 1,
+    "axios": 2,
     "seekingalpha": 0
   },
   "last_newest_num": 20380,
