@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20847 from=\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-04T12:15:07.669655+00:00",
-  "added": 5,
+  "updated_at": "2026-12-04T12:15:08.887235+00:00",
+  "added": 6,
   "skipped": 16,
   "scanned": 22,
-  "current": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+  "current": "The 10-Point: Huang’s All-Knowing Image Crumbles on Capitol Hill",
   "added_by_filter": {
-    "wsj": 3,
+    "wsj": 4,
     "axios": 1,
     "seekingalpha": 1
   },
