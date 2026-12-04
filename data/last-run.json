@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20619 from=\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-04T12:15:51.709729+00:00",
-  "added": 10,
+  "updated_at": "2026-12-04T12:15:52.949926+00:00",
+  "added": 11,
   "skipped": 239,
   "scanned": 250,
-  "current": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+  "current": "Huang in the Hot Seat",
   "added_by_filter": {
-    "wsj": 5,
+    "wsj": 6,
     "axios": 3,
     "seekingalpha": 2
   },
