@@ -1,19 +1,19 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20861 from=Seeking Alpha <subscriptions@seekingalpha.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-04T12:14:55.389471+00:00",
-  "added": 1,
+  "updated_at": "2026-12-04T12:14:56.535105+00:00",
+  "added": 2,
   "skipped": 6,
   "scanned": 8,
-  "current": "Seeking Alpha <subscriptions@seekingalpha.com>",
+  "current": "See what’s moving the markets this week",
   "added_by_filter": {
     "wsj": 1,
     "axios": 0,
-    "seekingalpha": 0
+    "seekingalpha": 1
   },
   "last_newest_num": 20609,
   "newest_num": 20868,
