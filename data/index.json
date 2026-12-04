@@ -397,13 +397,13 @@
       "file": "7f061885eb52dab3ebc9cf38af9c2596e2a8b6ba2fcef9a7335d3489189d4356.json"
     },
     {
-      "id": "b61d60a6b4a2cea33228d096fd31512f8a80853ee5df6a45c2d197c879863fc2",
-      "uid": "428060.N8qRLcaytbQI20m+48K1Wn0KigbQ6syprEyR5B70YkU=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "1 REIT I Would Hold Forever And 1 I Would Never Touch Again",
-      "date": "Thu, 26 Nov 2026 16:06:47 -0500",
+      "id": "c3ce74c3428d82ae1de6d10f0675d2ef4f536180b4f6855f25625b1d32eba7e5",
+      "uid": "429861.FncBgAC,8MB5v3kTg5shTYuaS9AMPs6+iJDUvEVTVdk=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "📱 Axios Finish Line: Secure yourself",
+      "date": "Thu, 03 Dec 2026 21:29:40 -0500",
       "is_read": false,
-      "file": "b61d60a6b4a2cea33228d096fd31512f8a80853ee5df6a45c2d197c879863fc2.json"
+      "file": "c3ce74c3428d82ae1de6d10f0675d2ef4f536180b4f6855f25625b1d32eba7e5.json"
     },
     {
       "id": "ae69c2241fb0feb52ac8b3a9604ef2be889bcfc173eb6e5de7fbdfa577a0c065",
@@ -413,6 +413,33 @@
       "date": "Thu, 03 Dec 2026 19:09:48 +1100",
       "is_read": true,
       "file": "ae69c2241fb0feb52ac8b3a9604ef2be889bcfc173eb6e5de7fbdfa577a0c065.json"
+    },
+    {
+      "id": "4e90ad3a8a3bf84964524d071ed3695ebe47768aa3e1bcf9a1b7f6bb447ca2f0",
+      "uid": "429803.WJUDiBJlG1oxQYJ1j03cqYtQOq+qgcIWN6pgWtwgJ3M=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "🏛️ Jensen's Capitol grill",
+      "date": "Thu, 03 Dec 2026 17:40:13 -0500",
+      "is_read": false,
+      "file": "4e90ad3a8a3bf84964524d071ed3695ebe47768aa3e1bcf9a1b7f6bb447ca2f0.json"
+    },
+    {
+      "id": "96411e0e0da0cccd8edde346de0c89f0a34bbef0746222a31a3286050eb2db1b",
+      "uid": "429786.Bs5ltMCgK6e636ApkTwcSdSY5KxOxOExg88D8eS2dEw=",
+      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+      "subject": "Huang in the Hot Seat",
+      "date": "Thu, 03 Dec 2026 16:33:15 -0500",
+      "is_read": false,
+      "file": "96411e0e0da0cccd8edde346de0c89f0a34bbef0746222a31a3286050eb2db1b.json"
+    },
+    {
+      "id": "06d1ccb9323c7ed4de3e216b5aeba3430b2bc8e458ab5aa7bb9970feb18174be",
+      "uid": "429783.Q0bhsUdwC0HQSUEnWaa3RTn1l8a,1nptSVnUFSNDtk0=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "Salesforce: Back In The Bargain Bin",
+      "date": "Thu, 03 Dec 2026 16:06:31 -0500",
+      "is_read": false,
+      "file": "06d1ccb9323c7ed4de3e216b5aeba3430b2bc8e458ab5aa7bb9970feb18174be.json"
     },
     {
       "id": "da91a78fb6a5a81e31e569bde1ba4a181588e5683830e9045e9544c62bb02f11",
@@ -802,15 +829,6 @@
       "file": "c41a8f24aba1243b2e4b63973d11cd65433388a6bd64fa6ac4c2ee9122adad7e.json"
     },
     {
-      "id": "03086d964e82fc7409b86ead1cbf8948e51d8740f849edb82b68d88c759682db",
-      "uid": "428252.v83MwqjaCbPJK7OIShJXjRKdqa5DcoJSmY,Z9O0vbx8=",
-      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
-      "subject": "Today's Wall Street Journal Print Edition",
-      "date": "Fri, 27 Nov 2026 19:09:46 +1100",
-      "is_read": false,
-      "file": "03086d964e82fc7409b86ead1cbf8948e51d8740f849edb82b68d88c759682db.json"
-    },
-    {
       "id": "d50ff1133ca64f3519b8241c3250269a3667b89c92f6d66b96f07223d1bd2440",
       "uid": "428363.QpthjaKXGP2XJj9fNF8PsZtMbbPXRdmZ46u4NgiX+,U=",
       "from_addr": "Must Reads <account@seekingalpha.com>",
@@ -847,22 +865,76 @@
       "file": "00140438ea1230792351f5691bcbec34ece87299435507d9ed00c6eb9a3f0c86.json"
     },
     {
-      "id": "3bed3ab326c304101a18650faf98a7f43e2157a13dd0c871e236f50d9d17db20",
-      "uid": "428326.4,V8WY,BROu5MgTuhCk5ChIUN5XEmAB,WoDeTVPvmt8=",
-      "from_addr": "Seeking Alpha <subscriptions@seekingalpha.com>",
-      "subject": "🟠 Take 20% off sitewide",
-      "date": "Fri, 27 Nov 2026 06:39:11 -0500",
-      "is_read": true,
-      "file": "3bed3ab326c304101a18650faf98a7f43e2157a13dd0c871e236f50d9d17db20.json"
+      "id": "55dfee5aabd64c47c6bb010da627d2d1c2e4680620f8e543e675316949b96916",
+      "uid": "429968.jgTBb0fS4DIeji94hZOZpVTwVYEPbHGkWo0CpaSFM,4=",
+      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
+      "subject": "Today's Wall Street Journal Print Edition",
+      "date": "Fri, 04 Dec 2026 19:09:47 +1100",
+      "is_read": false,
+      "file": "55dfee5aabd64c47c6bb010da627d2d1c2e4680620f8e543e675316949b96916.json"
     },
     {
-      "id": "3abd55639cdfb976e0e571a62508f19ea74216490b2864d1236ac04ab287780c",
-      "uid": "428297.or7ttMzg1PrTxyKHqEGRyI7Ryyd,7kOi7fyoqOUymRA=",
-      "from_addr": "Seeking Alpha Quiz <subscriptions@seekingalpha.com>",
-      "subject": "Investment News Quiz - Friday, Nov. 27",
-      "date": "Fri, 27 Nov 2026 05:03:43 -0500",
+      "id": "a0ee1708bdcbcfe3e5f4765ef89d57c74b052a16d2eb6ffabdc85c782a14de2b",
+      "uid": "430056.Z8GX,n2,rh8xTVpiFelrE6QaIrpIfgHu9T8mgCOfRsA=",
+      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
+      "subject": "WSJ Politics: Huang’s Senate Hearing Was Bad. Lutnick’s Might Be Worse.",
+      "date": "Fri, 04 Dec 2026 06:47:09 -0500",
       "is_read": false,
-      "file": "3abd55639cdfb976e0e571a62508f19ea74216490b2864d1236ac04ab287780c.json"
+      "file": "a0ee1708bdcbcfe3e5f4765ef89d57c74b052a16d2eb6ffabdc85c782a14de2b.json"
+    },
+    {
+      "id": "3e0e7cb3115188bde99a43a40ee673727d79eadf270d5ec34a30092733cbb3e1",
+      "uid": "430055.O2zOtlnmfUnsap4G7177Djkmv7rpL1zGkRqscqiLxAQ=",
+      "from_addr": "Seeking Alpha <subscriptions@seekingalpha.com>",
+      "subject": "See what’s moving the markets this week",
+      "date": "Fri, 04 Dec 2026 06:44:54 -0500",
+      "is_read": false,
+      "file": "3e0e7cb3115188bde99a43a40ee673727d79eadf270d5ec34a30092733cbb3e1.json"
+    },
+    {
+      "id": "f8c868aaca7e162b37f35f480c586ba2437162e7618342d2f63903cf2de91a36",
+      "uid": "430051.rYRuaiQ29HPunQ4eJgN6nltGGDGJLPS+0s9OmtSUOlM=",
+      "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+      "subject": "🛒 Markets A.M.: Potato Chips Are Trouncing Microchips. Don’t Overpay.",
+      "date": "Fri, 04 Dec 2026 06:34:53 -0500",
+      "is_read": false,
+      "file": "f8c868aaca7e162b37f35f480c586ba2437162e7618342d2f63903cf2de91a36.json"
+    },
+    {
+      "id": "1b56ef8a6f95c12e65d4468a0ed6583b1319fcd04f31631e4a138c17d3338108",
+      "uid": "430049.JRIRqNX4jhrZYgpeVwxhf7dzLK,FP+RrKKCcTqyLq+8=",
+      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+      "subject": "The Booming Economy Doesn’t Benefit All Americans",
+      "date": "Fri, 04 Dec 2026 06:30:45 -0500",
+      "is_read": false,
+      "file": "1b56ef8a6f95c12e65d4468a0ed6583b1319fcd04f31631e4a138c17d3338108.json"
+    },
+    {
+      "id": "1eeb5f46cb26abc1b1fb3dc243fe41cd81ca5e56024fe16b6d1dc83747973b0c",
+      "uid": "430046.8D7DEWRWBWLX,L2y607Ext+Ea03YtgXDuM6XtkpdIRg=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🫨 Axios AM: Trump's crises",
+      "date": "Fri, 04 Dec 2026 06:15:22 -0500",
+      "is_read": false,
+      "file": "1eeb5f46cb26abc1b1fb3dc243fe41cd81ca5e56024fe16b6d1dc83747973b0c.json"
+    },
+    {
+      "id": "e6522909983d0ad12dee2497c6fbc30dd99e1cda4cbaa8dade2a0138823bd88c",
+      "uid": "430041.zBdxOXasU6F0exujTRjfb6TbY2VgwaGPrPvgvyiqiZo=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: Huang’s All-Knowing Image Crumbles on Capitol Hill",
+      "date": "Fri, 04 Dec 2026 06:04:14 -0500",
+      "is_read": false,
+      "file": "e6522909983d0ad12dee2497c6fbc30dd99e1cda4cbaa8dade2a0138823bd88c.json"
+    },
+    {
+      "id": "98e4fc08aee67ff30a5365cab76854d3150d67ff74f4e02ee63d277a87825d7d",
+      "uid": "430017.tS00Wq138rfew5yd+WFhBu8V18kdLKWXCFr8Yw3Q8e0=",
+      "from_addr": "Seeking Alpha Quiz <subscriptions@seekingalpha.com>",
+      "subject": "Investment News Quiz - Friday, Dec. 4",
+      "date": "Fri, 04 Dec 2026 05:02:55 -0500",
+      "is_read": false,
+      "file": "98e4fc08aee67ff30a5365cab76854d3150d67ff74f4e02ee63d277a87825d7d.json"
     }
   ]
 }
