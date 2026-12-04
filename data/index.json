@@ -847,24 +847,6 @@
       "file": "09c94e3ff247c265ef6f63cc4c284fca348f0ee078ed2e241f318ce10860e23e.json"
     },
     {
-      "id": "95d2c0019c05382c5698030057d515bebbce0644e2a23a5cbebb79a397185524",
-      "uid": "428334.iv2SZi9qcgCOcLSkAyJa5yfy+ne0hvZzwWz,,hOws24=",
-      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
-      "subject": "Black Friday Resilience Meets Defensive Market Rotation",
-      "date": "Fri, 27 Nov 2026 07:26:06 -0500",
-      "is_read": true,
-      "file": "95d2c0019c05382c5698030057d515bebbce0644e2a23a5cbebb79a397185524.json"
-    },
-    {
-      "id": "00140438ea1230792351f5691bcbec34ece87299435507d9ed00c6eb9a3f0c86",
-      "uid": "428332.TKr8Ihp7gwX6,HzXWiOhHFaPKTqqqPD,lzTp+CZmer0=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🥒 Axios AM: 2028 pickle",
-      "date": "Fri, 27 Nov 2026 07:18:49 -0500",
-      "is_read": true,
-      "file": "00140438ea1230792351f5691bcbec34ece87299435507d9ed00c6eb9a3f0c86.json"
-    },
-    {
       "id": "55dfee5aabd64c47c6bb010da627d2d1c2e4680620f8e543e675316949b96916",
       "uid": "429968.jgTBb0fS4DIeji94hZOZpVTwVYEPbHGkWo0CpaSFM,4=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -872,6 +854,15 @@
       "date": "Fri, 04 Dec 2026 19:09:47 +1100",
       "is_read": true,
       "file": "55dfee5aabd64c47c6bb010da627d2d1c2e4680620f8e543e675316949b96916.json"
+    },
+    {
+      "id": "e0c07b9ebdd12c336e24a713b4d7d2f55c0ebe6b106dc217a21f2e84d4d19c6e",
+      "uid": "430064.mpbVxCJ+hQB3ryXM2tryTThgsaqJQ5daFKjHSUL0zhA=",
+      "from_addr": "Axios Markets <markets@axios.com>",
+      "subject": "🥳 23-hour party people",
+      "date": "Fri, 04 Dec 2026 07:32:14 -0500",
+      "is_read": false,
+      "file": "e0c07b9ebdd12c336e24a713b4d7d2f55c0ebe6b106dc217a21f2e84d4d19c6e.json"
     },
     {
       "id": "a0ee1708bdcbcfe3e5f4765ef89d57c74b052a16d2eb6ffabdc85c782a14de2b",
