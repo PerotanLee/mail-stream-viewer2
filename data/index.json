@@ -897,7 +897,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "🚑 Axios PM: Ambulance service slows",
       "date": "Fri, 04 Dec 2026 15:15:43 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "60aeab6487f77bcb88d55c1ec4d7d1c686ada0ed4140613926e5fb7ac1042b85.json"
     },
     {
