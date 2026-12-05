@@ -622,15 +622,6 @@
       "file": "5bf628f25d91d39d83368f8a9fd2a34ee5741c3bba3631133a733cf48658a4ca.json"
     },
     {
-      "id": "aca6c3595bcdc53277f1f569173cc340c10398ca3b031f35e5218873d6af5511",
-      "uid": "428479.,DvJKBxcAuS4PMK0ciF,60sIHutP+I2126EnIaw1+Xg=",
-      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
-      "subject": "Today's Wall Street Journal Print Edition",
-      "date": "Sat, 28 Nov 2026 19:09:46 +1100",
-      "is_read": true,
-      "file": "aca6c3595bcdc53277f1f569173cc340c10398ca3b031f35e5218873d6af5511.json"
-    },
-    {
       "id": "3165ea7901b6abf1b7e699d3f1c60801f0f5bdae20f433db8cb997a29b48b055",
       "uid": "428530.cLsNkYj0BqsQskWfYztqYmwz7femWiowW7V77rDeGCw=",
       "from_addr": "Must Reads <account@seekingalpha.com>",
@@ -665,6 +656,15 @@
       "date": "Sat, 28 Nov 2026 06:56:44 -0500",
       "is_read": false,
       "file": "d541cb5a7666ac4b1e9787a14618e7dd6228787dce0f44b5658d544c097fdaab.json"
+    },
+    {
+      "id": "77cd3635cea802862fd2006c93b7d359700f87bc2a22b616cc14bc1a7aa8fa7d",
+      "uid": "430219.NJBDm8WLXGEM0EKxHuI0jWQ9TSqtVLqupGCMMvhoukg=",
+      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
+      "subject": "Today's Wall Street Journal Print Edition",
+      "date": "Sat, 05 Dec 2026 19:09:47 +1100",
+      "is_read": false,
+      "file": "77cd3635cea802862fd2006c93b7d359700f87bc2a22b616cc14bc1a7aa8fa7d.json"
     },
     {
       "id": "316bd9d5a792f068fd4320db28e5c7838b80ef50af09b5ce17f51b85a3052293",
@@ -829,22 +829,13 @@
       "file": "c41a8f24aba1243b2e4b63973d11cd65433388a6bd64fa6ac4c2ee9122adad7e.json"
     },
     {
-      "id": "d50ff1133ca64f3519b8241c3250269a3667b89c92f6d66b96f07223d1bd2440",
-      "uid": "428363.QpthjaKXGP2XJj9fNF8PsZtMbbPXRdmZ46u4NgiX+,U=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Micron: 3.9x Earnings Is Insane",
-      "date": "Fri, 27 Nov 2026 16:06:30 -0500",
+      "id": "2727e105270f9cd57fab46c37624cc86577fd93715f54bf8861b6c46f5b5b025",
+      "uid": "430167.q++tRTVtp5F1qa2KcK+jQPlXlNCsBEucRzV7swdmdAM=",
+      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+      "subject": "Jason Zweig: Lessons From Years of Conversation With Warren Buffett",
+      "date": "Fri, 04 Dec 2026 21:15:49 -0500",
       "is_read": false,
-      "file": "d50ff1133ca64f3519b8241c3250269a3667b89c92f6d66b96f07223d1bd2440.json"
-    },
-    {
-      "id": "09c94e3ff247c265ef6f63cc4c284fca348f0ee078ed2e241f318ce10860e23e",
-      "uid": "428353.LKL8Rn3cgJ2h22goo3XbXWGpDzD7r76LjiiBq,uyy5k=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🏖️ Axios PM: New travel hot spots",
-      "date": "Fri, 27 Nov 2026 14:30:49 -0500",
-      "is_read": true,
-      "file": "09c94e3ff247c265ef6f63cc4c284fca348f0ee078ed2e241f318ce10860e23e.json"
+      "file": "2727e105270f9cd57fab46c37624cc86577fd93715f54bf8861b6c46f5b5b025.json"
     },
     {
       "id": "55dfee5aabd64c47c6bb010da627d2d1c2e4680620f8e543e675316949b96916",
@@ -854,6 +845,69 @@
       "date": "Fri, 04 Dec 2026 19:09:47 +1100",
       "is_read": true,
       "file": "55dfee5aabd64c47c6bb010da627d2d1c2e4680620f8e543e675316949b96916.json"
+    },
+    {
+      "id": "30c22a0a884e4e1916ed3b38489e4a4ac6d42497d6a5efbfd279470fec90b158",
+      "uid": "430114.APktyO9prmOm7L1QmEuQ6kS2aEdkz+OwUR,F5jdA9cs=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "🌀 Nvidia's political purgatory",
+      "date": "Fri, 04 Dec 2026 17:28:45 -0500",
+      "is_read": false,
+      "file": "30c22a0a884e4e1916ed3b38489e4a4ac6d42497d6a5efbfd279470fec90b158.json"
+    },
+    {
+      "id": "12b85b2c233135015a76721b3b21ccf2fce0a16b2d7b3ec833ce50699ee61458",
+      "uid": "430111.R1dv21ObsnPoFmB2Udi4zJziufCFU7sTcZWocwu1Ylo=",
+      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+      "subject": "Mansion Deals Alert: A James Bond-Themed Mansion Sets Delray Beach Price Record at Nearly $60 Million",
+      "date": "Fri, 04 Dec 2026 17:15:15 -0500",
+      "is_read": false,
+      "file": "12b85b2c233135015a76721b3b21ccf2fce0a16b2d7b3ec833ce50699ee61458.json"
+    },
+    {
+      "id": "2786430e50777c1093ddbe0a470a29038f0131731622c3f0dbeff3ee7af321ec",
+      "uid": "430104.ybFa,zCyXz8lRymmaRXk9Hpsp7zYDnuwQvPrryL,Nls=",
+      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+      "subject": "OpenAI Sparks Selloff",
+      "date": "Fri, 04 Dec 2026 16:29:32 -0500",
+      "is_read": false,
+      "file": "2786430e50777c1093ddbe0a470a29038f0131731622c3f0dbeff3ee7af321ec.json"
+    },
+    {
+      "id": "1d0ed0786d87a6ab60f231a3aff9fb50e3cfa1060bf3447df20e9e2b101728f2",
+      "uid": "430103.7Ug78A78qIst8x2ton4VXk0B0Bqx4syeTGI72eBDitc=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "Bitcoin's Days Are Numbered",
+      "date": "Fri, 04 Dec 2026 16:06:35 -0500",
+      "is_read": false,
+      "file": "1d0ed0786d87a6ab60f231a3aff9fb50e3cfa1060bf3447df20e9e2b101728f2.json"
+    },
+    {
+      "id": "ea7096a3c4266ec46fcfb671b55d7af2a5517e3ce7a1b39102553707ecae9d31",
+      "uid": "430099.uWKGGCJFPBMfc2yeKU2JmkHy9iXS+bV5bXiXlg+bIWE=",
+      "from_addr": "WSJ Homes <wsj-homes@interactive.wsj.com>",
+      "subject": "In San Francisco, the Asking Price Is Just a Starting Bid",
+      "date": "Fri, 04 Dec 2026 15:31:10 -0500",
+      "is_read": false,
+      "file": "ea7096a3c4266ec46fcfb671b55d7af2a5517e3ce7a1b39102553707ecae9d31.json"
+    },
+    {
+      "id": "60aeab6487f77bcb88d55c1ec4d7d1c686ada0ed4140613926e5fb7ac1042b85",
+      "uid": "430097.mBJ08BscKINUOjeZu5LZdRH2NuKCMsid88kGMvoFEwA=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🚑 Axios PM: Ambulance service slows",
+      "date": "Fri, 04 Dec 2026 15:15:43 -0500",
+      "is_read": false,
+      "file": "60aeab6487f77bcb88d55c1ec4d7d1c686ada0ed4140613926e5fb7ac1042b85.json"
+    },
+    {
+      "id": "7a281ff4b9bd674a9d20dc4614b0f433d87e1c39f812400c5258ec9c56a83d7d",
+      "uid": "430090.cURc9WGoy5dDRM9qaZkDbN5cqn62orUd,y5Dxd4hsB0=",
+      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+      "subject": "Jason Zweig: Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
+      "date": "Fri, 04 Dec 2026 14:39:26 -0500",
+      "is_read": false,
+      "file": "7a281ff4b9bd674a9d20dc4614b0f433d87e1c39f812400c5258ec9c56a83d7d.json"
     },
     {
       "id": "115f254a6238601145a11d030c39acdd6546975858b3da44e9e9ee4253b2cac2",
