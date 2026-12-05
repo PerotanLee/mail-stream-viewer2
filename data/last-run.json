@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20900 from=WSJ Homes <wsj-homes@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-05T10:17:31.911030+00:00",
-  "added": 6,
+  "updated_at": "2026-12-05T10:17:33.068521+00:00",
+  "added": 7,
   "skipped": 128,
   "scanned": 135,
-  "current": "WSJ Homes <wsj-homes@interactive.wsj.com>",
+  "current": "In San Francisco, the Asking Price Is Just a Starting Bid",
   "added_by_filter": {
-    "wsj": 4,
+    "wsj": 5,
     "axios": 1,
     "seekingalpha": 1
   },
