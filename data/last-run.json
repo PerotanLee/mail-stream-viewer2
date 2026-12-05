@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=20912 from=\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-05T10:17:22.845938+00:00",
-  "added": 3,
+  "updated_at": "2026-12-05T10:17:23.989599+00:00",
+  "added": 4,
   "skipped": 119,
   "scanned": 123,
-  "current": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+  "current": "Mansion Deals Alert: A James Bond-Themed Mansion Sets Delray Beach Price Record at Nearly $60 Million",
   "added_by_filter": {
-    "wsj": 2,
+    "wsj": 3,
     "axios": 1,
     "seekingalpha": 0
   },
