@@ -1,15 +1,22 @@
 {
   "ok": false,
   "running": true,
-  "step": "フィルタ開始",
-  "phase": "scan",
+  "step": "本文取得 num=21180 from=Must Reads <account@seekingalpha.com>",
+  "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-06T23:20:56.362126+00:00",
+  "updated_at": "2026-12-06T23:21:02.850737+00:00",
   "added": 0,
-  "skipped": 0,
-  "scanned": 0,
-  "current": "",
-  "added_by_filter": {},
-  "last_newest_num": 21141
+  "skipped": 22,
+  "scanned": 23,
+  "current": "Must Reads <account@seekingalpha.com>",
+  "added_by_filter": {
+    "wsj": 0,
+    "axios": 0,
+    "seekingalpha": 0
+  },
+  "last_newest_num": 21141,
+  "newest_num": 21202,
+  "scan_mode": "new",
+  "since": "2026-12-06T09:36:02.198403+00:00"
 }
