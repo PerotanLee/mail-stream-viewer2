@@ -1,19 +1,19 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=21059 from=Must Reads <account@seekingalpha.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-06T09:50:44.227771+00:00",
-  "added": 0,
+  "updated_at": "2026-12-06T09:50:45.660850+00:00",
+  "added": 1,
   "skipped": 82,
   "scanned": 83,
-  "current": "Must Reads <account@seekingalpha.com>",
+  "current": "Alphabet: The Market Still Prices A Search Company That No Longer Exists",
   "added_by_filter": {
     "wsj": 0,
     "axios": 0,
-    "seekingalpha": 0
+    "seekingalpha": 1
   },
   "last_newest_num": 21041,
   "newest_num": 21141,
