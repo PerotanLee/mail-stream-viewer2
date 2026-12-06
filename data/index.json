@@ -622,42 +622,6 @@
       "file": "5bf628f25d91d39d83368f8a9fd2a34ee5741c3bba3631133a733cf48658a4ca.json"
     },
     {
-      "id": "3165ea7901b6abf1b7e699d3f1c60801f0f5bdae20f433db8cb997a29b48b055",
-      "uid": "428530.cLsNkYj0BqsQskWfYztqYmwz7femWiowW7V77rDeGCw=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "The Next Decade Belongs To Boring Cash Flow",
-      "date": "Sat, 28 Nov 2026 16:06:37 -0500",
-      "is_read": false,
-      "file": "3165ea7901b6abf1b7e699d3f1c60801f0f5bdae20f433db8cb997a29b48b055.json"
-    },
-    {
-      "id": "9d60a2abc46d229be429aa149b602dc9d4828307d213b617c41335467f40b23a",
-      "uid": "428517.MozOAreEBn7T7,FzxW8tkjZifhgOmcv2Cc6vqh6xrak=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🦾 Axios AM: AI tackles the impossible",
-      "date": "Sat, 28 Nov 2026 08:39:58 -0500",
-      "is_read": true,
-      "file": "9d60a2abc46d229be429aa149b602dc9d4828307d213b617c41335467f40b23a.json"
-    },
-    {
-      "id": "df578bf7bfdeac11031c58a9fa4ee54b6d7ed9e864870ff46528357049de73ef",
-      "uid": "428513.fumG43+zSMv9KCdl3oonOjaVtlK69POlwjq9ogZ1gVQ=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: The $450 Billion Rush Into Stocks",
-      "date": "Sat, 28 Nov 2026 07:16:22 -0500",
-      "is_read": true,
-      "file": "df578bf7bfdeac11031c58a9fa4ee54b6d7ed9e864870ff46528357049de73ef.json"
-    },
-    {
-      "id": "d541cb5a7666ac4b1e9787a14618e7dd6228787dce0f44b5658d544c097fdaab",
-      "uid": "428509.XQ,DVOvDq6uJ6YMlUsDebi9fD2Rqwf1Fg1z2eWfTiL4=",
-      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
-      "subject": "What Moved Markets This Week",
-      "date": "Sat, 28 Nov 2026 06:56:44 -0500",
-      "is_read": false,
-      "file": "d541cb5a7666ac4b1e9787a14618e7dd6228787dce0f44b5658d544c097fdaab.json"
-    },
-    {
       "id": "77cd3635cea802862fd2006c93b7d359700f87bc2a22b616cc14bc1a7aa8fa7d",
       "uid": "430219.NJBDm8WLXGEM0EKxHuI0jWQ9TSqtVLqupGCMMvhoukg=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -665,6 +629,42 @@
       "date": "Sat, 05 Dec 2026 19:09:47 +1100",
       "is_read": true,
       "file": "77cd3635cea802862fd2006c93b7d359700f87bc2a22b616cc14bc1a7aa8fa7d.json"
+    },
+    {
+      "id": "7ed52d58be1b6b7dd039ec1570b59e5411282965454301edc5a7533193a4533f",
+      "uid": "430282.AauyovH072X0xxdNQ40fJjQoPkSl3Olz+JhlT2vvLQ8=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "Alphabet: The Market Still Prices A Search Company That No Longer Exists",
+      "date": "Sat, 05 Dec 2026 16:06:24 -0500",
+      "is_read": false,
+      "file": "7ed52d58be1b6b7dd039ec1570b59e5411282965454301edc5a7533193a4533f.json"
+    },
+    {
+      "id": "f12bce6c5f629e5e1fe756d1e2596a95fa94ae9742009ad0de05d40d755f5a1d",
+      "uid": "430270.5+5pui3BJob+WErSBaU,cQu3y1SL2yJajzrfbj7,aXU=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🎤 Axios AM: Big podium surprise",
+      "date": "Sat, 05 Dec 2026 09:03:16 -0500",
+      "is_read": false,
+      "file": "f12bce6c5f629e5e1fe756d1e2596a95fa94ae9742009ad0de05d40d755f5a1d.json"
+    },
+    {
+      "id": "1a61b2b2c871ddd1ac6df9be07c09b32a0cd4dedc792c1cb40d6a61cd023fa82",
+      "uid": "430264.S9KAhvTGBBOeuLlcxKjQSfwtpvX23Kl2HbkJBLnCnLE=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: Pressure Builds on Bank of America’s CEO",
+      "date": "Sat, 05 Dec 2026 07:05:02 -0500",
+      "is_read": false,
+      "file": "1a61b2b2c871ddd1ac6df9be07c09b32a0cd4dedc792c1cb40d6a61cd023fa82.json"
+    },
+    {
+      "id": "2b3a5d1c54b374ffcdc54fd1750d3ab6f906674b184576bc2b3d5444323ed5bf",
+      "uid": "430262.5x2ApsAZfxt7Fn09ddzGW5ZiHECiR5eKHYynQ74tEXI=",
+      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
+      "subject": "What Moved Markets This Week",
+      "date": "Sat, 05 Dec 2026 06:48:52 -0500",
+      "is_read": false,
+      "file": "2b3a5d1c54b374ffcdc54fd1750d3ab6f906674b184576bc2b3d5444323ed5bf.json"
     },
     {
       "id": "316bd9d5a792f068fd4320db28e5c7838b80ef50af09b5ce17f51b85a3052293",
