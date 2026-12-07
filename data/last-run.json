@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=21368 from=WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-07T16:53:06.750320+00:00",
-  "added": 5,
+  "updated_at": "2026-12-07T16:53:08.226299+00:00",
+  "added": 6,
   "skipped": 16,
   "scanned": 22,
-  "current": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+  "current": "Weighing U.S. Jobs Data and the Labor Supply",
   "added_by_filter": {
-    "wsj": 1,
+    "wsj": 2,
     "axios": 3,
     "seekingalpha": 1
   },
