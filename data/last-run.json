@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=21418 from=Axios Closer <closer@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-07T23:05:51.027459+00:00",
-  "added": 0,
+  "updated_at": "2026-12-07T23:05:52.639575+00:00",
+  "added": 1,
   "skipped": 10,
   "scanned": 11,
-  "current": "Axios Closer <closer@axios.com>",
+  "current": "🚀🚗 Failure to launch",
   "added_by_filter": {
     "wsj": 0,
-    "axios": 0,
+    "axios": 1,
     "seekingalpha": 0
   },
   "last_newest_num": 21390,
