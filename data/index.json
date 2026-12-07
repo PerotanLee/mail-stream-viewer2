@@ -802,24 +802,6 @@
       "file": "1d3f519ffe387ed68429b57876f4d3e145be652c8dd976ac27433620bb66e0f6.json"
     },
     {
-      "id": "5c440583381bdaaefac370315c6f731b3c0a60b8817dd3919f6aacf2df0287d7",
-      "uid": "428889.Zem45rC38liug+2nIQEiuSChmq50OUFRSnIxFDtoKDY=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: How Xi Made China’s Government Afraid to Govern",
-      "date": "Mon, 30 Nov 2026 06:07:00 -0500",
-      "is_read": true,
-      "file": "5c440583381bdaaefac370315c6f731b3c0a60b8817dd3919f6aacf2df0287d7.json"
-    },
-    {
-      "id": "c41a8f24aba1243b2e4b63973d11cd65433388a6bd64fa6ac4c2ee9122adad7e",
-      "uid": "428878.4XVCR+n8YtN3cTdmfDZcoBPOLQmv05PgFf5hU9caiM0=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🥊 Axios AM: Trump squeezes Bibi",
-      "date": "Mon, 30 Nov 2026 05:48:38 -0500",
-      "is_read": true,
-      "file": "c41a8f24aba1243b2e4b63973d11cd65433388a6bd64fa6ac4c2ee9122adad7e.json"
-    },
-    {
       "id": "5a9afce0e5ee822c999af40d9486145b58be9e1d100e8c6b8b1e84613e4fa152",
       "uid": "430573.iyPwbyi7DzP3MBFM7hjo4d8MQPVeh791as1fDMFqwxc=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -827,6 +809,24 @@
       "date": "Mon, 07 Dec 2026 19:09:47 +1100",
       "is_read": true,
       "file": "5a9afce0e5ee822c999af40d9486145b58be9e1d100e8c6b8b1e84613e4fa152.json"
+    },
+    {
+      "id": "c05879c51da4724a38dd00e0ed7d9cf1d5886f80f295472549e1c58572f68671",
+      "uid": "430626.ZlLFq,eaaZOOjlsab8rEMGKYB2uByMavyYVjFAC6ijo=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "⚠️ Axios AM: Post-comprehensible AI",
+      "date": "Mon, 07 Dec 2026 06:13:32 -0500",
+      "is_read": false,
+      "file": "c05879c51da4724a38dd00e0ed7d9cf1d5886f80f295472549e1c58572f68671.json"
+    },
+    {
+      "id": "3d8f34c74a1528f82cc45607096acdec4f03294c62db9cdc0c1ae88a03ea29f1",
+      "uid": "430622.8cvizToaC9PGVwLlF6BwwOEk07W,XTRNT4ZCEyxEwa4=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: The Race to Save Bitcoin",
+      "date": "Mon, 07 Dec 2026 06:05:48 -0500",
+      "is_read": false,
+      "file": "3d8f34c74a1528f82cc45607096acdec4f03294c62db9cdc0c1ae88a03ea29f1.json"
     },
     {
       "id": "2727e105270f9cd57fab46c37624cc86577fd93715f54bf8861b6c46f5b5b025",
