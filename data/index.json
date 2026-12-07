@@ -676,51 +676,6 @@
       "file": "316bd9d5a792f068fd4320db28e5c7838b80ef50af09b5ce17f51b85a3052293.json"
     },
     {
-      "id": "363cb0aae926a8048e3c1e5566741d5661fbb51b5efd8d8f786ad2d0b3550b0a",
-      "uid": "428977.Zgl90Ofur0ZnveqxwMvdp,HgN1M,a3jVkR,k29w9hH4=",
-      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
-      "subject": "Mansion Deals Alert: Potential Palm Beach Teardown Fetches Full $75 Million Asking Price",
-      "date": "Mon, 30 Nov 2026 18:03:12 -0500",
-      "is_read": false,
-      "file": "363cb0aae926a8048e3c1e5566741d5661fbb51b5efd8d8f786ad2d0b3550b0a.json"
-    },
-    {
-      "id": "52b3a8a664100af7bb87e0b5bd7522db2f93e5cd8bde0f4c3fca42aed993cb71",
-      "uid": "428964.YM9O3H,oXxaDkLi8lgmZSwKIynNsGYTOAbq3E6+wRKk=",
-      "from_addr": "Axios Closer <closer@axios.com>",
-      "subject": "👀 Nvidia's split stage",
-      "date": "Mon, 30 Nov 2026 17:09:33 -0500",
-      "is_read": true,
-      "file": "52b3a8a664100af7bb87e0b5bd7522db2f93e5cd8bde0f4c3fca42aed993cb71.json"
-    },
-    {
-      "id": "4484bed5489a832681f0285c1d0a25bf6a43bc4fe7241c497796bbfc53fd52c9",
-      "uid": "428952.Df9xDBL2mrvWBNVDZUbNhmwym2mJtpLpeEdfoRpmKR4=",
-      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
-      "subject": "Tech's Recovery Continues",
-      "date": "Mon, 30 Nov 2026 16:33:48 -0500",
-      "is_read": true,
-      "file": "4484bed5489a832681f0285c1d0a25bf6a43bc4fe7241c497796bbfc53fd52c9.json"
-    },
-    {
-      "id": "6dd121269b2d1d25089c535e71226fb4097b72df003c7313de375b8e36f984ee",
-      "uid": "428949.VZHBxGFtE+H7XWySP43g6TRZHv5dQPkfcVk6ud46dmQ=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "A Successful Retest Of The Correction Low",
-      "date": "Mon, 30 Nov 2026 16:06:35 -0500",
-      "is_read": false,
-      "file": "6dd121269b2d1d25089c535e71226fb4097b72df003c7313de375b8e36f984ee.json"
-    },
-    {
-      "id": "9855dc8e3ae12e9c7563167f4a10ce8f24300a766a183b7ebc78038cd54ac75b",
-      "uid": "428940.aUehTZOKW5Rz0HQJS+JjPZHH,58N2cAHoqtUJysXm0k=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🤖 Axios PM: AI training delay",
-      "date": "Mon, 30 Nov 2026 15:16:04 -0500",
-      "is_read": true,
-      "file": "9855dc8e3ae12e9c7563167f4a10ce8f24300a766a183b7ebc78038cd54ac75b.json"
-    },
-    {
       "id": "5a9afce0e5ee822c999af40d9486145b58be9e1d100e8c6b8b1e84613e4fa152",
       "uid": "430573.iyPwbyi7DzP3MBFM7hjo4d8MQPVeh791as1fDMFqwxc=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -728,6 +683,42 @@
       "date": "Mon, 07 Dec 2026 19:09:47 +1100",
       "is_read": true,
       "file": "5a9afce0e5ee822c999af40d9486145b58be9e1d100e8c6b8b1e84613e4fa152.json"
+    },
+    {
+      "id": "d8c363fb44ce5d0c44c8be19bd0391f735a39287b1c572f5caf0a7b07adeaa18",
+      "uid": "430692.10K8V0SDYGcnom0iWY8mcSux6bP,NyioyvehpzfmBD4=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "🚀🚗 Failure to launch",
+      "date": "Mon, 07 Dec 2026 17:30:52 -0500",
+      "is_read": false,
+      "file": "d8c363fb44ce5d0c44c8be19bd0391f735a39287b1c572f5caf0a7b07adeaa18.json"
+    },
+    {
+      "id": "fb12e1a74d2cc0603b14321c219783516370d63cdd3bdbce24a091463aa6a962",
+      "uid": "430681.xPZ,zoL+pMvaRgPblPn3gw2sBNdpg+mZvYCXFDRRKdo=",
+      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+      "subject": "Stuck on the Launchpad",
+      "date": "Mon, 07 Dec 2026 16:48:58 -0500",
+      "is_read": false,
+      "file": "fb12e1a74d2cc0603b14321c219783516370d63cdd3bdbce24a091463aa6a962.json"
+    },
+    {
+      "id": "effcbf9c2ec68daa3646f25dd57ebdc1b962c9179bc48e41c893d78acb681c04",
+      "uid": "430678.T9eepF,PnopotLKsJeQ0LrTXGDhhHtvbSwOPAJxrZjo=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "Marvell Technology: I Ran The Numbers, And The Math Says Don't Sit This Out",
+      "date": "Mon, 07 Dec 2026 16:26:31 -0500",
+      "is_read": false,
+      "file": "effcbf9c2ec68daa3646f25dd57ebdc1b962c9179bc48e41c893d78acb681c04.json"
+    },
+    {
+      "id": "62441724f26d0435b6b7131f9dae196d2c9834c9583f06e6b763289ac2d56884",
+      "uid": "430663.gz6C8Gdi+OzxWRrRU82Qx3S84jn3+5h+9p86RcPJoNU=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🚀 Axios PM: Tesla deal stalls out",
+      "date": "Mon, 07 Dec 2026 15:00:33 -0500",
+      "is_read": false,
+      "file": "62441724f26d0435b6b7131f9dae196d2c9834c9583f06e6b763289ac2d56884.json"
     },
     {
       "id": "fad7e28ff7a072dd311b3f6b3c80a6c2586735f8fc4134065dd2f759dca4a02c",
