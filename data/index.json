@@ -730,78 +730,6 @@
       "file": "4859400ce6a81c480ce27fdc1e5bba9cb6dd5ebf6a7b94fa3c5bde5f14ac13f0.json"
     },
     {
-      "id": "d929abd3dec6d1b016892d6616a8bbbb64e9a45257926439119041e9b9cca5c6",
-      "uid": "428917.MBZeWmxYFkC6dshbwF6M1wQz0iOtc8YZAfZkVK4zX1Y=",
-      "from_addr": "Dan Primack <dan@axios.com>",
-      "subject": "Axios Pro Rata: Token tumult",
-      "date": "Mon, 30 Nov 2026 09:29:49 -0500",
-      "is_read": true,
-      "file": "d929abd3dec6d1b016892d6616a8bbbb64e9a45257926439119041e9b9cca5c6.json"
-    },
-    {
-      "id": "757f8bf2fb245cb7069dc203e43bb9bcf2e3eb22ce31784b6834909a8575c003",
-      "uid": "428916.jrNHb6,VEeiFEzz36LNZYOZoXYi4+OfpLg6Wgtb+Bn4=",
-      "from_addr": "Axios AI+ <ai.plus@axios.com>",
-      "subject": "🔐 Encryption's reckoning",
-      "date": "Mon, 30 Nov 2026 09:28:21 -0500",
-      "is_read": true,
-      "file": "757f8bf2fb245cb7069dc203e43bb9bcf2e3eb22ce31784b6834909a8575c003.json"
-    },
-    {
-      "id": "87781b27bf48ac504eee3469acabea01d3ac447e4698d12778a76ee51e8719e7",
-      "uid": "428906.H3k1EwyBVfVqwTfxM7IagsAWUAdwId3pvZn,tThjVdc=",
-      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
-      "subject": "Spain's Election Redraws The Map For Europe",
-      "date": "Mon, 30 Nov 2026 07:37:39 -0500",
-      "is_read": true,
-      "file": "87781b27bf48ac504eee3469acabea01d3ac447e4698d12778a76ee51e8719e7.json"
-    },
-    {
-      "id": "a2d00c8d699202260f793926bb407200a3a25a0b1b6f1874eaa98bdc87d31b3f",
-      "uid": "428905.FMrETj0E7SYXDyZ86CAGpvyG9IUog,nZ6IR4XDtQb4Q=",
-      "from_addr": "Axios Markets <markets@axios.com>",
-      "subject": "  🎢 AI roller coaster",
-      "date": "Mon, 30 Nov 2026 07:29:09 -0500",
-      "is_read": true,
-      "file": "a2d00c8d699202260f793926bb407200a3a25a0b1b6f1874eaa98bdc87d31b3f.json"
-    },
-    {
-      "id": "4110623ecc568eb24dbe4653bae9e7076db05c674110f20423cb26cd2c60087e",
-      "uid": "428904.W0eKXBJ7Zncbq3v1YtUlukiLsicTmdOWy5VJVNRBXro=",
-      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
-      "subject": "WSJ Politics: Nvidia Drama and Schumer Vote Will Make for Wild Week on Capitol Hill",
-      "date": "Mon, 30 Nov 2026 07:12:49 -0500",
-      "is_read": true,
-      "file": "4110623ecc568eb24dbe4653bae9e7076db05c674110f20423cb26cd2c60087e.json"
-    },
-    {
-      "id": "07fa8387042f7d32b58b02cdf8b8e05c889a0e0d9d11bde7f437e92110676f0f",
-      "uid": "428898.,,,JyYmUjqckDy1LlFkgpQVVoWahLUtjzuJ+tbh0beI=",
-      "from_addr": "Seeking Alpha <subscriptions@seekingalpha.com>",
-      "subject": "Cyber Monday: 20% off everything",
-      "date": "Mon, 30 Nov 2026 06:51:05 -0500",
-      "is_read": true,
-      "file": "07fa8387042f7d32b58b02cdf8b8e05c889a0e0d9d11bde7f437e92110676f0f.json"
-    },
-    {
-      "id": "7abc13d6caf733c82758a433346dadfc9e5e641b14797864712e72e0ccba81ff",
-      "uid": "428895.BMDXf,wMWt+h9En+y60DHHmbIvAhL3DPs9VLX6kwywY=",
-      "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
-      "subject": "🏰 Markets A.M.: Companies With Wide Moats Are the Holy Grail of Investing",
-      "date": "Mon, 30 Nov 2026 06:34:13 -0500",
-      "is_read": true,
-      "file": "7abc13d6caf733c82758a433346dadfc9e5e641b14797864712e72e0ccba81ff.json"
-    },
-    {
-      "id": "1d3f519ffe387ed68429b57876f4d3e145be652c8dd976ac27433620bb66e0f6",
-      "uid": "428892.Ln4+Vbjs5mzqwCzIWrk0LNByOQOpU2xejOAnvU8AQuc=",
-      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
-      "subject": "What Happens to U.S. Economy if AI Boom Goes Bust?",
-      "date": "Mon, 30 Nov 2026 06:31:09 -0500",
-      "is_read": true,
-      "file": "1d3f519ffe387ed68429b57876f4d3e145be652c8dd976ac27433620bb66e0f6.json"
-    },
-    {
       "id": "5a9afce0e5ee822c999af40d9486145b58be9e1d100e8c6b8b1e84613e4fa152",
       "uid": "430573.iyPwbyi7DzP3MBFM7hjo4d8MQPVeh791as1fDMFqwxc=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -809,6 +737,69 @@
       "date": "Mon, 07 Dec 2026 19:09:47 +1100",
       "is_read": true,
       "file": "5a9afce0e5ee822c999af40d9486145b58be9e1d100e8c6b8b1e84613e4fa152.json"
+    },
+    {
+      "id": "db760ec3f889c40b895b613858f92428d7c52e2324a3b41b9b03021eda1cf6b3",
+      "uid": "430656.fVUoqQHMI8UcVX4+RWXBjpahImR1Co8FghmzQvw6Rtw=",
+      "from_addr": "Dan Primack <dan@axios.com>",
+      "subject": "Axios Pro Rata: Elon impasse",
+      "date": "Mon, 07 Dec 2026 09:39:11 -0500",
+      "is_read": false,
+      "file": "db760ec3f889c40b895b613858f92428d7c52e2324a3b41b9b03021eda1cf6b3.json"
+    },
+    {
+      "id": "55b996f9b78e5caee140ff56baa9694ce8066ec1b4da47e8d1a92b4b6aab9649",
+      "uid": "430655.9kfgnX1eTVmJ+U7hKamwyArH7oE7VGgcEb98Z7rMRw8=",
+      "from_addr": "Axios AI+ <ai.plus@axios.com>",
+      "subject": "🚨 Spooked spies",
+      "date": "Mon, 07 Dec 2026 09:28:18 -0500",
+      "is_read": false,
+      "file": "55b996f9b78e5caee140ff56baa9694ce8066ec1b4da47e8d1a92b4b6aab9649.json"
+    },
+    {
+      "id": "7d27e8219c0decdcb706b30a9f8a5830d3a2cd6a8af42b35300e523c71f87ba4",
+      "uid": "430647.h2pZDHPzhgFPf3NgKAxjCJHaGWfZBBIKZw+MIEN4IzM=",
+      "from_addr": "Axios Markets <markets@axios.com>",
+      "subject": "😰 Nvidia nightmare",
+      "date": "Mon, 07 Dec 2026 07:32:29 -0500",
+      "is_read": false,
+      "file": "7d27e8219c0decdcb706b30a9f8a5830d3a2cd6a8af42b35300e523c71f87ba4.json"
+    },
+    {
+      "id": "223cb052afc7f719d1a005233d83d8e944371c88392b4a4fbd113ae48e247fd3",
+      "uid": "430644.SSom8C7tsXZDn9po+q6sS,luopQLHH0CFWcyNYbwOrM=",
+      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
+      "subject": "The AI Threat To Encryption",
+      "date": "Mon, 07 Dec 2026 07:08:12 -0500",
+      "is_read": false,
+      "file": "223cb052afc7f719d1a005233d83d8e944371c88392b4a4fbd113ae48e247fd3.json"
+    },
+    {
+      "id": "b88e3c1b6f07f717f9a8a74d711eb8069364043c1c456c0e914d21e2de0bc3c3",
+      "uid": "430641.pNdU7+7t6QmkF9hRCq67Dug1oQqY+Y+Bjzhl4+HRJGU=",
+      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
+      "subject": "WSJ Politics: Trump’s Cabinet Keeps Contradicting Him on Russia",
+      "date": "Mon, 07 Dec 2026 06:53:41 -0500",
+      "is_read": false,
+      "file": "b88e3c1b6f07f717f9a8a74d711eb8069364043c1c456c0e914d21e2de0bc3c3.json"
+    },
+    {
+      "id": "e65afd9cdfedb329741dd91bb89e1c714ecb8b4e2eee224411f7b80c99bb7d0b",
+      "uid": "430637.eKVKta4FQIuamCHE3QgIYr0IJvXfzt9xhnmPF0ZN5ho=",
+      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+      "subject": "Weighing U.S. Jobs Data and the Labor Supply",
+      "date": "Mon, 07 Dec 2026 06:30:52 -0500",
+      "is_read": false,
+      "file": "e65afd9cdfedb329741dd91bb89e1c714ecb8b4e2eee224411f7b80c99bb7d0b.json"
+    },
+    {
+      "id": "f73ae0f93d519c5b15e82b8ad30ee676e495f3f3ba151e8503c90196ebe40c6a",
+      "uid": "430629.wdj1GpFVYSHqs6JkA4z5Go+wMZLHukz,Z9fO29Xghiw=",
+      "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+      "subject": "🎢 Markets A.M.: Nonstop Stock Trading Is Hazardous to Your Wealth",
+      "date": "Mon, 07 Dec 2026 06:25:16 -0500",
+      "is_read": false,
+      "file": "f73ae0f93d519c5b15e82b8ad30ee676e495f3f3ba151e8503c90196ebe40c6a.json"
     },
     {
       "id": "c05879c51da4724a38dd00e0ed7d9cf1d5886f80f295472549e1c58572f68671",
