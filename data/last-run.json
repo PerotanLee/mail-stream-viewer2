@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=21392 from=Mike Allen <mike@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-07T23:06:06.386617+00:00",
-  "added": 3,
+  "updated_at": "2026-12-07T23:06:08.881263+00:00",
+  "added": 4,
   "skipped": 33,
   "scanned": 37,
-  "current": "Mike Allen <mike@axios.com>",
+  "current": "🚀 Axios PM: Tesla deal stalls out",
   "added_by_filter": {
     "wsj": 1,
-    "axios": 1,
+    "axios": 2,
     "seekingalpha": 1
   },
   "last_newest_num": 21390,
