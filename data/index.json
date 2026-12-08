@@ -190,6 +190,24 @@
       "file": "c4eb2cfc1d35ec5c19b717a0534d112e1f335c268ffcf23fd9880d95695716db.json"
     },
     {
+      "id": "99fbd6275dfc33f9a2a7cdc5ab7826af1010beee9af5b0963e1a3d94a3e20b4f",
+      "uid": "430928.oHiYf2s,FI2d,OWdIInnBTriEEXQZiLdr26pGRMb8XA=",
+      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
+      "subject": "Congress Under Pressure To Avoid Shutdown",
+      "date": "Tue, 08 Dec 2026 07:30:17 -0500",
+      "is_read": false,
+      "file": "99fbd6275dfc33f9a2a7cdc5ab7826af1010beee9af5b0963e1a3d94a3e20b4f.json"
+    },
+    {
+      "id": "662745a12643c7139cee78c9266a181e8afc7310843117c451dd259f671aaf79",
+      "uid": "430927.IhZYcSm16VZRRA4ObWlc7jlMsfxwsMZ89Ihj+gctzL0=",
+      "from_addr": "Axios Markets <markets@axios.com>",
+      "subject": "🤔 AI's dented credibility",
+      "date": "Tue, 08 Dec 2026 07:28:35 -0500",
+      "is_read": false,
+      "file": "662745a12643c7139cee78c9266a181e8afc7310843117c451dd259f671aaf79.json"
+    },
+    {
       "id": "55943c31d94827d06c5447fe297291a07fc1cdc28b0c238202b1fdacc847bbb5",
       "uid": "430923.j3o4Ri6snlrWF5hJcRqpx5OuZtMj0G5,Oii10TZSBKY=",
       "from_addr": "\"Lingling Wei, WSJ\" <access@interactive.wsj.com>",
@@ -368,24 +386,6 @@
       "date": "Tue, 01 Dec 2026 09:28:19 -0500",
       "is_read": true,
       "file": "3667d3ed2a2a570f3278be84dea3dbe0eb54a13ed97eff285cf2b5d43c86fbf9.json"
-    },
-    {
-      "id": "06f34795314b6dd021bea5f7bee88eb6d999c72109e81b0e105b6ba8f3d314ff",
-      "uid": "429212.b2PYedpO9Iz,YQOV5XDMzLqrhLNz7r4VjpaNY6Ruyo4=",
-      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
-      "subject": "Jensen Huang's Big Week On Capitol Hill",
-      "date": "Tue, 01 Dec 2026 07:43:27 -0500",
-      "is_read": true,
-      "file": "06f34795314b6dd021bea5f7bee88eb6d999c72109e81b0e105b6ba8f3d314ff.json"
-    },
-    {
-      "id": "da87774ab9495953d141151d057514e621f42ffe8a040238be465bb76f2a0b8b",
-      "uid": "429211.a22SkRYjDQV89eRLDE5j380qWySfcMEBCwTrihxAdi4=",
-      "from_addr": "Axios Markets <markets@axios.com>",
-      "subject": "📈 Oh, Gluts!",
-      "date": "Tue, 01 Dec 2026 07:28:58 -0500",
-      "is_read": true,
-      "file": "da87774ab9495953d141151d057514e621f42ffe8a040238be465bb76f2a0b8b.json"
     },
     {
       "id": "c3ce74c3428d82ae1de6d10f0675d2ef4f536180b4f6855f25625b1d32eba7e5",
