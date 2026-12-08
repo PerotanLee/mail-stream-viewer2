@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=21609 from=\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-08T12:13:16.443706+00:00",
-  "added": 2,
+  "updated_at": "2026-12-08T12:13:17.846857+00:00",
+  "added": 3,
   "skipped": 11,
   "scanned": 14,
-  "current": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+  "current": "🪙 Markets A.M.: Gold Can Glitter Again, but Be Careful What You Wish For",
   "added_by_filter": {
-    "wsj": 2,
+    "wsj": 3,
     "axios": 0,
     "seekingalpha": 0
   },
