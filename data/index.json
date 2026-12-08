@@ -190,6 +190,33 @@
       "file": "c4eb2cfc1d35ec5c19b717a0534d112e1f335c268ffcf23fd9880d95695716db.json"
     },
     {
+      "id": "8502e96c9bafbad52a40bb68f44bf37de1310a08026e1c75b243115fbb2f8af0",
+      "uid": "430979.A6vIrgS9e9ZGPAC7NPqBJK,6xNuDiYkeJVEC4ai+ksg=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "🇨🇳 Nvidia's China cloud",
+      "date": "Tue, 08 Dec 2026 17:13:01 -0500",
+      "is_read": false,
+      "file": "8502e96c9bafbad52a40bb68f44bf37de1310a08026e1c75b243115fbb2f8af0.json"
+    },
+    {
+      "id": "b5e9c036c2c5e03b2e221a41bfe00db1567a76264f1bb0d7e904e300ce6763a0",
+      "uid": "430969.rPCHNgtZ11ynCE27JIBDD,PUOEllXadM5UHdwzk203I=",
+      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+      "subject": "Mansion Deals Alert: A California Mansion With a Moat and 1,000-Square-Foot Closet Asks $135 Million",
+      "date": "Tue, 08 Dec 2026 16:50:29 -0500",
+      "is_read": false,
+      "file": "b5e9c036c2c5e03b2e221a41bfe00db1567a76264f1bb0d7e904e300ce6763a0.json"
+    },
+    {
+      "id": "66a22e533e438b2c622ff03b011824705be6b3d6097f07a82627b8f12adc546c",
+      "uid": "430966.hpZLYOzT,eaQq7LZqY3NnYCIArMMsKluPmqog72GM3g=",
+      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+      "subject": "Fed Decision Looms",
+      "date": "Tue, 08 Dec 2026 16:39:12 -0500",
+      "is_read": false,
+      "file": "66a22e533e438b2c622ff03b011824705be6b3d6097f07a82627b8f12adc546c.json"
+    },
+    {
       "id": "a36ee12177df7ddaad02ec4602b1f113b44b80cde3200563a96849d29a472e8b",
       "uid": "430954.c1WD8dwHMntHs4TUttMspkEIBkrBh4wlkd7INR4WXVs=",
       "from_addr": "Must Reads <account@seekingalpha.com>",
@@ -368,24 +395,6 @@
       "date": "Tue, 01 Dec 2026 17:26:14 -0500",
       "is_read": true,
       "file": "0d2942cb2da4149e5ad6acec22089e21ff6c55177a494e00c314cdf74f83297c.json"
-    },
-    {
-      "id": "6d86d29a95e4c37336eeb5939c06e1a79f237e246f6b98fc7320af3ba0961aaa",
-      "uid": "429257.zC7T+fXXZmaWza2F8B9sJLqTAhfPscDdwjCa9+pcKBI=",
-      "from_addr": "Axios Closer <closer@axios.com>",
-      "subject": "🐘 Show goes on",
-      "date": "Tue, 01 Dec 2026 17:08:58 -0500",
-      "is_read": true,
-      "file": "6d86d29a95e4c37336eeb5939c06e1a79f237e246f6b98fc7320af3ba0961aaa.json"
-    },
-    {
-      "id": "d0c60ea62b8634aae783ecb9a517c41e2211a2b5d28f179250c579fe91f5a12d",
-      "uid": "429246.DrgVM,g+k1tGQtr4CXIags6PYhKJ0mQMIIWA5Yrf+Y0=",
-      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
-      "subject": "Huang on the Hill",
-      "date": "Tue, 01 Dec 2026 16:41:15 -0500",
-      "is_read": true,
-      "file": "d0c60ea62b8634aae783ecb9a517c41e2211a2b5d28f179250c579fe91f5a12d.json"
     },
     {
       "id": "c3ce74c3428d82ae1de6d10f0675d2ef4f536180b4f6855f25625b1d32eba7e5",
