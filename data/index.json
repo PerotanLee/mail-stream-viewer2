@@ -190,6 +190,51 @@
       "file": "c4eb2cfc1d35ec5c19b717a0534d112e1f335c268ffcf23fd9880d95695716db.json"
     },
     {
+      "id": "1931c85dc83933c36320df6083cb6b24116d163e46a680c93d05e70787ada045",
+      "uid": "430942.Cz0mqjahM,v98SK8cFbqgiylvHHy4YBJ+u9K7+xtelE=",
+      "from_addr": "WSJ AI & Business <access@interactive.wsj.com>",
+      "subject": "OpenAI’s Ill-Timed Trouble",
+      "date": "Tue, 08 Dec 2026 12:06:07 -0500",
+      "is_read": false,
+      "file": "1931c85dc83933c36320df6083cb6b24116d163e46a680c93d05e70787ada045.json"
+    },
+    {
+      "id": "d6339657f970b2449ea473f81728280b64db39006660c9f3963df845291a46cb",
+      "uid": "430940.DOpU,VyLUfwMYhZO,sLCWVvEqUiT2cqpktHjy,KuQD0=",
+      "from_addr": "Axios Macro <macro@axios.com>",
+      "subject": "🏦 Fed on deck",
+      "date": "Tue, 08 Dec 2026 11:58:22 -0500",
+      "is_read": false,
+      "file": "d6339657f970b2449ea473f81728280b64db39006660c9f3963df845291a46cb.json"
+    },
+    {
+      "id": "4393c301d7dc131586913541d153c93ad0214335a97ee61680e40c950a5ef6e0",
+      "uid": "430939.IZzSIAMoJFIZM8Mf3ogZS97ai+TQw3JxkTQRRwY5juM=",
+      "from_addr": "Axios <newsletters@axios.com>",
+      "subject": "🎯 Help shape Axios’ next chapter",
+      "date": "Tue, 08 Dec 2026 11:00:35 -0500",
+      "is_read": false,
+      "file": "4393c301d7dc131586913541d153c93ad0214335a97ee61680e40c950a5ef6e0.json"
+    },
+    {
+      "id": "50032666d33caec8fb1030b65b8f3ddfaca30404c20aad23c58ba2f0cdd8ba11",
+      "uid": "430937.8WKEIVInbY6daJYxslFRxW8rrWQicKtXzms9Lj79Xd0=",
+      "from_addr": "Dan Primack <dan@axios.com>",
+      "subject": "Axios Pro Rata: Nvidia's secret deal",
+      "date": "Tue, 08 Dec 2026 10:08:07 -0500",
+      "is_read": false,
+      "file": "50032666d33caec8fb1030b65b8f3ddfaca30404c20aad23c58ba2f0cdd8ba11.json"
+    },
+    {
+      "id": "7a458aef3f7c13d199733f87dcd3267f96c5a681e967eedceddde79d6ebc4751",
+      "uid": "430934.ZqGjwtl8TroXU,va,okx,ycS7bCgxWdIAgeJ9lj8EFU=",
+      "from_addr": "Axios AI+ <ai.plus@axios.com>",
+      "subject": "🔻 Valuation reality check",
+      "date": "Tue, 08 Dec 2026 09:28:23 -0500",
+      "is_read": false,
+      "file": "7a458aef3f7c13d199733f87dcd3267f96c5a681e967eedceddde79d6ebc4751.json"
+    },
+    {
       "id": "99fbd6275dfc33f9a2a7cdc5ab7826af1010beee9af5b0963e1a3d94a3e20b4f",
       "uid": "430928.oHiYf2s,FI2d,OWdIInnBTriEEXQZiLdr26pGRMb8XA=",
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
@@ -341,51 +386,6 @@
       "date": "Tue, 01 Dec 2026 15:15:32 -0500",
       "is_read": true,
       "file": "ed63026ea7f8d75829c3c2b4317f669d7118f6b4cb4acb056bf562f9380569c2.json"
-    },
-    {
-      "id": "61745e7dff72890f802747b805ab57abc3b431a23ce663947df5f44e35cd83c7",
-      "uid": "429225.NeoEFZeOLx3yGnGH12UJR0x7C0zDkf+czX4pNuhHQng=",
-      "from_addr": "WSJ AI & Business <access@interactive.wsj.com>",
-      "subject": "Nvidia's Board Trouble",
-      "date": "Tue, 01 Dec 2026 12:06:11 -0500",
-      "is_read": true,
-      "file": "61745e7dff72890f802747b805ab57abc3b431a23ce663947df5f44e35cd83c7.json"
-    },
-    {
-      "id": "6fda915d2d3d3408dacc62b83f6a3b33cfcec838bba381d76499994a2d934669",
-      "uid": "429224.2CrfbZOLpTuVB1LTJR3OfK7eHzuM8cZDNzKTyzSwDk0=",
-      "from_addr": "Axios Macro <macro@axios.com>",
-      "subject": "📉 Demographic shocker",
-      "date": "Tue, 01 Dec 2026 11:58:23 -0500",
-      "is_read": true,
-      "file": "6fda915d2d3d3408dacc62b83f6a3b33cfcec838bba381d76499994a2d934669.json"
-    },
-    {
-      "id": "091e21ef8f9060d20069e3ac490aef96e57b561347b85902dc54af0bd560f1f3",
-      "uid": "429223.Tg209Flm8bMZpui1haSfDDxQ9hRd8wAbfETtFg28jP8=",
-      "from_addr": "\"Jason Zweig, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The Intelligent Investor: The Forgotten Prehistory of Private Funds",
-      "date": "Tue, 01 Dec 2026 11:03:04 -0500",
-      "is_read": true,
-      "file": "091e21ef8f9060d20069e3ac490aef96e57b561347b85902dc54af0bd560f1f3.json"
-    },
-    {
-      "id": "8e490c0e7994f468bba2522b401d21b476c769a8e069e81ea33caf5973150bff",
-      "uid": "429221.bHej5DzWwr881eRXDG7L5H+lHjNK+b658K+qXGdYSS4=",
-      "from_addr": "Dan Primack <dan@axios.com>",
-      "subject": "Axios Pro Rata: Trump Account math",
-      "date": "Tue, 01 Dec 2026 10:07:42 -0500",
-      "is_read": true,
-      "file": "8e490c0e7994f468bba2522b401d21b476c769a8e069e81ea33caf5973150bff.json"
-    },
-    {
-      "id": "3667d3ed2a2a570f3278be84dea3dbe0eb54a13ed97eff285cf2b5d43c86fbf9",
-      "uid": "429220.bOyJn+PzvHHtbpqwcWps04wQZGPMjcWlmJVr25k,AEw=",
-      "from_addr": "Axios AI+ <ai.plus@axios.com>",
-      "subject": "🔐 AI's lockpick",
-      "date": "Tue, 01 Dec 2026 09:28:19 -0500",
-      "is_read": true,
-      "file": "3667d3ed2a2a570f3278be84dea3dbe0eb54a13ed97eff285cf2b5d43c86fbf9.json"
     },
     {
       "id": "c3ce74c3428d82ae1de6d10f0675d2ef4f536180b4f6855f25625b1d32eba7e5",
