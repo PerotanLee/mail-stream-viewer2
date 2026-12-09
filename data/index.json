@@ -1,6 +1,15 @@
 {
   "emails": [
     {
+      "id": "c5b2ddf1e9f2e6f690e498aea81ac54d8435d3e84a30579852f4c9f103b67506",
+      "uid": "431138.PskqUjYAXEV6tTOvhCxS8yK3GuGDLTuFwoF27KqubrA=",
+      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
+      "subject": "Today's Wall Street Journal Print Edition",
+      "date": "Wed, 09 Dec 2026 19:09:49 +1100",
+      "is_read": false,
+      "file": "c5b2ddf1e9f2e6f690e498aea81ac54d8435d3e84a30579852f4c9f103b67506.json"
+    },
+    {
       "id": "91fb009323683f611ddd1c94e5cd2bc91118eae40c35aba481cebaf51b9ec5e6",
       "uid": "429581.MG2TV5dfCPFnl6txV9iNInV9UtqnUYo6bWqsjO2X6Go=",
       "from_addr": "Mike Allen <mike@axios.com>",
@@ -17,15 +26,6 @@
       "date": "Wed, 02 Dec 2026 19:45:13 -0500",
       "is_read": false,
       "file": "797f1ddfcd3caeb929dfe9305eab3d97f7f3e904ce76aa9f62ce08c08ccb7ff6.json"
-    },
-    {
-      "id": "502a6de6b4c9c6881536b49b7e6efd69a47dfa9ded70aabc99266a7a86e2d339",
-      "uid": "429402.n1emzHUA2rZ+kCOddKXXx9Xfi+HbbYov64Yv+K0zG0M=",
-      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
-      "subject": "Today's Wall Street Journal Print Edition",
-      "date": "Wed, 02 Dec 2026 19:09:48 +1100",
-      "is_read": true,
-      "file": "502a6de6b4c9c6881536b49b7e6efd69a47dfa9ded70aabc99266a7a86e2d339.json"
     },
     {
       "id": "d777280ddda05a41e05ec3beae532f2dbd7a4108ccf6bc1d281e2368cc157812",
