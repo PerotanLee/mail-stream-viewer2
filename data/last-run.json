@@ -1,19 +1,19 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=21909 from=Must Reads <account@seekingalpha.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-09T22:49:14.967827+00:00",
-  "added": 1,
+  "updated_at": "2026-12-09T22:49:16.589002+00:00",
+  "added": 2,
   "skipped": 19,
   "scanned": 21,
-  "current": "Must Reads <account@seekingalpha.com>",
+  "current": "The Fed's Coming Debt Trap Is Creating A Golden Buying Opportunity",
   "added_by_filter": {
     "wsj": 1,
     "axios": 0,
-    "seekingalpha": 0
+    "seekingalpha": 1
   },
   "last_newest_num": 21901,
   "newest_num": 21929,
