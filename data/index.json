@@ -10,6 +10,33 @@
       "file": "c5b2ddf1e9f2e6f690e498aea81ac54d8435d3e84a30579852f4c9f103b67506.json"
     },
     {
+      "id": "cb240154c9a791b114e138d462de33834352296108587eaeb6d1deb3fbbffc26",
+      "uid": "431254.85pYPR7tvhjKsLjQQTpnW7LvBuxmHfFYuWk0NuDrpzY=",
+      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+      "subject": "Fed vs. Inflation",
+      "date": "Wed, 09 Dec 2026 16:25:10 -0500",
+      "is_read": false,
+      "file": "cb240154c9a791b114e138d462de33834352296108587eaeb6d1deb3fbbffc26.json"
+    },
+    {
+      "id": "492a3592203d30fb939d57284e850cb139f5bf4fe1b82b9b3ac470be9f215b67",
+      "uid": "431250.PQkqwz0xu9sG+TL7mYV6ESvRn6cBRf0UfPK4dLcCgEI=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "The Fed's Coming Debt Trap Is Creating A Golden Buying Opportunity",
+      "date": "Wed, 09 Dec 2026 16:06:52 -0500",
+      "is_read": false,
+      "file": "492a3592203d30fb939d57284e850cb139f5bf4fe1b82b9b3ac470be9f215b67.json"
+    },
+    {
+      "id": "ced93633ec18d2d39616332d7653bdd1f7f5fbfcfd9ff66fd0a5eb54816fc2b2",
+      "uid": "431242.z028ai+MTTIwHnAtvgd4JSkylKZE733IWqJcSI3yQv8=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🗳️ Axios PM: Obama's '28 advice",
+      "date": "Wed, 09 Dec 2026 15:17:07 -0500",
+      "is_read": false,
+      "file": "ced93633ec18d2d39616332d7653bdd1f7f5fbfcfd9ff66fd0a5eb54816fc2b2.json"
+    },
+    {
       "id": "3e2d1c40a6cf41821e9b6447bed4ad8fcacade0bf57c9ebf2ec6f0b798f0d621",
       "uid": "431234.OhlGrx,QgeLD4FMv6cWATeeKwmdiIvhxqQq8USB3oRs=",
       "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
@@ -134,51 +161,6 @@
       "date": "Wed, 02 Dec 2026 19:45:13 -0500",
       "is_read": false,
       "file": "797f1ddfcd3caeb929dfe9305eab3d97f7f3e904ce76aa9f62ce08c08ccb7ff6.json"
-    },
-    {
-      "id": "d777280ddda05a41e05ec3beae532f2dbd7a4108ccf6bc1d281e2368cc157812",
-      "uid": "429525.XMGUPVMwCBV30X9lHgKbAJwFiBpxcpv7bzOySV5h1KM=",
-      "from_addr": "Axios Closer <closer@axios.com>",
-      "subject": "🤨 Buffett's superstar aversion",
-      "date": "Wed, 02 Dec 2026 17:13:00 -0500",
-      "is_read": true,
-      "file": "d777280ddda05a41e05ec3beae532f2dbd7a4108ccf6bc1d281e2368cc157812.json"
-    },
-    {
-      "id": "be411e027bf0ef40c2f206bca519e279ceb56b5eb52e9593fd69849415b18406",
-      "uid": "429512.1veNNc1NAuNaNf9w4Yl8BsHIn8ruOe00swNguCpbmHY=",
-      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
-      "subject": "Nvidia Under Scrutiny",
-      "date": "Wed, 02 Dec 2026 16:28:28 -0500",
-      "is_read": true,
-      "file": "be411e027bf0ef40c2f206bca519e279ceb56b5eb52e9593fd69849415b18406.json"
-    },
-    {
-      "id": "ca51df2c0a272dd891a070d600912707529373430ead549fa6d84458d49588aa",
-      "uid": "429506.i3LL4AhhhOPxbJzhsrz9ugfFAyGVZTsAou1jPMP1r1o=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Micron Stock: I'm Betting Big That History Repeats Itself",
-      "date": "Wed, 02 Dec 2026 16:06:46 -0500",
-      "is_read": false,
-      "file": "ca51df2c0a272dd891a070d600912707529373430ead549fa6d84458d49588aa.json"
-    },
-    {
-      "id": "b5ac0e3dc415ac8790b0571fc83d76105671491a69db3502dffa346fd4549da7",
-      "uid": "429496.SWnk8qgCYemmbkgBkwCqQwY,epptXs0qbPu2OVmlBpA=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🇮🇷 Axios PM: Iran hack threat",
-      "date": "Wed, 02 Dec 2026 15:15:31 -0500",
-      "is_read": true,
-      "file": "b5ac0e3dc415ac8790b0571fc83d76105671491a69db3502dffa346fd4549da7.json"
-    },
-    {
-      "id": "8e566870a5e7f837c5500a26a1239fcddc1fbc9d462babc85753ffef25a0aaf5",
-      "uid": "429494.WdAjtLJZJFb3NsV8tuR8vXiT3,WJyFRTvfd4gPh,Gtw=",
-      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
-      "subject": "Jason Zweig: How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
-      "date": "Wed, 02 Dec 2026 15:07:16 -0500",
-      "is_read": false,
-      "file": "8e566870a5e7f837c5500a26a1239fcddc1fbc9d462babc85753ffef25a0aaf5.json"
     },
     {
       "id": "22abfdde9d7d9dcc55faada382d5db7c40411bc1288953270b89bc736edcc7ec",
