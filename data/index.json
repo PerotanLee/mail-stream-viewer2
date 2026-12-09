@@ -10,6 +10,24 @@
       "file": "c5b2ddf1e9f2e6f690e498aea81ac54d8435d3e84a30579852f4c9f103b67506.json"
     },
     {
+      "id": "3e2d1c40a6cf41821e9b6447bed4ad8fcacade0bf57c9ebf2ec6f0b798f0d621",
+      "uid": "431234.OhlGrx,QgeLD4FMv6cWATeeKwmdiIvhxqQq8USB3oRs=",
+      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+      "subject": "Mansion Deals Alert: A Riverfront Compound on One of Aspen’s Most Exclusive Streets Asks $89 Million",
+      "date": "Wed, 09 Dec 2026 12:15:15 -0500",
+      "is_read": false,
+      "file": "3e2d1c40a6cf41821e9b6447bed4ad8fcacade0bf57c9ebf2ec6f0b798f0d621.json"
+    },
+    {
+      "id": "6e8194627535a5da42f38694cebc05bac239430d251afb699b2e43fa1baf0dd4",
+      "uid": "431232.InyjGajMdCPqrF55gQ,D0GJAQGEc,C+gBKV6DiPXhmw=",
+      "from_addr": "Axios Macro <macro@axios.com>",
+      "subject": "🤔 Un-MAGAfied Fed",
+      "date": "Wed, 09 Dec 2026 11:58:26 -0500",
+      "is_read": false,
+      "file": "6e8194627535a5da42f38694cebc05bac239430d251afb699b2e43fa1baf0dd4.json"
+    },
+    {
       "id": "14b3d47c73455d61d2402fce8eef3cc8af71a9c8469a56a2894e0ad0f2269589",
       "uid": "431225.dFNqK2PpWz9cdFEItbmv3BYt6r4VTiICASorwUPdiP8=",
       "from_addr": "WSJ Real Estate <access@interactive.wsj.com>",
@@ -161,15 +179,6 @@
       "date": "Wed, 02 Dec 2026 15:07:16 -0500",
       "is_read": false,
       "file": "8e566870a5e7f837c5500a26a1239fcddc1fbc9d462babc85753ffef25a0aaf5.json"
-    },
-    {
-      "id": "8bb8791fe1f7af0dfba10c209d6243d473f785c4ea520381f7a7559ac4979451",
-      "uid": "429490.MtEjkMl8bho9Q0dwXHq3ULpCdsb8vcWZtJDNq29qW00=",
-      "from_addr": "Axios Macro <macro@axios.com>",
-      "subject": "Buffettonomics 101",
-      "date": "Wed, 02 Dec 2026 11:58:24 -0500",
-      "is_read": true,
-      "file": "8bb8791fe1f7af0dfba10c209d6243d473f785c4ea520381f7a7559ac4979451.json"
     },
     {
       "id": "22abfdde9d7d9dcc55faada382d5db7c40411bc1288953270b89bc736edcc7ec",
