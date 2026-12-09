@@ -10,6 +10,24 @@
       "file": "c5b2ddf1e9f2e6f690e498aea81ac54d8435d3e84a30579852f4c9f103b67506.json"
     },
     {
+      "id": "209b0359424b3798475d0f502b8527035a62d6c85bad1d33225576cb62e56d72",
+      "uid": "431198.JFamLYsbi54Ai1UtNSQno1YtjqHJLneoIRRzX4i2hsE=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: The AI Drag on Stocks Is Worse Than It Looks",
+      "date": "Wed, 09 Dec 2026 06:11:29 -0500",
+      "is_read": false,
+      "file": "209b0359424b3798475d0f502b8527035a62d6c85bad1d33225576cb62e56d72.json"
+    },
+    {
+      "id": "7e38196035c19b0b3bceed9e61de1a8b14a1ae533a6740d4671c751424881e4e",
+      "uid": "431193.dHFWMIBaTJVHJNrppDiSfY+jOG9hhdpytsMllRdGeUQ=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🌉 Axios AM: San Francisco's AI whiplash",
+      "date": "Wed, 09 Dec 2026 06:03:18 -0500",
+      "is_read": false,
+      "file": "7e38196035c19b0b3bceed9e61de1a8b14a1ae533a6740d4671c751424881e4e.json"
+    },
+    {
       "id": "91fb009323683f611ddd1c94e5cd2bc91118eae40c35aba481cebaf51b9ec5e6",
       "uid": "429581.MG2TV5dfCPFnl6txV9iNInV9UtqnUYo6bWqsjO2X6Go=",
       "from_addr": "Mike Allen <mike@axios.com>",
@@ -161,24 +179,6 @@
       "date": "Wed, 02 Dec 2026 06:42:59 -0500",
       "is_read": true,
       "file": "abe7fefa779b0b58bf4f4aa175abf06f56df085cf1e8f136a8f7a6c8814fc18c.json"
-    },
-    {
-      "id": "5d771524864c78c9a92ffd8fc7f6f9870ea4f78c680845dd4e28ec1cc3bbf812",
-      "uid": "429458.BIodU42Gr,NAGV7sUcd967MvZE9+nOZLNnMOWfd2yzM=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: Warren Buffett’s Legacy—and the Bets That Built It",
-      "date": "Wed, 02 Dec 2026 06:14:01 -0500",
-      "is_read": true,
-      "file": "5d771524864c78c9a92ffd8fc7f6f9870ea4f78c680845dd4e28ec1cc3bbf812.json"
-    },
-    {
-      "id": "53387408aec9a6d824dfab1a51c0bd3389244bede32abdea43a03164fc065dad",
-      "uid": "429450.LO6yzKqqYsZJlkJmHaq3k1HVzTGgZNzHBXNQNrIbKCk=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🤖 Axios AM: Stop us, please!",
-      "date": "Wed, 02 Dec 2026 05:42:17 -0500",
-      "is_read": true,
-      "file": "53387408aec9a6d824dfab1a51c0bd3389244bede32abdea43a03164fc065dad.json"
     },
     {
       "id": "22abfdde9d7d9dcc55faada382d5db7c40411bc1288953270b89bc736edcc7ec",
