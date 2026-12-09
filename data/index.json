@@ -10,6 +10,78 @@
       "file": "c5b2ddf1e9f2e6f690e498aea81ac54d8435d3e84a30579852f4c9f103b67506.json"
     },
     {
+      "id": "14b3d47c73455d61d2402fce8eef3cc8af71a9c8469a56a2894e0ad0f2269589",
+      "uid": "431225.dFNqK2PpWz9cdFEItbmv3BYt6r4VTiICASorwUPdiP8=",
+      "from_addr": "WSJ Real Estate <access@interactive.wsj.com>",
+      "subject": "The Apartment-Debt Problem Claims Its First Banking Victim",
+      "date": "Wed, 09 Dec 2026 10:03:38 -0500",
+      "is_read": false,
+      "file": "14b3d47c73455d61d2402fce8eef3cc8af71a9c8469a56a2894e0ad0f2269589.json"
+    },
+    {
+      "id": "df38ad4444109ab44b9b8e60441b1245eb3a1f622196be27d7ebcbc03ddb1c7c",
+      "uid": "431224.aWEAi7+0Xy85DRDOoDufJtkszB4mteRO,VQcjJjbdr0=",
+      "from_addr": "Dan Primack <dan@axios.com>",
+      "subject": "Axios Pro Rata: CAC cash",
+      "date": "Wed, 09 Dec 2026 09:58:51 -0500",
+      "is_read": false,
+      "file": "df38ad4444109ab44b9b8e60441b1245eb3a1f622196be27d7ebcbc03ddb1c7c.json"
+    },
+    {
+      "id": "cab832f027efcf6493f9567110a4952a1305effbf81ff4f8a811ab28489cabc5",
+      "uid": "431221.+05P+73hBFZUJD7cD9bon7Ee1B0wMKSkxKYibcXz84Q=",
+      "from_addr": "Axios AI+ <ai.plus@axios.com>",
+      "subject": "🌉 San Francisco's two minds",
+      "date": "Wed, 09 Dec 2026 09:28:18 -0500",
+      "is_read": false,
+      "file": "cab832f027efcf6493f9567110a4952a1305effbf81ff4f8a811ab28489cabc5.json"
+    },
+    {
+      "id": "3a7ccfc84a1d7d7012625e37dddde14230ece4abe6c4b89bcd186ee2f39b5f59",
+      "uid": "431215.9LQrg6TmE4YXF1gVnbbZvu7TYs6MCroNu8ShnHBtwig=",
+      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
+      "subject": "Investors Await Fed's Dot Plot",
+      "date": "Wed, 09 Dec 2026 07:35:04 -0500",
+      "is_read": false,
+      "file": "3a7ccfc84a1d7d7012625e37dddde14230ece4abe6c4b89bcd186ee2f39b5f59.json"
+    },
+    {
+      "id": "889ed6ca393069ff8b199c45e8182f0360ad6d54da3c8202f52860edb22345c7",
+      "uid": "431214.YXATDnNiITNOO3ASiVk1WNxoemK8+FiyLrWVp8SuNoU=",
+      "from_addr": "Axios Markets <markets@axios.com>",
+      "subject": "🍳 Alt-nest eggs",
+      "date": "Wed, 09 Dec 2026 07:29:05 -0500",
+      "is_read": false,
+      "file": "889ed6ca393069ff8b199c45e8182f0360ad6d54da3c8202f52860edb22345c7.json"
+    },
+    {
+      "id": "fad7839fa254f5e2fcbad8d4751080a5c5c4be1f351a6617b5392c2bbf15d470",
+      "uid": "431206.pAtnuk6Db+OYElyJCLAgLze6yjVERhhAnbrh+VqNl5M=",
+      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
+      "subject": "WSJ Politics: AOC Makes Her Move. Who Will Be Next?",
+      "date": "Wed, 09 Dec 2026 06:58:53 -0500",
+      "is_read": false,
+      "file": "fad7839fa254f5e2fcbad8d4751080a5c5c4be1f351a6617b5392c2bbf15d470.json"
+    },
+    {
+      "id": "07fd746dfbe22ce3388b340b1cea04130bfab0761687ec3bfdbcc3f20aab0df3",
+      "uid": "431203.kG0tetkxwZaSKOHOzHUmS6gm6El2GklrUnhcpGcbmwY=",
+      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+      "subject": "Seeking Clues in the Projections of Central-Bank Officials",
+      "date": "Wed, 09 Dec 2026 06:32:57 -0500",
+      "is_read": false,
+      "file": "07fd746dfbe22ce3388b340b1cea04130bfab0761687ec3bfdbcc3f20aab0df3.json"
+    },
+    {
+      "id": "14ced2a5ee26afdf4951293ab98983b104d9b8794613bcdcad79e48f23bf5bdd",
+      "uid": "431202.Sugq0SnC08bh31vrpzCYOjcudoMc9++Pw5kjBEfVAIg=",
+      "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+      "subject": "⚖️ Markets A.M.: This Successful Index Is Due for Another Run",
+      "date": "Wed, 09 Dec 2026 06:31:45 -0500",
+      "is_read": false,
+      "file": "14ced2a5ee26afdf4951293ab98983b104d9b8794613bcdcad79e48f23bf5bdd.json"
+    },
+    {
       "id": "209b0359424b3798475d0f502b8527035a62d6c85bad1d33225576cb62e56d72",
       "uid": "431198.JFamLYsbi54Ai1UtNSQno1YtjqHJLneoIRRzX4i2hsE=",
       "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
@@ -98,87 +170,6 @@
       "date": "Wed, 02 Dec 2026 11:58:24 -0500",
       "is_read": true,
       "file": "8bb8791fe1f7af0dfba10c209d6243d473f785c4ea520381f7a7559ac4979451.json"
-    },
-    {
-      "id": "137aa7e28a646ea92f3982be3191c383dddb4e4668e983540477da5f7f7e71f0",
-      "uid": "429487.BRyhDAhujqH1Zk0+bxHgaLDLqpZiHQEGVOk3HWs9+B4=",
-      "from_addr": "Axios <newsletters@axios.com>",
-      "subject": "🤖 Mustafa Suleyman on “The Axios Show”",
-      "date": "Wed, 02 Dec 2026 11:34:13 -0500",
-      "is_read": true,
-      "file": "137aa7e28a646ea92f3982be3191c383dddb4e4668e983540477da5f7f7e71f0.json"
-    },
-    {
-      "id": "ffdd665d071f38c432e0cbdfe5597f01f7c264651b294d7f93f7da5e9ef2419f",
-      "uid": "429483.bKCs2QOxlUGlNRPka564cNbLM+FNR122xgg1yygyElA=",
-      "from_addr": "WSJ Real Estate <access@interactive.wsj.com>",
-      "subject": "A Lending Trap Is Punishing Apartment Investors",
-      "date": "Wed, 02 Dec 2026 10:06:05 -0500",
-      "is_read": true,
-      "file": "ffdd665d071f38c432e0cbdfe5597f01f7c264651b294d7f93f7da5e9ef2419f.json"
-    },
-    {
-      "id": "a0a37fe34d05a9b952f7000e57e6e776a099a19136fb337575833e1a0f90b843",
-      "uid": "429482.p4CDp71,pJ0bJQeKFoCUAgztWNcybBG+qL5Fl2kHBfM=",
-      "from_addr": "Axios AI+ <ai.plus@axios.com>",
-      "subject": "💰 Our millionaire futures",
-      "date": "Wed, 02 Dec 2026 09:56:20 -0500",
-      "is_read": true,
-      "file": "a0a37fe34d05a9b952f7000e57e6e776a099a19136fb337575833e1a0f90b843.json"
-    },
-    {
-      "id": "e888cc80609a0c22181e242b6fd38ab0a151f4658888617eb9863964eb4b1ecf",
-      "uid": "429481.BYu5iESAT33,8MtZ,ZcCgoXYYsQd8m3mxH2g+etn5Ig=",
-      "from_addr": "Dan Primack <dan@axios.com>",
-      "subject": "Axios Pro Rata: The last legend",
-      "date": "Wed, 02 Dec 2026 09:55:36 -0500",
-      "is_read": true,
-      "file": "e888cc80609a0c22181e242b6fd38ab0a151f4658888617eb9863964eb4b1ecf.json"
-    },
-    {
-      "id": "22e4415f4450a9914e9d4759bf1b31b679cbe6d6d0623f37dce13d2cc2d2ed41",
-      "uid": "429472.Dz,0NR,O9FqnUSXgpbKSciS6sk0BRrszcsvad7mDgeE=",
-      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
-      "subject": "Remembering The Oracle Of Omaha",
-      "date": "Wed, 02 Dec 2026 07:29:10 -0500",
-      "is_read": true,
-      "file": "22e4415f4450a9914e9d4759bf1b31b679cbe6d6d0623f37dce13d2cc2d2ed41.json"
-    },
-    {
-      "id": "087a165de00b1bc55511c303dec0b45801e71a5bb9ec36863e61cb9c26c44437",
-      "uid": "429471.wYfK,4MA8y6xqGDJ5HFuQ+xcogsd,AtWDdC6+2Ak7Is=",
-      "from_addr": "Axios Markets <markets@axios.com>",
-      "subject": "Warren Buffett's legacy",
-      "date": "Wed, 02 Dec 2026 07:28:50 -0500",
-      "is_read": true,
-      "file": "087a165de00b1bc55511c303dec0b45801e71a5bb9ec36863e61cb9c26c44437.json"
-    },
-    {
-      "id": "08ab83d5de0c0a5c46ae055d1eb81ce4016f95c28061b1dcb34d79865da1da08",
-      "uid": "429465.oI243FRVacvDmx6c9DjGKsfKCRQbG0rkNO+6IKZ4XUU=",
-      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
-      "subject": "WSJ Politics: How the Buffett Rule Tested Washington, America and the Billionaire",
-      "date": "Wed, 02 Dec 2026 06:55:10 -0500",
-      "is_read": true,
-      "file": "08ab83d5de0c0a5c46ae055d1eb81ce4016f95c28061b1dcb34d79865da1da08.json"
-    },
-    {
-      "id": "86ff8bdcbe9e2432f0619f34b65a8a30f16c8d3cc0a75a2220558e788e1bfc82",
-      "uid": "429463.EBndfNdmZb6aJdtw5+w4cJk6t54sSsaHrJCmPpvgKdo=",
-      "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
-      "subject": "📈 Markets A.M.: Warren Buffett’s Words of Investing Wisdom",
-      "date": "Wed, 02 Dec 2026 06:44:55 -0500",
-      "is_read": true,
-      "file": "86ff8bdcbe9e2432f0619f34b65a8a30f16c8d3cc0a75a2220558e788e1bfc82.json"
-    },
-    {
-      "id": "abe7fefa779b0b58bf4f4aa175abf06f56df085cf1e8f136a8f7a6c8814fc18c",
-      "uid": "429462.5qKa5kgI,pYpwZ5HLQl1JWmxbVR8ECC75q9BQlCF8CE=",
-      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
-      "subject": "U.S. Businesses Warned About Heightened Risks of China Investments",
-      "date": "Wed, 02 Dec 2026 06:42:59 -0500",
-      "is_read": true,
-      "file": "abe7fefa779b0b58bf4f4aa175abf06f56df085cf1e8f136a8f7a6c8814fc18c.json"
     },
     {
       "id": "22abfdde9d7d9dcc55faada382d5db7c40411bc1288953270b89bc736edcc7ec",
