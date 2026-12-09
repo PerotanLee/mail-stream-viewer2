@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=21888 from=WSJ Real Estate <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-09T16:55:03.633569+00:00",
-  "added": 0,
+  "updated_at": "2026-12-09T16:55:05.543809+00:00",
+  "added": 1,
   "skipped": 6,
   "scanned": 7,
-  "current": "WSJ Real Estate <access@interactive.wsj.com>",
+  "current": "The Apartment-Debt Problem Claims Its First Banking Victim",
   "added_by_filter": {
-    "wsj": 0,
+    "wsj": 1,
     "axios": 0,
     "seekingalpha": 0
   },
