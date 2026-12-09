@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=21867 from=WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-09T16:55:31.571260+00:00",
-  "added": 6,
+  "updated_at": "2026-12-09T16:55:33.554106+00:00",
+  "added": 7,
   "skipped": 21,
   "scanned": 28,
-  "current": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+  "current": "Seeking Clues in the Projections of Central-Bank Officials",
   "added_by_filter": {
-    "wsj": 2,
+    "wsj": 3,
     "axios": 3,
     "seekingalpha": 1
   },
