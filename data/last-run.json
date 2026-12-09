@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=21887 from=Dan Primack <dan@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-09T16:55:07.344224+00:00",
-  "added": 1,
+  "updated_at": "2026-12-09T16:55:09.323953+00:00",
+  "added": 2,
   "skipped": 6,
   "scanned": 8,
-  "current": "Dan Primack <dan@axios.com>",
+  "current": "Axios Pro Rata: CAC cash",
   "added_by_filter": {
     "wsj": 1,
-    "axios": 0,
+    "axios": 1,
     "seekingalpha": 0
   },
   "last_newest_num": 21862,
