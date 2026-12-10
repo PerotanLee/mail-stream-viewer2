@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=22152 from=Dan Primack <dan@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-10T15:29:48.861132+00:00",
-  "added": 0,
+  "updated_at": "2026-12-10T15:29:50.909528+00:00",
+  "added": 1,
   "skipped": 1,
   "scanned": 2,
-  "current": "Dan Primack <dan@axios.com>",
+  "current": "Axios Pro Rata: TikTok tax",
   "added_by_filter": {
     "wsj": 0,
-    "axios": 0,
+    "axios": 1,
     "seekingalpha": 0
   },
   "last_newest_num": 22146,
