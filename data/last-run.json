@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=22109 from=Mike Allen <mike@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-10T12:44:55.176891+00:00",
-  "added": 8,
+  "updated_at": "2026-12-10T12:44:56.578798+00:00",
+  "added": 9,
   "skipped": 25,
   "scanned": 34,
-  "current": "Mike Allen <mike@axios.com>",
+  "current": "⚠️ Axios AM: Unsafe AI houses",
   "added_by_filter": {
     "wsj": 5,
-    "axios": 2,
+    "axios": 3,
     "seekingalpha": 1
   },
   "last_newest_num": 22066,
