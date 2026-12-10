@@ -1,6 +1,15 @@
 {
   "emails": [
     {
+      "id": "e82e86b70f77a2a7e1d2f4837b44cd79c23264b93f1833ed548018dc328345d0",
+      "uid": "431332.lRUh8p4S0D,Z7hA1Piq3EKhwE2pWkV+FkVOQN+YdXTo=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🌟 Axios Finish Line: Start traditions",
+      "date": "Wed, 09 Dec 2026 21:29:27 -0500",
+      "is_read": false,
+      "file": "e82e86b70f77a2a7e1d2f4837b44cd79c23264b93f1833ed548018dc328345d0.json"
+    },
+    {
       "id": "c5b2ddf1e9f2e6f690e498aea81ac54d8435d3e84a30579852f4c9f103b67506",
       "uid": "431138.PskqUjYAXEV6tTOvhCxS8yK3GuGDLTuFwoF27KqubrA=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -8,6 +17,15 @@
       "date": "Wed, 09 Dec 2026 19:09:49 +1100",
       "is_read": true,
       "file": "c5b2ddf1e9f2e6f690e498aea81ac54d8435d3e84a30579852f4c9f103b67506.json"
+    },
+    {
+      "id": "410a823332e8bb25cbd04d24be1bfcb199a6c345dfb9eed727efd2163fc07a04",
+      "uid": "431275.dfw7u0qsXgVh487ieVz0hGK+lO4RNptIbIAaaDrPTwI=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "📁 Nvidia just under the wire",
+      "date": "Wed, 09 Dec 2026 17:52:09 -0500",
+      "is_read": false,
+      "file": "410a823332e8bb25cbd04d24be1bfcb199a6c345dfb9eed727efd2163fc07a04.json"
     },
     {
       "id": "cb240154c9a791b114e138d462de33834352296108587eaeb6d1deb3fbbffc26",
@@ -143,24 +161,6 @@
       "date": "Wed, 09 Dec 2026 06:03:18 -0500",
       "is_read": true,
       "file": "7e38196035c19b0b3bceed9e61de1a8b14a1ae533a6740d4671c751424881e4e.json"
-    },
-    {
-      "id": "91fb009323683f611ddd1c94e5cd2bc91118eae40c35aba481cebaf51b9ec5e6",
-      "uid": "429581.MG2TV5dfCPFnl6txV9iNInV9UtqnUYo6bWqsjO2X6Go=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "💡 Axios Finish Line: Pithy Buffett",
-      "date": "Wed, 02 Dec 2026 21:30:18 -0500",
-      "is_read": true,
-      "file": "91fb009323683f611ddd1c94e5cd2bc91118eae40c35aba481cebaf51b9ec5e6.json"
-    },
-    {
-      "id": "797f1ddfcd3caeb929dfe9305eab3d97f7f3e904ce76aa9f62ce08c08ccb7ff6",
-      "uid": "429551.UNqNMcxtNULGw7guaw7sY3aPzXYsaP7DcCyrl4dLibs=",
-      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
-      "subject": "Mansion Deals Alert: An Aspen Home Designed by the Architect Behind Neverland Ranch Asks $65 Million",
-      "date": "Wed, 02 Dec 2026 19:45:13 -0500",
-      "is_read": false,
-      "file": "797f1ddfcd3caeb929dfe9305eab3d97f7f3e904ce76aa9f62ce08c08ccb7ff6.json"
     },
     {
       "id": "22abfdde9d7d9dcc55faada382d5db7c40411bc1288953270b89bc736edcc7ec",
