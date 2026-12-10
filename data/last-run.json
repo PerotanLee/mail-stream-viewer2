@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=22115 from=\"Greg Ip, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-10T12:44:50.944195+00:00",
-  "added": 7,
+  "updated_at": "2026-12-10T12:44:52.485221+00:00",
+  "added": 8,
   "skipped": 20,
   "scanned": 28,
-  "current": "\"Greg Ip, WSJ\" <access@interactive.wsj.com>",
+  "current": "WSJ Economics: Kevin Warsh Opens Up About the Economy",
   "added_by_filter": {
-    "wsj": 4,
+    "wsj": 5,
     "axios": 2,
     "seekingalpha": 1
   },
