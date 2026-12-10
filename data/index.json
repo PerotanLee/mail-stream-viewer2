@@ -456,7 +456,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "⚠️ Axios AM: Unsafe AI houses",
       "date": "Thu, 10 Dec 2026 05:50:18 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "18e39e183e5868e16505c7a34a7e248ff9891e608e57715b8fccea9fcb8a0b44.json"
     },
     {
