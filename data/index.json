@@ -384,7 +384,7 @@
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
       "subject": "Inflation Likely Eased, But Don't Cheer Yet",
       "date": "Thu, 10 Dec 2026 07:37:48 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "0996e95e82aa8d38df06116b050268aefaafd2f7cb8e8595c3edc14dae5273bf.json"
     },
     {
