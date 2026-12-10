@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=22141 from=Axios Markets <markets@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-10T12:44:25.740063+00:00",
-  "added": 1,
+  "updated_at": "2026-12-10T12:44:27.593139+00:00",
+  "added": 2,
   "skipped": 0,
   "scanned": 2,
-  "current": "Axios Markets <markets@axios.com>",
+  "current": "😵‍💫 Nvidia living in a \"material\" whirl",
   "added_by_filter": {
     "wsj": 0,
-    "axios": 0,
+    "axios": 1,
     "seekingalpha": 1
   },
   "last_newest_num": 22066,
