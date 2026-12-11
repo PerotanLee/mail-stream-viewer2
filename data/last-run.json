@@ -1,15 +1,22 @@
 {
   "ok": false,
   "running": true,
-  "step": "フィルタ開始",
-  "phase": "scan",
+  "step": "本文取得 num=22426 from=Axios Macro <macro@axios.com>",
+  "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-11T18:48:23.949173+00:00",
+  "updated_at": "2026-12-11T18:48:27.023148+00:00",
   "added": 0,
-  "skipped": 0,
-  "scanned": 0,
-  "current": "",
-  "added_by_filter": {},
-  "last_newest_num": 22425
+  "skipped": 5,
+  "scanned": 6,
+  "current": "Axios Macro <macro@axios.com>",
+  "added_by_filter": {
+    "wsj": 0,
+    "axios": 0,
+    "seekingalpha": 0
+  },
+  "last_newest_num": 22425,
+  "newest_num": 22431,
+  "scan_mode": "new",
+  "since": "2026-12-11T16:42:09.986754+00:00"
 }
