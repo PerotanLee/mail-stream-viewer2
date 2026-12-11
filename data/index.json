@@ -402,7 +402,7 @@
       "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
       "subject": "Downward Dow",
       "date": "Thu, 10 Dec 2026 16:28:08 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "89c9332dabb7815fe2d32c42b5d6e925ccccaf8e4f3ada1b9865bf87f34da370.json"
     },
     {
