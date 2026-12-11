@@ -784,6 +784,15 @@
       "file": "b4407f13df6fb7dae025e1e692a626f5867f117c722a9bf4534314d02005511b.json"
     },
     {
+      "id": "3eda65f435577c78ae1b8bc7d79859457ad1617332a3756b91c0266ffb467a6a",
+      "uid": "431825.0jlW6Cgrp2bUW4KDv9gmxQhR+gGRmM3JXbX0H04vm6g=",
+      "from_addr": "Axios Macro <macro@axios.com>",
+      "subject": "🏦 Finreg fault lines",
+      "date": "Fri, 11 Dec 2026 11:58:29 -0500",
+      "is_read": false,
+      "file": "3eda65f435577c78ae1b8bc7d79859457ad1617332a3756b91c0266ffb467a6a.json"
+    },
+    {
       "id": "74252d9b427799820c95752051a85093dbe905aa775c31f06e0eabb4c333090c",
       "uid": "431819.saypbLStzkZKaOrM5VRK4wvsSEZEvtXOBZznHImiTUA=",
       "from_addr": "Dan Primack <dan@axios.com>",
@@ -971,15 +980,6 @@
       "date": "Fri, 04 Dec 2026 14:39:26 -0500",
       "is_read": false,
       "file": "7a281ff4b9bd674a9d20dc4614b0f433d87e1c39f812400c5258ec9c56a83d7d.json"
-    },
-    {
-      "id": "115f254a6238601145a11d030c39acdd6546975858b3da44e9e9ee4253b2cac2",
-      "uid": "430085.oY+is+wYU7E5eKtSJi+MBlWFV5wrhYAmSm2lsVUMuwM=",
-      "from_addr": "Axios Macro <macro@axios.com>",
-      "subject": "〰️ Flatlined job growth",
-      "date": "Fri, 04 Dec 2026 11:58:44 -0500",
-      "is_read": true,
-      "file": "115f254a6238601145a11d030c39acdd6546975858b3da44e9e9ee4253b2cac2.json"
     }
   ]
 }
