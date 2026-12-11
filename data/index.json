@@ -784,6 +784,24 @@
       "file": "b4407f13df6fb7dae025e1e692a626f5867f117c722a9bf4534314d02005511b.json"
     },
     {
+      "id": "74252d9b427799820c95752051a85093dbe905aa775c31f06e0eabb4c333090c",
+      "uid": "431819.saypbLStzkZKaOrM5VRK4wvsSEZEvtXOBZznHImiTUA=",
+      "from_addr": "Dan Primack <dan@axios.com>",
+      "subject": "🏈 Axios Pro Rata: Joe Cool cash",
+      "date": "Fri, 11 Dec 2026 10:04:09 -0500",
+      "is_read": false,
+      "file": "74252d9b427799820c95752051a85093dbe905aa775c31f06e0eabb4c333090c.json"
+    },
+    {
+      "id": "e364f2847b7c721b2db0ffdf4f699d1984903630289b46f257a48e5eceb2de12",
+      "uid": "431818.27NNW8L,SGUTCwCb6nzDNB75XOqPdFZUW,QgdDCUk5Y=",
+      "from_addr": "Axios AI+ <ai.plus@axios.com>",
+      "subject": "🏛️ Nationalizing AI",
+      "date": "Fri, 11 Dec 2026 09:28:28 -0500",
+      "is_read": false,
+      "file": "e364f2847b7c721b2db0ffdf4f699d1984903630289b46f257a48e5eceb2de12.json"
+    },
+    {
       "id": "10f4f9b84dd9cdf10c61f3210f5963cfe2123d711d59aec0481012fbad630dcd",
       "uid": "431817.H7LFK1AbQ7q08X5lic1hsQ4vaupPDrGoSGsGyWj+u3c=",
       "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
@@ -962,24 +980,6 @@
       "date": "Fri, 04 Dec 2026 11:58:44 -0500",
       "is_read": true,
       "file": "115f254a6238601145a11d030c39acdd6546975858b3da44e9e9ee4253b2cac2.json"
-    },
-    {
-      "id": "4cdf046e8d3fefd0d1a7e38af0714e07cc3fea22bd1db8f853fb5bd03b4aa625",
-      "uid": "430080.zzNjLSJM8xj08nmZ0eniYnyLbWDAi,9oQ5hvu5tu6Is=",
-      "from_addr": "Dan Primack <dan@axios.com>",
-      "subject": "Axios Pro Rata: Whack-a-Huang",
-      "date": "Fri, 04 Dec 2026 10:07:57 -0500",
-      "is_read": true,
-      "file": "4cdf046e8d3fefd0d1a7e38af0714e07cc3fea22bd1db8f853fb5bd03b4aa625.json"
-    },
-    {
-      "id": "58f872569e45a2b04720310ae0f78306a26f8492b44308e167bf6d066b4a0cb6",
-      "uid": "430079.BcFz3dnTq8RsuEV5ZU2+1TjbPR,pflKZFRuh5UjR1j4=",
-      "from_addr": "Axios AI+ <ai.plus@axios.com>",
-      "subject": "🔥 A little cooked",
-      "date": "Fri, 04 Dec 2026 09:29:57 -0500",
-      "is_read": true,
-      "file": "58f872569e45a2b04720310ae0f78306a26f8492b44308e167bf6d066b4a0cb6.json"
     }
   ]
 }
