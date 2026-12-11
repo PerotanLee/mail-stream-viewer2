@@ -361,6 +361,15 @@
       "file": "ebfc857f27a8d1c8f20da80f754321703af44ab9768861c929d119277ae674af.json"
     },
     {
+      "id": "01aa2c72198aec2dfabf359bea964083b224aad81704f58cce8d30e111a75cb9",
+      "uid": "431616.PYOTMOaRZY+nfhZbu4Ps5FNvLUGEWnPZLUyDwGheV5Q=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🧘 Axios Finish Line: Global reset",
+      "date": "Thu, 10 Dec 2026 21:29:27 -0500",
+      "is_read": false,
+      "file": "01aa2c72198aec2dfabf359bea964083b224aad81704f58cce8d30e111a75cb9.json"
+    },
+    {
       "id": "016412daff719133b23f312d57cc81040d8829b3e4d512d91b59a863aef41400",
       "uid": "431422.RrI8P0sArKHhUrhSaaeOI89QueOSUAnjGdxDhXb8ObA=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -368,6 +377,60 @@
       "date": "Thu, 10 Dec 2026 19:09:48 +1100",
       "is_read": true,
       "file": "016412daff719133b23f312d57cc81040d8829b3e4d512d91b59a863aef41400.json"
+    },
+    {
+      "id": "dd89ca90a71745c1120f10562ad10a4987344a546aee457642be69ef7a1676cb",
+      "uid": "431573.RlQd8v67VYliSGnX86hS9QLF0AcxTlsl3M4Ywov4ONc=",
+      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+      "subject": "Mansion Deals Alert: Mamdani’s Pied-à-Terre Tax Hasn’t Made a Dent in New York’s Luxury Market",
+      "date": "Thu, 10 Dec 2026 18:15:14 -0500",
+      "is_read": false,
+      "file": "dd89ca90a71745c1120f10562ad10a4987344a546aee457642be69ef7a1676cb.json"
+    },
+    {
+      "id": "dbc2e14e111e25442f8948ba531131febbfab22cc96ef3f3ef811655ab4deff2",
+      "uid": "431554.yFnKBHBA8cYe8IFN2r+LJLoqTnqyKGWgrGtx43rD+Ew=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "🤖 Nscale sparks jitters",
+      "date": "Thu, 10 Dec 2026 17:24:26 -0500",
+      "is_read": false,
+      "file": "dbc2e14e111e25442f8948ba531131febbfab22cc96ef3f3ef811655ab4deff2.json"
+    },
+    {
+      "id": "89c9332dabb7815fe2d32c42b5d6e925ccccaf8e4f3ada1b9865bf87f34da370",
+      "uid": "431540.UeAQFrof1w5Kov6krLb3hmAL9kqTwIXp+n9v1i4tcLQ=",
+      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+      "subject": "Downward Dow",
+      "date": "Thu, 10 Dec 2026 16:28:08 -0500",
+      "is_read": false,
+      "file": "89c9332dabb7815fe2d32c42b5d6e925ccccaf8e4f3ada1b9865bf87f34da370.json"
+    },
+    {
+      "id": "0bad807de6dd302744af1460d11b4a6af1d86923b5da904f7aeba72d14aa4ec7",
+      "uid": "431535.xdpBX3U2J9hfIVbNm8bba,8duKqDSoYUJSoy3dAN7dg=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "Nvidia: The Late 10-Q Was Worth The Wait",
+      "date": "Thu, 10 Dec 2026 16:06:38 -0500",
+      "is_read": false,
+      "file": "0bad807de6dd302744af1460d11b4a6af1d86923b5da904f7aeba72d14aa4ec7.json"
+    },
+    {
+      "id": "aad57ef1e8934abb0d790cb7ea022375acf3ed0c7bd70174a591b649b711e088",
+      "uid": "431528.,+JPFLo,5ZYmtJLZM9AORn3v3SA3RuBZvve,6dgYVew=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🇮🇱 Axios PM: Israel's new leader",
+      "date": "Thu, 10 Dec 2026 15:27:45 -0500",
+      "is_read": false,
+      "file": "aad57ef1e8934abb0d790cb7ea022375acf3ed0c7bd70174a591b649b711e088.json"
+    },
+    {
+      "id": "b242a100d2cfd030a81600366fbd421a57d5f3d2f3d2de128df0d530ceab1b29",
+      "uid": "431521.MqNz3geO9eQX6SlhEpjQGLt8DZWn7Tkh47OOLKDHlA8=",
+      "from_addr": "Axios Macro <macro@axios.com>",
+      "subject": "🚦 Mixed inflation signals",
+      "date": "Thu, 10 Dec 2026 11:58:31 -0500",
+      "is_read": false,
+      "file": "b242a100d2cfd030a81600366fbd421a57d5f3d2f3d2de128df0d530ceab1b29.json"
     },
     {
       "id": "406e489a727e1ee655ac3a7d1cef3cbed3b57ab76f785f69763804fe83133148",
@@ -476,69 +539,6 @@
       "date": "Thu, 10 Dec 2026 05:50:18 -0500",
       "is_read": true,
       "file": "18e39e183e5868e16505c7a34a7e248ff9891e608e57715b8fccea9fcb8a0b44.json"
-    },
-    {
-      "id": "c3ce74c3428d82ae1de6d10f0675d2ef4f536180b4f6855f25625b1d32eba7e5",
-      "uid": "429861.FncBgAC,8MB5v3kTg5shTYuaS9AMPs6+iJDUvEVTVdk=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "📱 Axios Finish Line: Secure yourself",
-      "date": "Thu, 03 Dec 2026 21:29:40 -0500",
-      "is_read": true,
-      "file": "c3ce74c3428d82ae1de6d10f0675d2ef4f536180b4f6855f25625b1d32eba7e5.json"
-    },
-    {
-      "id": "4e90ad3a8a3bf84964524d071ed3695ebe47768aa3e1bcf9a1b7f6bb447ca2f0",
-      "uid": "429803.WJUDiBJlG1oxQYJ1j03cqYtQOq+qgcIWN6pgWtwgJ3M=",
-      "from_addr": "Axios Closer <closer@axios.com>",
-      "subject": "🏛️ Jensen's Capitol grill",
-      "date": "Thu, 03 Dec 2026 17:40:13 -0500",
-      "is_read": true,
-      "file": "4e90ad3a8a3bf84964524d071ed3695ebe47768aa3e1bcf9a1b7f6bb447ca2f0.json"
-    },
-    {
-      "id": "96411e0e0da0cccd8edde346de0c89f0a34bbef0746222a31a3286050eb2db1b",
-      "uid": "429786.Bs5ltMCgK6e636ApkTwcSdSY5KxOxOExg88D8eS2dEw=",
-      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
-      "subject": "Huang in the Hot Seat",
-      "date": "Thu, 03 Dec 2026 16:33:15 -0500",
-      "is_read": true,
-      "file": "96411e0e0da0cccd8edde346de0c89f0a34bbef0746222a31a3286050eb2db1b.json"
-    },
-    {
-      "id": "06d1ccb9323c7ed4de3e216b5aeba3430b2bc8e458ab5aa7bb9970feb18174be",
-      "uid": "429783.Q0bhsUdwC0HQSUEnWaa3RTn1l8a,1nptSVnUFSNDtk0=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Salesforce: Back In The Bargain Bin",
-      "date": "Thu, 03 Dec 2026 16:06:31 -0500",
-      "is_read": false,
-      "file": "06d1ccb9323c7ed4de3e216b5aeba3430b2bc8e458ab5aa7bb9970feb18174be.json"
-    },
-    {
-      "id": "da91a78fb6a5a81e31e569bde1ba4a181588e5683830e9045e9544c62bb02f11",
-      "uid": "429773.uLy0pCwpad4zIgKU5,nXdYJQmrFNdDT+o2+gDLpW5N8=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🔥 Axios PM: Jensen gets torched",
-      "date": "Thu, 03 Dec 2026 15:05:55 -0500",
-      "is_read": true,
-      "file": "da91a78fb6a5a81e31e569bde1ba4a181588e5683830e9045e9544c62bb02f11.json"
-    },
-    {
-      "id": "18d4c2f6f53b04da0fc20bbdf1d6455878075cbaa745190e30b6953025bee1e8",
-      "uid": "429767.RP60jmpWqPFXyGS5KwVosumda3UZe0quhx5kuwSaJm0=",
-      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
-      "subject": "Mansion Deals Alert: A 347-Acre Ranch Overlooking the California Coast Lists for $28.5 million",
-      "date": "Thu, 03 Dec 2026 14:45:12 -0500",
-      "is_read": false,
-      "file": "18d4c2f6f53b04da0fc20bbdf1d6455878075cbaa745190e30b6953025bee1e8.json"
-    },
-    {
-      "id": "4803fc19692ae19e8b87408ffa8d337c19f2c70ad7e0e15c04698f6ec3d0c3f3",
-      "uid": "429761.1uJtyRpJ07RxrfL54XnMJLhvUoNZfOshECHkz+LR6rY=",
-      "from_addr": "Axios Macro <macro@axios.com>",
-      "subject": "🏦 Thorny ECB challenges",
-      "date": "Thu, 03 Dec 2026 11:58:28 -0500",
-      "is_read": true,
-      "file": "4803fc19692ae19e8b87408ffa8d337c19f2c70ad7e0e15c04698f6ec3d0c3f3.json"
     },
     {
       "id": "24992aefffb401795c238ba275cabbd853afc1e8fdde40deebe2de2adcaf2100",
