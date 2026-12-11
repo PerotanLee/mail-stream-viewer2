@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=22413 from=\"Dawn Gilbertson, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-11T14:20:47.845469+00:00",
-  "added": 1,
+  "updated_at": "2026-12-11T14:20:50.278352+00:00",
+  "added": 2,
   "skipped": 4,
   "scanned": 6,
-  "current": "\"Dawn Gilbertson, WSJ\" <access@interactive.wsj.com>",
+  "current": "WSJ Travel: Wrapping Up a Year of Travel 😁 ",
   "added_by_filter": {
-    "wsj": 1,
+    "wsj": 2,
     "axios": 0,
     "seekingalpha": 0
   },
