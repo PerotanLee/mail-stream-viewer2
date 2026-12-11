@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=22389 from=\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-11T14:21:09.361699+00:00",
-  "added": 6,
+  "updated_at": "2026-12-11T14:21:11.515406+00:00",
+  "added": 7,
   "skipped": 23,
   "scanned": 30,
-  "current": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+  "current": "🤓 Markets A.M.: The CEO Is a Total Dork. That’s Good.",
   "added_by_filter": {
-    "wsj": 3,
+    "wsj": 4,
     "axios": 1,
     "seekingalpha": 2
   },
