@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=22419 from=Axios AI+ <ai.plus@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-11T16:26:00.889743+00:00",
-  "added": 1,
+  "updated_at": "2026-12-11T16:26:02.651101+00:00",
+  "added": 2,
   "skipped": 4,
   "scanned": 6,
-  "current": "Axios AI+ <ai.plus@axios.com>",
+  "current": "🏛️ Nationalizing AI",
   "added_by_filter": {
     "wsj": 0,
-    "axios": 1,
+    "axios": 2,
     "seekingalpha": 0
   },
   "last_newest_num": 22418,
