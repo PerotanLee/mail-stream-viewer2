@@ -393,7 +393,7 @@
       "from_addr": "Axios Closer <closer@axios.com>",
       "subject": "🤖 Nscale sparks jitters",
       "date": "Thu, 10 Dec 2026 17:24:26 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "dbc2e14e111e25442f8948ba531131febbfab22cc96ef3f3ef811655ab4deff2.json"
     },
     {
