@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=22406 from=Axios Markets <markets@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-11T14:20:52.990470+00:00",
-  "added": 2,
+  "updated_at": "2026-12-11T14:20:54.834919+00:00",
+  "added": 3,
   "skipped": 10,
   "scanned": 13,
-  "current": "Axios Markets <markets@axios.com>",
+  "current": "😬 AI's center may not hold",
   "added_by_filter": {
     "wsj": 2,
-    "axios": 0,
+    "axios": 1,
     "seekingalpha": 0
   },
   "last_newest_num": 22290,
