@@ -816,7 +816,7 @@
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
       "subject": "AI Buildout Concerns Mount",
       "date": "Fri, 11 Dec 2026 07:21:40 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "91d805e659b654c0e7bf3743255d76a24f93399f8d0b5d2b827e8b0a0890d168.json"
     },
     {
