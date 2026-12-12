@@ -789,7 +789,7 @@
       "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
       "subject": "Airlines Take Off",
       "date": "Fri, 11 Dec 2026 16:40:07 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "617b3d3f24db527a563e43d81ed4c85548b771277175574a71a3a6d4e9cf7a3c.json"
     },
     {
