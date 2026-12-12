@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=22442 from=Axios Closer <closer@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-12T05:16:21.199306+00:00",
-  "added": 1,
+  "updated_at": "2026-12-12T05:16:22.667564+00:00",
+  "added": 2,
   "skipped": 72,
   "scanned": 74,
-  "current": "Axios Closer <closer@axios.com>",
+  "current": "😈 Principal's cyberattack",
   "added_by_filter": {
     "wsj": 1,
-    "axios": 0,
+    "axios": 1,
     "seekingalpha": 0
   },
   "last_newest_num": 22438,
