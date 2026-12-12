@@ -784,6 +784,33 @@
       "file": "b4407f13df6fb7dae025e1e692a626f5867f117c722a9bf4534314d02005511b.json"
     },
     {
+      "id": "617b3d3f24db527a563e43d81ed4c85548b771277175574a71a3a6d4e9cf7a3c",
+      "uid": "431847.YcM+grm9RXivbdHPhFazHAlxaLW91zyhq951kignvyA=",
+      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+      "subject": "Airlines Take Off",
+      "date": "Fri, 11 Dec 2026 16:40:07 -0500",
+      "is_read": false,
+      "file": "617b3d3f24db527a563e43d81ed4c85548b771277175574a71a3a6d4e9cf7a3c.json"
+    },
+    {
+      "id": "831d602b5acf6c0f13652a7604ee4eddcc08fa206339bee25b5164342b17df89",
+      "uid": "431846.IL1v3sxeivtHTXrif3enzMXtHAHd21vyVpX9h0is9dg=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "😈 Principal's cyberattack",
+      "date": "Fri, 11 Dec 2026 16:23:37 -0500",
+      "is_read": false,
+      "file": "831d602b5acf6c0f13652a7604ee4eddcc08fa206339bee25b5164342b17df89.json"
+    },
+    {
+      "id": "f1e5c5b5547fcdc0469676e9eef6fcefb02b3d21b85b1f58007826c704d739ab",
+      "uid": "431843.yg4k9SsO,YlqKXgG9HAaB4KsnbMsLg1sLWc0a3oBZs4=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "SCHD: Nowhere To Hide In A Brutal Market",
+      "date": "Fri, 11 Dec 2026 16:06:49 -0500",
+      "is_read": false,
+      "file": "f1e5c5b5547fcdc0469676e9eef6fcefb02b3d21b85b1f58007826c704d739ab.json"
+    },
+    {
       "id": "532bfb4ff616271b9230c746ac30b1d8229dfb0148fbb0c9216dd6957a5cf1ac",
       "uid": "431837.kp,HVeb1P+A4hV1RzzPsuIHHCIRXfdmvYbutMme62Xk=",
       "from_addr": "WSJ Homes <wsj-homes@interactive.wsj.com>",
@@ -935,51 +962,6 @@
       "date": "Fri, 11 Dec 2026 05:04:09 -0500",
       "is_read": false,
       "file": "815c5e6b650e088ca82008a13f6046e275fa0fb699ced8ec658f0884d89d18fa.json"
-    },
-    {
-      "id": "2727e105270f9cd57fab46c37624cc86577fd93715f54bf8861b6c46f5b5b025",
-      "uid": "430167.q++tRTVtp5F1qa2KcK+jQPlXlNCsBEucRzV7swdmdAM=",
-      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
-      "subject": "Jason Zweig: Lessons From Years of Conversation With Warren Buffett",
-      "date": "Fri, 04 Dec 2026 21:15:49 -0500",
-      "is_read": false,
-      "file": "2727e105270f9cd57fab46c37624cc86577fd93715f54bf8861b6c46f5b5b025.json"
-    },
-    {
-      "id": "30c22a0a884e4e1916ed3b38489e4a4ac6d42497d6a5efbfd279470fec90b158",
-      "uid": "430114.APktyO9prmOm7L1QmEuQ6kS2aEdkz+OwUR,F5jdA9cs=",
-      "from_addr": "Axios Closer <closer@axios.com>",
-      "subject": "🌀 Nvidia's political purgatory",
-      "date": "Fri, 04 Dec 2026 17:28:45 -0500",
-      "is_read": true,
-      "file": "30c22a0a884e4e1916ed3b38489e4a4ac6d42497d6a5efbfd279470fec90b158.json"
-    },
-    {
-      "id": "12b85b2c233135015a76721b3b21ccf2fce0a16b2d7b3ec833ce50699ee61458",
-      "uid": "430111.R1dv21ObsnPoFmB2Udi4zJziufCFU7sTcZWocwu1Ylo=",
-      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
-      "subject": "Mansion Deals Alert: A James Bond-Themed Mansion Sets Delray Beach Price Record at Nearly $60 Million",
-      "date": "Fri, 04 Dec 2026 17:15:15 -0500",
-      "is_read": false,
-      "file": "12b85b2c233135015a76721b3b21ccf2fce0a16b2d7b3ec833ce50699ee61458.json"
-    },
-    {
-      "id": "2786430e50777c1093ddbe0a470a29038f0131731622c3f0dbeff3ee7af321ec",
-      "uid": "430104.ybFa,zCyXz8lRymmaRXk9Hpsp7zYDnuwQvPrryL,Nls=",
-      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
-      "subject": "OpenAI Sparks Selloff",
-      "date": "Fri, 04 Dec 2026 16:29:32 -0500",
-      "is_read": true,
-      "file": "2786430e50777c1093ddbe0a470a29038f0131731622c3f0dbeff3ee7af321ec.json"
-    },
-    {
-      "id": "1d0ed0786d87a6ab60f231a3aff9fb50e3cfa1060bf3447df20e9e2b101728f2",
-      "uid": "430103.7Ug78A78qIst8x2ton4VXk0B0Bqx4syeTGI72eBDitc=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Bitcoin's Days Are Numbered",
-      "date": "Fri, 04 Dec 2026 16:06:35 -0500",
-      "is_read": false,
-      "file": "1d0ed0786d87a6ab60f231a3aff9fb50e3cfa1060bf3447df20e9e2b101728f2.json"
     }
   ]
 }
