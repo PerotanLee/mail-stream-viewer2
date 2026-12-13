@@ -541,6 +541,33 @@
       "file": "18e39e183e5868e16505c7a34a7e248ff9891e608e57715b8fccea9fcb8a0b44.json"
     },
     {
+      "id": "c59855fd45b0c5ec57cf35c6c2bf97f0bd0602376f554531396d921dc6e36539",
+      "uid": "432143.8wWs+,LYPFOUphD78QXsCREs5TTAq,LffDZ8heW5SYc=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🥇  Axios AM: Rise of a \"unicompany\"",
+      "date": "Sun, 13 Dec 2026 08:59:38 -0500",
+      "is_read": false,
+      "file": "c59855fd45b0c5ec57cf35c6c2bf97f0bd0602376f554531396d921dc6e36539.json"
+    },
+    {
+      "id": "cfe2b64da9722c2b6b551ad909f44f05f0062dbcb7ef3a2ffbe14a68788c1d8f",
+      "uid": "432140.Pnx4+gtQ4YAPz+cdJVX3pgbADdO9zS3gkUtlVuq9Mp8=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: Carl Icahn's Empire in Trouble",
+      "date": "Sun, 13 Dec 2026 07:07:51 -0500",
+      "is_read": false,
+      "file": "cfe2b64da9722c2b6b551ad909f44f05f0062dbcb7ef3a2ffbe14a68788c1d8f.json"
+    },
+    {
+      "id": "a278e5ccfda3214d085341ab8e83a9de887f4d2d49db641228f296d0f09d0166",
+      "uid": "432139.F+CbqFLQ,CVOI2hjxkT,8PN2qoFAB8cSFHx,cPkz46c=",
+      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
+      "subject": "Wall Street Week Ahead",
+      "date": "Sun, 13 Dec 2026 07:07:32 -0500",
+      "is_read": false,
+      "file": "a278e5ccfda3214d085341ab8e83a9de887f4d2d49db641228f296d0f09d0166.json"
+    },
+    {
       "id": "24992aefffb401795c238ba275cabbd853afc1e8fdde40deebe2de2adcaf2100",
       "uid": "430426.FSmHTSrLuNgfqlsR8jx1i9Y,KbC9N9HrwgFB9UhM8nE=",
       "from_addr": "Must Reads <account@seekingalpha.com>",
@@ -548,42 +575,6 @@
       "date": "Sun, 06 Dec 2026 16:06:30 -0500",
       "is_read": false,
       "file": "24992aefffb401795c238ba275cabbd853afc1e8fdde40deebe2de2adcaf2100.json"
-    },
-    {
-      "id": "2a820310accd642f5bc591c64e409a3b46a9c5be033f3c0d5c0f223a57b59909",
-      "uid": "430407.hZpRRPs5g5V,O0q7bzIEsFbAt3Mk6z1cfQRgbcSxGIQ=",
-      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
-      "subject": "WSJ Politics: All Eyes Are on AOC as Schumer Says He'll Retire",
-      "date": "Sun, 06 Dec 2026 09:53:20 -0500",
-      "is_read": true,
-      "file": "2a820310accd642f5bc591c64e409a3b46a9c5be033f3c0d5c0f223a57b59909.json"
-    },
-    {
-      "id": "9ea687220fcc3a442f121264f962376e8ea4a4d696a4c3618b10ad2b798cd3e6",
-      "uid": "430405.VcQgp79LSY8aJ,tf1AzP9iZPXBKZ1gDuv+j1UR6wfxk=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🚨 Axios AM: Secret AI scramble",
-      "date": "Sun, 06 Dec 2026 09:17:49 -0500",
-      "is_read": true,
-      "file": "9ea687220fcc3a442f121264f962376e8ea4a4d696a4c3618b10ad2b798cd3e6.json"
-    },
-    {
-      "id": "97bdc102bf5b1ae58ee73904ef72c67508ff618f31ce729bb360d04546a60ca2",
-      "uid": "430396.JMwoCchuu1xWxxBqW6Rqy8CJWRsorAoT3Evo+TKE7V8=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: Veteran Workers Win in the AI Job Market",
-      "date": "Sun, 06 Dec 2026 07:04:08 -0500",
-      "is_read": true,
-      "file": "97bdc102bf5b1ae58ee73904ef72c67508ff618f31ce729bb360d04546a60ca2.json"
-    },
-    {
-      "id": "0fe140263e339a140dfb5df0003906a085376263a194794e4a49dd670d877ffd",
-      "uid": "430393.HXXwEVAXGtvlP8Hk20RLPVonAi3v+2ZhNgjxoO,IhaI=",
-      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
-      "subject": "Wall Street Week Ahead",
-      "date": "Sun, 06 Dec 2026 06:48:38 -0500",
-      "is_read": true,
-      "file": "0fe140263e339a140dfb5df0003906a085376263a194794e4a49dd670d877ffd.json"
     },
     {
       "id": "38f4eed4b33c0948f3612f585f549213918a80c46fb064665c421ffdf7dc1283",
