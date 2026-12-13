@@ -636,7 +636,7 @@
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
       "subject": "What Moved Markets This Week",
       "date": "Sat, 12 Dec 2026 06:55:41 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "eab5473cde40b8322d76851d46c74852578c1a78817bb215dc783bf4b96cc637.json"
     },
     {
