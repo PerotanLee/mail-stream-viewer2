@@ -564,7 +564,7 @@
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
       "subject": "Wall Street Week Ahead",
       "date": "Sun, 13 Dec 2026 07:07:32 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "a278e5ccfda3214d085341ab8e83a9de887f4d2d49db641228f296d0f09d0166.json"
     },
     {
