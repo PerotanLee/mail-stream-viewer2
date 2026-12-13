@@ -586,49 +586,58 @@
       "file": "0fe140263e339a140dfb5df0003906a085376263a194794e4a49dd670d877ffd.json"
     },
     {
-      "id": "77cd3635cea802862fd2006c93b7d359700f87bc2a22b616cc14bc1a7aa8fa7d",
-      "uid": "430219.NJBDm8WLXGEM0EKxHuI0jWQ9TSqtVLqupGCMMvhoukg=",
+      "id": "38f4eed4b33c0948f3612f585f549213918a80c46fb064665c421ffdf7dc1283",
+      "uid": "431966.GnfpQx7qq0hhy+RuVICJTZ1yJWPUNMgpzXrfdWw4zRo=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
       "subject": "Today's Wall Street Journal Print Edition",
-      "date": "Sat, 05 Dec 2026 19:09:47 +1100",
-      "is_read": true,
-      "file": "77cd3635cea802862fd2006c93b7d359700f87bc2a22b616cc14bc1a7aa8fa7d.json"
-    },
-    {
-      "id": "7ed52d58be1b6b7dd039ec1570b59e5411282965454301edc5a7533193a4533f",
-      "uid": "430282.AauyovH072X0xxdNQ40fJjQoPkSl3Olz+JhlT2vvLQ8=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Alphabet: The Market Still Prices A Search Company That No Longer Exists",
-      "date": "Sat, 05 Dec 2026 16:06:24 -0500",
+      "date": "Sat, 12 Dec 2026 19:09:47 +1100",
       "is_read": false,
-      "file": "7ed52d58be1b6b7dd039ec1570b59e5411282965454301edc5a7533193a4533f.json"
+      "file": "38f4eed4b33c0948f3612f585f549213918a80c46fb064665c421ffdf7dc1283.json"
     },
     {
-      "id": "f12bce6c5f629e5e1fe756d1e2596a95fa94ae9742009ad0de05d40d755f5a1d",
-      "uid": "430270.5+5pui3BJob+WErSBaU,cQu3y1SL2yJajzrfbj7,aXU=",
+      "id": "ad56a5eea6db2857fb08e7f806e2770dadb9db7a4654bcf19d9a4f717dacc5a2",
+      "uid": "432021.PQI5iMfHP2oNmrrl7buewZ5+IB8e+ZKm0yKy92mw8sE=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "Nvidia's Absurd Valuation Is The Real Crime",
+      "date": "Sat, 12 Dec 2026 16:07:08 -0500",
+      "is_read": false,
+      "file": "ad56a5eea6db2857fb08e7f806e2770dadb9db7a4654bcf19d9a4f717dacc5a2.json"
+    },
+    {
+      "id": "381ac1c9c97e85cda16b5236980911f095b59df04fbb8602a2c5754b010de0d1",
+      "uid": "432012.AXn3nRwEVk497KDme,Kmq93ATvZHRu5MJN7PiX7O8Lg=",
       "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🎤 Axios AM: Big podium surprise",
-      "date": "Sat, 05 Dec 2026 09:03:16 -0500",
-      "is_read": true,
-      "file": "f12bce6c5f629e5e1fe756d1e2596a95fa94ae9742009ad0de05d40d755f5a1d.json"
+      "subject": "🔮 Axios AM Deep Dive: Glimpse the future",
+      "date": "Sat, 12 Dec 2026 12:30:54 -0500",
+      "is_read": false,
+      "file": "381ac1c9c97e85cda16b5236980911f095b59df04fbb8602a2c5754b010de0d1.json"
     },
     {
-      "id": "1a61b2b2c871ddd1ac6df9be07c09b32a0cd4dedc792c1cb40d6a61cd023fa82",
-      "uid": "430264.S9KAhvTGBBOeuLlcxKjQSfwtpvX23Kl2HbkJBLnCnLE=",
+      "id": "aabbac75668c2d6d44a91f5b4d6e9d0326cddd8c8e5a4a6df16556f4838e137f",
+      "uid": "432009.siXgHniD63jZ6vdsd+G9rHPXf,Fecicen4Fjd74IKvQ=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🔥 Axios AM: AI fuels chaos",
+      "date": "Sat, 12 Dec 2026 08:58:14 -0500",
+      "is_read": false,
+      "file": "aabbac75668c2d6d44a91f5b4d6e9d0326cddd8c8e5a4a6df16556f4838e137f.json"
+    },
+    {
+      "id": "92625e9ea5f7b6a5c311acd38fd097405bb750efa8b83cab078dc08307abc51c",
+      "uid": "432001.HxpFO8BodFLKUWh4Ll9MAVu0Ol07yQpwkmte,W2V37Q=",
       "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: Pressure Builds on Bank of America’s CEO",
-      "date": "Sat, 05 Dec 2026 07:05:02 -0500",
-      "is_read": true,
-      "file": "1a61b2b2c871ddd1ac6df9be07c09b32a0cd4dedc792c1cb40d6a61cd023fa82.json"
+      "subject": "The 10-Point: Vance’s Warning to Republicans",
+      "date": "Sat, 12 Dec 2026 07:13:02 -0500",
+      "is_read": false,
+      "file": "92625e9ea5f7b6a5c311acd38fd097405bb750efa8b83cab078dc08307abc51c.json"
     },
     {
-      "id": "2b3a5d1c54b374ffcdc54fd1750d3ab6f906674b184576bc2b3d5444323ed5bf",
-      "uid": "430262.5x2ApsAZfxt7Fn09ddzGW5ZiHECiR5eKHYynQ74tEXI=",
+      "id": "eab5473cde40b8322d76851d46c74852578c1a78817bb215dc783bf4b96cc637",
+      "uid": "431998.oVtJz0MOOGS2dGl3H92eW8SvWOjhgZuUR0h+Q25nuC8=",
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
       "subject": "What Moved Markets This Week",
-      "date": "Sat, 05 Dec 2026 06:48:52 -0500",
-      "is_read": true,
-      "file": "2b3a5d1c54b374ffcdc54fd1750d3ab6f906674b184576bc2b3d5444323ed5bf.json"
+      "date": "Sat, 12 Dec 2026 06:55:41 -0500",
+      "is_read": false,
+      "file": "eab5473cde40b8322d76851d46c74852578c1a78817bb215dc783bf4b96cc637.json"
     },
     {
       "id": "1dc1e135a0362e66eaebd3bcbd1884a7dca1b41254d0ac631f9b0304e06546a2",
