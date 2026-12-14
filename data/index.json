@@ -640,6 +640,24 @@
       "file": "d32e82e89777eef03c348fb21adc55b6e32c96cc2ef998a5d59efeb35d0a7668.json"
     },
     {
+      "id": "870ade733e54074ac9ac7a5f8f804b6f4792c396eba64169f1bde3a86d5f9f4c",
+      "uid": "432372.nwQW0OCVHYpBBhBphHjnjBoHZaR1CeThYhy8dC,FRKo=",
+      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
+      "subject": "WSJ Politics: Putin to Dial In to G-20 as Trump’s Foreign Policy Faces a Huge Test",
+      "date": "Mon, 14 Dec 2026 07:11:31 -0500",
+      "is_read": false,
+      "file": "870ade733e54074ac9ac7a5f8f804b6f4792c396eba64169f1bde3a86d5f9f4c.json"
+    },
+    {
+      "id": "b0825f3147ad9edfb167c0631e9ca8a4c49f222727dac5173d93d0ea205a9078",
+      "uid": "432370.bPePEFJEv4N6oEidxxMnUaIrniZZn3nazlBr,CNBKc8=",
+      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
+      "subject": "The Art Of The Side Deal",
+      "date": "Mon, 14 Dec 2026 07:10:56 -0500",
+      "is_read": false,
+      "file": "b0825f3147ad9edfb167c0631e9ca8a4c49f222727dac5173d93d0ea205a9078.json"
+    },
+    {
       "id": "e47c9a7844883876676bdd5358961c5dbfd5e9ca945b77a85163e65a003ee283",
       "uid": "432364.stuadV+8grB+XW,3x5TQ0O2m3uWfCMTxVo6k6iQLNvk=",
       "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
@@ -755,24 +773,6 @@
       "date": "Mon, 07 Dec 2026 07:32:29 -0500",
       "is_read": true,
       "file": "7d27e8219c0decdcb706b30a9f8a5830d3a2cd6a8af42b35300e523c71f87ba4.json"
-    },
-    {
-      "id": "223cb052afc7f719d1a005233d83d8e944371c88392b4a4fbd113ae48e247fd3",
-      "uid": "430644.SSom8C7tsXZDn9po+q6sS,luopQLHH0CFWcyNYbwOrM=",
-      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
-      "subject": "The AI Threat To Encryption",
-      "date": "Mon, 07 Dec 2026 07:08:12 -0500",
-      "is_read": true,
-      "file": "223cb052afc7f719d1a005233d83d8e944371c88392b4a4fbd113ae48e247fd3.json"
-    },
-    {
-      "id": "b88e3c1b6f07f717f9a8a74d711eb8069364043c1c456c0e914d21e2de0bc3c3",
-      "uid": "430641.pNdU7+7t6QmkF9hRCq67Dug1oQqY+Y+Bjzhl4+HRJGU=",
-      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
-      "subject": "WSJ Politics: Trump’s Cabinet Keeps Contradicting Him on Russia",
-      "date": "Mon, 07 Dec 2026 06:53:41 -0500",
-      "is_read": true,
-      "file": "b88e3c1b6f07f717f9a8a74d711eb8069364043c1c456c0e914d21e2de0bc3c3.json"
     },
     {
       "id": "b4407f13df6fb7dae025e1e692a626f5867f117c722a9bf4534314d02005511b",
