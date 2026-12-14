@@ -640,6 +640,87 @@
       "file": "d32e82e89777eef03c348fb21adc55b6e32c96cc2ef998a5d59efeb35d0a7668.json"
     },
     {
+      "id": "11b9243788675bf0b14005e70d4e3034b5c6b49fd1e33121478b22b5af6d99e0",
+      "uid": "432425.FT+8pwYihaYAm7uOqcjbR5RMj,WmtH0MA007PA,+3To=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "🤖 Bulls on parade",
+      "date": "Mon, 14 Dec 2026 17:56:51 -0500",
+      "is_read": false,
+      "file": "11b9243788675bf0b14005e70d4e3034b5c6b49fd1e33121478b22b5af6d99e0.json"
+    },
+    {
+      "id": "5315e3401c964b0dfa885ba8afa922f0ba1813a8ef7440e72315afb271f16311",
+      "uid": "432408.ljXDa7ClAftGvaLKzCwYk,ZqhSAUpZIB7wpHlfVOvxM=",
+      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+      "subject": "Tech Leads Stocks Lower",
+      "date": "Mon, 14 Dec 2026 16:32:49 -0500",
+      "is_read": false,
+      "file": "5315e3401c964b0dfa885ba8afa922f0ba1813a8ef7440e72315afb271f16311.json"
+    },
+    {
+      "id": "6c3dd706c71c05ff727a01e7028d586c093a465756c579a1d70ede5966229e3c",
+      "uid": "432406.q5iqrpXwjZETpGyknN5USuFRamsJO8XhbpMl3DQJWjw=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "Nvidia: The Market Is Making A Historic Mistake (Rating Upgrade)",
+      "date": "Mon, 14 Dec 2026 16:06:56 -0500",
+      "is_read": false,
+      "file": "6c3dd706c71c05ff727a01e7028d586c093a465756c579a1d70ede5966229e3c.json"
+    },
+    {
+      "id": "2ea072344cda3bb106670de0c998c36243b0e508a31fc4c630a9b6d50ffe0a2f",
+      "uid": "432393.56JUHgveuMZdQVu8YHyDMPFDXXo2UHBohU0LAXoDOq4=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🤖 Axios PM: Computer, send email",
+      "date": "Mon, 14 Dec 2026 15:15:40 -0500",
+      "is_read": false,
+      "file": "2ea072344cda3bb106670de0c998c36243b0e508a31fc4c630a9b6d50ffe0a2f.json"
+    },
+    {
+      "id": "adaf11bc5d39f28951b23a58a86840351d1d9630612efcf9ba7541e52bcaba96",
+      "uid": "432388.s7d,qrRcYEVn2OvwzzOhoGudUe45nQmZuH0RhvlbOqM=",
+      "from_addr": "Axios Macro <macro@axios.com>",
+      "subject": "😃 CEOs still smiling",
+      "date": "Mon, 14 Dec 2026 12:02:11 -0500",
+      "is_read": false,
+      "file": "adaf11bc5d39f28951b23a58a86840351d1d9630612efcf9ba7541e52bcaba96.json"
+    },
+    {
+      "id": "45ac726b5192239cca66265664a5d708836548241271ddc1ee5bd3ca746fc660",
+      "uid": "432385.oHA2fJcoEmjHGMB1ckFTXl2Z7Mkz66xCQX9o60B,yBY=",
+      "from_addr": "Alpha Picks <subscriptions@seekingalpha.com>",
+      "subject": "Most stocks don’t make the cut. This one did.",
+      "date": "Mon, 14 Dec 2026 11:56:20 -0500",
+      "is_read": false,
+      "file": "45ac726b5192239cca66265664a5d708836548241271ddc1ee5bd3ca746fc660.json"
+    },
+    {
+      "id": "d201d02a29f271490204a9c37b58251ef5e37559ab0dd4254357b3569db2c575",
+      "uid": "432382.s,M8saz1mIWOSH+LkqD1USzdGRmPal2sLsdd5JhlEow=",
+      "from_addr": "Dan Primack <dan@axios.com>",
+      "subject": "Axios Pro Rata: Carry quake",
+      "date": "Mon, 14 Dec 2026 09:58:41 -0500",
+      "is_read": false,
+      "file": "d201d02a29f271490204a9c37b58251ef5e37559ab0dd4254357b3569db2c575.json"
+    },
+    {
+      "id": "aadb796925b7e57f0a9e808c9bf749a8ed00f5f643710ffeb3a6a506881a75a7",
+      "uid": "432381.OWL2iLtHpF2UDL47pPife023lOfaeZ7iEhkfzvcl7ig=",
+      "from_addr": "Axios AI+ <ai.plus@axios.com>",
+      "subject": "🔐 Encryption secrets fight",
+      "date": "Mon, 14 Dec 2026 09:28:17 -0500",
+      "is_read": false,
+      "file": "aadb796925b7e57f0a9e808c9bf749a8ed00f5f643710ffeb3a6a506881a75a7.json"
+    },
+    {
+      "id": "1fc4e51c136f59c99441f2caf7a8644a7ef4c7fb2973dcf045c8e0a72ea1ac12",
+      "uid": "432374.qJIshEjAqzI9sGPjdfEgCOk6T16CIC4K,zYu1SovGfk=",
+      "from_addr": "Axios Markets <markets@axios.com>",
+      "subject": "🪄 Profit illusion",
+      "date": "Mon, 14 Dec 2026 07:28:38 -0500",
+      "is_read": false,
+      "file": "1fc4e51c136f59c99441f2caf7a8644a7ef4c7fb2973dcf045c8e0a72ea1ac12.json"
+    },
+    {
       "id": "870ade733e54074ac9ac7a5f8f804b6f4792c396eba64169f1bde3a86d5f9f4c",
       "uid": "432372.nwQW0OCVHYpBBhBphHjnjBoHZaR1CeThYhy8dC,FRKo=",
       "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
@@ -701,78 +782,6 @@
       "date": "Mon, 07 Dec 2026 21:29:32 -0500",
       "is_read": true,
       "file": "1dc1e135a0362e66eaebd3bcbd1884a7dca1b41254d0ac631f9b0304e06546a2.json"
-    },
-    {
-      "id": "d8c363fb44ce5d0c44c8be19bd0391f735a39287b1c572f5caf0a7b07adeaa18",
-      "uid": "430692.10K8V0SDYGcnom0iWY8mcSux6bP,NyioyvehpzfmBD4=",
-      "from_addr": "Axios Closer <closer@axios.com>",
-      "subject": "🚀🚗 Failure to launch",
-      "date": "Mon, 07 Dec 2026 17:30:52 -0500",
-      "is_read": true,
-      "file": "d8c363fb44ce5d0c44c8be19bd0391f735a39287b1c572f5caf0a7b07adeaa18.json"
-    },
-    {
-      "id": "fb12e1a74d2cc0603b14321c219783516370d63cdd3bdbce24a091463aa6a962",
-      "uid": "430681.xPZ,zoL+pMvaRgPblPn3gw2sBNdpg+mZvYCXFDRRKdo=",
-      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
-      "subject": "Stuck on the Launchpad",
-      "date": "Mon, 07 Dec 2026 16:48:58 -0500",
-      "is_read": true,
-      "file": "fb12e1a74d2cc0603b14321c219783516370d63cdd3bdbce24a091463aa6a962.json"
-    },
-    {
-      "id": "effcbf9c2ec68daa3646f25dd57ebdc1b962c9179bc48e41c893d78acb681c04",
-      "uid": "430678.T9eepF,PnopotLKsJeQ0LrTXGDhhHtvbSwOPAJxrZjo=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Marvell Technology: I Ran The Numbers, And The Math Says Don't Sit This Out",
-      "date": "Mon, 07 Dec 2026 16:26:31 -0500",
-      "is_read": false,
-      "file": "effcbf9c2ec68daa3646f25dd57ebdc1b962c9179bc48e41c893d78acb681c04.json"
-    },
-    {
-      "id": "62441724f26d0435b6b7131f9dae196d2c9834c9583f06e6b763289ac2d56884",
-      "uid": "430663.gz6C8Gdi+OzxWRrRU82Qx3S84jn3+5h+9p86RcPJoNU=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🚀 Axios PM: Tesla deal stalls out",
-      "date": "Mon, 07 Dec 2026 15:00:33 -0500",
-      "is_read": true,
-      "file": "62441724f26d0435b6b7131f9dae196d2c9834c9583f06e6b763289ac2d56884.json"
-    },
-    {
-      "id": "fad7e28ff7a072dd311b3f6b3c80a6c2586735f8fc4134065dd2f759dca4a02c",
-      "uid": "430661.ke8QruFtc3vZ5U6gP+gRXImGCc8K15W20zmMCydOUtE=",
-      "from_addr": "Axios Macro <macro@axios.com>",
-      "subject": "💸 AI security tax",
-      "date": "Mon, 07 Dec 2026 12:02:30 -0500",
-      "is_read": true,
-      "file": "fad7e28ff7a072dd311b3f6b3c80a6c2586735f8fc4134065dd2f759dca4a02c.json"
-    },
-    {
-      "id": "db760ec3f889c40b895b613858f92428d7c52e2324a3b41b9b03021eda1cf6b3",
-      "uid": "430656.fVUoqQHMI8UcVX4+RWXBjpahImR1Co8FghmzQvw6Rtw=",
-      "from_addr": "Dan Primack <dan@axios.com>",
-      "subject": "Axios Pro Rata: Elon impasse",
-      "date": "Mon, 07 Dec 2026 09:39:11 -0500",
-      "is_read": true,
-      "file": "db760ec3f889c40b895b613858f92428d7c52e2324a3b41b9b03021eda1cf6b3.json"
-    },
-    {
-      "id": "55b996f9b78e5caee140ff56baa9694ce8066ec1b4da47e8d1a92b4b6aab9649",
-      "uid": "430655.9kfgnX1eTVmJ+U7hKamwyArH7oE7VGgcEb98Z7rMRw8=",
-      "from_addr": "Axios AI+ <ai.plus@axios.com>",
-      "subject": "🚨 Spooked spies",
-      "date": "Mon, 07 Dec 2026 09:28:18 -0500",
-      "is_read": true,
-      "file": "55b996f9b78e5caee140ff56baa9694ce8066ec1b4da47e8d1a92b4b6aab9649.json"
-    },
-    {
-      "id": "7d27e8219c0decdcb706b30a9f8a5830d3a2cd6a8af42b35300e523c71f87ba4",
-      "uid": "430647.h2pZDHPzhgFPf3NgKAxjCJHaGWfZBBIKZw+MIEN4IzM=",
-      "from_addr": "Axios Markets <markets@axios.com>",
-      "subject": "😰 Nvidia nightmare",
-      "date": "Mon, 07 Dec 2026 07:32:29 -0500",
-      "is_read": true,
-      "file": "7d27e8219c0decdcb706b30a9f8a5830d3a2cd6a8af42b35300e523c71f87ba4.json"
     },
     {
       "id": "b4407f13df6fb7dae025e1e692a626f5867f117c722a9bf4534314d02005511b",
