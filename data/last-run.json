@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=22880 from=\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-14T11:49:06.079420+00:00",
-  "added": 0,
+  "updated_at": "2026-12-14T11:49:07.963191+00:00",
+  "added": 1,
   "skipped": 1,
   "scanned": 2,
-  "current": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+  "current": "🏷️Markets A.M.: Your Hot Growth Stocks Are Officially in the Bargain Bin",
   "added_by_filter": {
-    "wsj": 0,
+    "wsj": 1,
     "axios": 0,
     "seekingalpha": 0
   },
