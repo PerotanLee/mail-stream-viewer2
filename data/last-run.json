@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=22887 from=\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-14T12:25:12.490894+00:00",
-  "added": 0,
+  "updated_at": "2026-12-14T12:25:14.581917+00:00",
+  "added": 1,
   "skipped": 0,
   "scanned": 1,
-  "current": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
+  "current": "WSJ Politics: Putin to Dial In to G-20 as Trump’s Foreign Policy Faces a Huge Test",
   "added_by_filter": {
-    "wsj": 0,
+    "wsj": 1,
     "axios": 0,
     "seekingalpha": 0
   },
