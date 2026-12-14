@@ -1,19 +1,19 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=22885 from=Wall Street Breakfast <account@seekingalpha.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-14T12:25:16.571946+00:00",
-  "added": 1,
+  "updated_at": "2026-12-14T12:25:18.476139+00:00",
+  "added": 2,
   "skipped": 1,
   "scanned": 3,
-  "current": "Wall Street Breakfast <account@seekingalpha.com>",
+  "current": "The Art Of The Side Deal",
   "added_by_filter": {
     "wsj": 1,
     "axios": 0,
-    "seekingalpha": 0
+    "seekingalpha": 1
   },
   "last_newest_num": 22881,
   "newest_num": 22887,
