@@ -640,6 +640,42 @@
       "file": "d32e82e89777eef03c348fb21adc55b6e32c96cc2ef998a5d59efeb35d0a7668.json"
     },
     {
+      "id": "e47c9a7844883876676bdd5358961c5dbfd5e9ca945b77a85163e65a003ee283",
+      "uid": "432364.stuadV+8grB+XW,3x5TQ0O2m3uWfCMTxVo6k6iQLNvk=",
+      "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+      "subject": "🏷️Markets A.M.: Your Hot Growth Stocks Are Officially in the Bargain Bin",
+      "date": "Mon, 14 Dec 2026 06:35:53 -0500",
+      "is_read": false,
+      "file": "e47c9a7844883876676bdd5358961c5dbfd5e9ca945b77a85163e65a003ee283.json"
+    },
+    {
+      "id": "dd5867978b24bf69565972b43f788559a9018853ec17182dd837c638149ab75b",
+      "uid": "432361.sNnwq7XEVmiOIVUdr,kU1dtD31G4GXZ+oXsd+ydS3Jc=",
+      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+      "subject": "The Promise of Safety Can Prove Perilous for Investors",
+      "date": "Mon, 14 Dec 2026 06:32:30 -0500",
+      "is_read": false,
+      "file": "dd5867978b24bf69565972b43f788559a9018853ec17182dd837c638149ab75b.json"
+    },
+    {
+      "id": "c894811cbcb15b3a861ab3d9e3f9fef75674ef49bd0ab707124dc0148b09b8e6",
+      "uid": "432355.3R2VVepXm1jB4WCnqOyX2We+Pk23ccXUL4i1OvuTEWc=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "📱 Axios AM: Flunking social media",
+      "date": "Mon, 14 Dec 2026 06:17:31 -0500",
+      "is_read": false,
+      "file": "c894811cbcb15b3a861ab3d9e3f9fef75674ef49bd0ab707124dc0148b09b8e6.json"
+    },
+    {
+      "id": "3ffce624fb61481700dffce1e56db8de6164176a168560f4203382ccd7adc9ed",
+      "uid": "432350.aa38B55nm8867FQxAEISE7ixNnXMLyfWynaM9fesIUc=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: Market Volatility Tests America’s Retirement Boom",
+      "date": "Mon, 14 Dec 2026 06:04:24 -0500",
+      "is_read": false,
+      "file": "3ffce624fb61481700dffce1e56db8de6164176a168560f4203382ccd7adc9ed.json"
+    },
+    {
       "id": "1dc1e135a0362e66eaebd3bcbd1884a7dca1b41254d0ac631f9b0304e06546a2",
       "uid": "430765.B5C,hcNV8uGpweJB9gYd5ZXq,wcC7hfvLi9r3KQF,9M=",
       "from_addr": "Mike Allen <mike@axios.com>",
@@ -737,42 +773,6 @@
       "date": "Mon, 07 Dec 2026 06:53:41 -0500",
       "is_read": true,
       "file": "b88e3c1b6f07f717f9a8a74d711eb8069364043c1c456c0e914d21e2de0bc3c3.json"
-    },
-    {
-      "id": "e65afd9cdfedb329741dd91bb89e1c714ecb8b4e2eee224411f7b80c99bb7d0b",
-      "uid": "430637.eKVKta4FQIuamCHE3QgIYr0IJvXfzt9xhnmPF0ZN5ho=",
-      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
-      "subject": "Weighing U.S. Jobs Data and the Labor Supply",
-      "date": "Mon, 07 Dec 2026 06:30:52 -0500",
-      "is_read": true,
-      "file": "e65afd9cdfedb329741dd91bb89e1c714ecb8b4e2eee224411f7b80c99bb7d0b.json"
-    },
-    {
-      "id": "f73ae0f93d519c5b15e82b8ad30ee676e495f3f3ba151e8503c90196ebe40c6a",
-      "uid": "430629.wdj1GpFVYSHqs6JkA4z5Go+wMZLHukz,Z9fO29Xghiw=",
-      "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
-      "subject": "🎢 Markets A.M.: Nonstop Stock Trading Is Hazardous to Your Wealth",
-      "date": "Mon, 07 Dec 2026 06:25:16 -0500",
-      "is_read": true,
-      "file": "f73ae0f93d519c5b15e82b8ad30ee676e495f3f3ba151e8503c90196ebe40c6a.json"
-    },
-    {
-      "id": "c05879c51da4724a38dd00e0ed7d9cf1d5886f80f295472549e1c58572f68671",
-      "uid": "430626.ZlLFq,eaaZOOjlsab8rEMGKYB2uByMavyYVjFAC6ijo=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "⚠️ Axios AM: Post-comprehensible AI",
-      "date": "Mon, 07 Dec 2026 06:13:32 -0500",
-      "is_read": true,
-      "file": "c05879c51da4724a38dd00e0ed7d9cf1d5886f80f295472549e1c58572f68671.json"
-    },
-    {
-      "id": "3d8f34c74a1528f82cc45607096acdec4f03294c62db9cdc0c1ae88a03ea29f1",
-      "uid": "430622.8cvizToaC9PGVwLlF6BwwOEk07W,XTRNT4ZCEyxEwa4=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: The Race to Save Bitcoin",
-      "date": "Mon, 07 Dec 2026 06:05:48 -0500",
-      "is_read": true,
-      "file": "3d8f34c74a1528f82cc45607096acdec4f03294c62db9cdc0c1ae88a03ea29f1.json"
     },
     {
       "id": "b4407f13df6fb7dae025e1e692a626f5867f117c722a9bf4534314d02005511b",
