@@ -1,19 +1,19 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=22916 from=Must Reads <account@seekingalpha.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-14T23:01:06.412952+00:00",
-  "added": 2,
+  "updated_at": "2026-12-14T23:01:07.781884+00:00",
+  "added": 3,
   "skipped": 15,
   "scanned": 18,
-  "current": "Must Reads <account@seekingalpha.com>",
+  "current": "Nvidia: The Market Is Making A Historic Mistake (Rating Upgrade)",
   "added_by_filter": {
     "wsj": 1,
     "axios": 1,
-    "seekingalpha": 0
+    "seekingalpha": 1
   },
   "last_newest_num": 22887,
   "newest_num": 22933,
