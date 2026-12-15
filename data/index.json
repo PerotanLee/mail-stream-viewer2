@@ -681,7 +681,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "🤖 Axios PM: Computer, send email",
       "date": "Mon, 14 Dec 2026 15:15:40 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "2ea072344cda3bb106670de0c998c36243b0e508a31fc4c630a9b6d50ffe0a2f.json"
     },
     {
