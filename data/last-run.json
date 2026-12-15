@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=23168 from=Axios Closer <closer@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-15T22:35:04.964631+00:00",
-  "added": 0,
+  "updated_at": "2026-12-15T22:35:06.430068+00:00",
+  "added": 1,
   "skipped": 5,
   "scanned": 6,
-  "current": "Axios Closer <closer@axios.com>",
+  "current": "💼 GM's heirs apparent",
   "added_by_filter": {
     "wsj": 0,
-    "axios": 0,
+    "axios": 1,
     "seekingalpha": 0
   },
   "last_newest_num": 23137,
