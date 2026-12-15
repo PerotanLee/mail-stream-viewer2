@@ -172,6 +172,42 @@
       "file": "58a27b4605747de6bb03ca1f3b511a5ccd3cb3deb8c1650442a84e0121c8968d.json"
     },
     {
+      "id": "492c2da72951fe7eadb144ee1dfc724d3baf9fcf23c0182300e4d087cb91b842",
+      "uid": "432696.3A4hxqOZyrzZ,Bs2WCCyaCC5KPpzSm9bJsBHfLIKc7c=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "💼 GM's heirs apparent",
+      "date": "Tue, 15 Dec 2026 17:10:03 -0500",
+      "is_read": false,
+      "file": "492c2da72951fe7eadb144ee1dfc724d3baf9fcf23c0182300e4d087cb91b842.json"
+    },
+    {
+      "id": "e5c3d062e0756afcfbe8d6cc2482ebb472dd812087efb1c769dba86bc4f15557",
+      "uid": "432682.LwzvLFqWERxxWF41A0+24GyZFjjyNXokdMBF,h1hV1s=",
+      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+      "subject": "Dow Erases 2026 Gains",
+      "date": "Tue, 15 Dec 2026 16:29:08 -0500",
+      "is_read": false,
+      "file": "e5c3d062e0756afcfbe8d6cc2482ebb472dd812087efb1c769dba86bc4f15557.json"
+    },
+    {
+      "id": "5e4ecb693e14eca0de50cc16be503f02f738f751d531074b007937096a89dc28",
+      "uid": "432681.Re3IckA9RtBRIGT7TzIv7DddBLPqV9QeUYBrE3sjxXQ=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "Nvidia: Sell Rating Is Gone, And So Is The Aura Of Invincibility",
+      "date": "Tue, 15 Dec 2026 16:16:37 -0500",
+      "is_read": false,
+      "file": "5e4ecb693e14eca0de50cc16be503f02f738f751d531074b007937096a89dc28.json"
+    },
+    {
+      "id": "d3fcc2a5ed5938a2b5c6de3ae7eb99931e52b00d5b90a77773df10e873d8c273",
+      "uid": "432665.80BhKjxhv8xmBRhCS,bsD15anvkrbI+ojLLuuvIX9ik=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🏗️ Axios PM: Trump's D.C. deadline",
+      "date": "Tue, 15 Dec 2026 15:00:47 -0500",
+      "is_read": false,
+      "file": "d3fcc2a5ed5938a2b5c6de3ae7eb99931e52b00d5b90a77773df10e873d8c273.json"
+    },
+    {
       "id": "d84b7945a6ee8f0c6023136833d6051d9b484e3b6406d31c44ff3a2cb12165e1",
       "uid": "432658.FGVQDjbiUv6upNcab2VodEf6aKZ1Pw5e9yaOqa2TKI4=",
       "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
@@ -341,51 +377,6 @@
       "date": "Tue, 08 Dec 2026 21:29:28 -0500",
       "is_read": true,
       "file": "22abfdde9d7d9dcc55faada382d5db7c40411bc1288953270b89bc736edcc7ec.json"
-    },
-    {
-      "id": "8502e96c9bafbad52a40bb68f44bf37de1310a08026e1c75b243115fbb2f8af0",
-      "uid": "430979.A6vIrgS9e9ZGPAC7NPqBJK,6xNuDiYkeJVEC4ai+ksg=",
-      "from_addr": "Axios Closer <closer@axios.com>",
-      "subject": "🇨🇳 Nvidia's China cloud",
-      "date": "Tue, 08 Dec 2026 17:13:01 -0500",
-      "is_read": true,
-      "file": "8502e96c9bafbad52a40bb68f44bf37de1310a08026e1c75b243115fbb2f8af0.json"
-    },
-    {
-      "id": "b5e9c036c2c5e03b2e221a41bfe00db1567a76264f1bb0d7e904e300ce6763a0",
-      "uid": "430969.rPCHNgtZ11ynCE27JIBDD,PUOEllXadM5UHdwzk203I=",
-      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
-      "subject": "Mansion Deals Alert: A California Mansion With a Moat and 1,000-Square-Foot Closet Asks $135 Million",
-      "date": "Tue, 08 Dec 2026 16:50:29 -0500",
-      "is_read": false,
-      "file": "b5e9c036c2c5e03b2e221a41bfe00db1567a76264f1bb0d7e904e300ce6763a0.json"
-    },
-    {
-      "id": "66a22e533e438b2c622ff03b011824705be6b3d6097f07a82627b8f12adc546c",
-      "uid": "430966.hpZLYOzT,eaQq7LZqY3NnYCIArMMsKluPmqog72GM3g=",
-      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
-      "subject": "Fed Decision Looms",
-      "date": "Tue, 08 Dec 2026 16:39:12 -0500",
-      "is_read": true,
-      "file": "66a22e533e438b2c622ff03b011824705be6b3d6097f07a82627b8f12adc546c.json"
-    },
-    {
-      "id": "a36ee12177df7ddaad02ec4602b1f113b44b80cde3200563a96849d29a472e8b",
-      "uid": "430954.c1WD8dwHMntHs4TUttMspkEIBkrBh4wlkd7INR4WXVs=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "3 Stocks To Fed-Proof Your Portfolio",
-      "date": "Tue, 08 Dec 2026 16:06:29 -0500",
-      "is_read": false,
-      "file": "a36ee12177df7ddaad02ec4602b1f113b44b80cde3200563a96849d29a472e8b.json"
-    },
-    {
-      "id": "716389fed3c8141f188728617b3441f630db6eec948e3f31c4f5c572c438a3ea",
-      "uid": "430945.OmDJ03zStKfx9ylKc6GwBR7hEycLSPS5xUU38l9ejlI=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🏛️ Axios PM: Behind AOC's choice",
-      "date": "Tue, 08 Dec 2026 15:26:02 -0500",
-      "is_read": true,
-      "file": "716389fed3c8141f188728617b3441f630db6eec948e3f31c4f5c572c438a3ea.json"
     },
     {
       "id": "01aa2c72198aec2dfabf359bea964083b224aad81704f58cce8d30e111a75cb9",
