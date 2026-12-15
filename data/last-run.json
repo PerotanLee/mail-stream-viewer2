@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=23101 from=\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-15T16:45:39.446618+00:00",
-  "added": 14,
+  "updated_at": "2026-12-15T16:45:40.737051+00:00",
+  "added": 15,
   "skipped": 18,
   "scanned": 33,
-  "current": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+  "current": "The 10-Point: 12 Hours of Terror in the Strait of Hormuz",
   "added_by_filter": {
-    "wsj": 6,
+    "wsj": 7,
     "axios": 6,
     "seekingalpha": 2
   },
