@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=23120 from=\"Lingling Wei, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-15T16:45:07.374366+00:00",
-  "added": 5,
+  "updated_at": "2026-12-15T16:45:08.775209+00:00",
+  "added": 6,
   "skipped": 8,
   "scanned": 14,
-  "current": "\"Lingling Wei, WSJ\" <access@interactive.wsj.com>",
+  "current": "WSJ China:",
   "added_by_filter": {
-    "wsj": 1,
+    "wsj": 2,
     "axios": 4,
     "seekingalpha": 0
   },
