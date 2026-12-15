@@ -168,7 +168,7 @@
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
       "subject": "Today's Wall Street Journal Print Edition",
       "date": "Tue, 15 Dec 2026 19:09:48 +1100",
-      "is_read": false,
+      "is_read": true,
       "file": "58a27b4605747de6bb03ca1f3b511a5ccd3cb3deb8c1650442a84e0121c8968d.json"
     },
     {
