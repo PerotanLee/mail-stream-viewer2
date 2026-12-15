@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=23137 from=\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-15T18:00:01.751064+00:00",
-  "added": 0,
+  "updated_at": "2026-12-15T18:00:03.697965+00:00",
+  "added": 1,
   "skipped": 0,
   "scanned": 1,
-  "current": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
+  "current": "WSJ Politics: Top Trump Officials Schmoozing With Lavrov Is the G-20’s Viral Moment",
   "added_by_filter": {
-    "wsj": 0,
+    "wsj": 1,
     "axios": 0,
     "seekingalpha": 0
   },
