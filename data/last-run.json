@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=23111 from=WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-15T16:45:24.340104+00:00",
-  "added": 10,
+  "updated_at": "2026-12-15T16:45:26.324967+00:00",
+  "added": 11,
   "skipped": 12,
   "scanned": 23,
-  "current": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+  "current": "Stock Volatility Forces a Rethink on Retirement Portfolios",
   "added_by_filter": {
-    "wsj": 4,
+    "wsj": 5,
     "axios": 4,
     "seekingalpha": 2
   },
