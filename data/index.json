@@ -636,7 +636,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "⭐ Axios Finish Line: Search for magic",
       "date": "Mon, 14 Dec 2026 21:29:33 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "d625e0c559161ba1e2c3709d04dcc9b41825aa37aee280f33b8f0428d15d8100.json"
     },
     {
