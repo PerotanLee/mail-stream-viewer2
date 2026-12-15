@@ -1,15 +1,22 @@
 {
   "ok": false,
   "running": true,
-  "step": "フィルタ開始",
-  "phase": "scan",
+  "step": "本文取得 num=23168 from=Axios Closer <closer@axios.com>",
+  "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-15T22:35:02.368567+00:00",
+  "updated_at": "2026-12-15T22:35:04.964631+00:00",
   "added": 0,
-  "skipped": 0,
-  "scanned": 0,
-  "current": "",
-  "added_by_filter": {},
-  "last_newest_num": 23137
+  "skipped": 5,
+  "scanned": 6,
+  "current": "Axios Closer <closer@axios.com>",
+  "added_by_filter": {
+    "wsj": 0,
+    "axios": 0,
+    "seekingalpha": 0
+  },
+  "last_newest_num": 23137,
+  "newest_num": 23173,
+  "scan_mode": "new",
+  "since": "2026-12-15T17:45:12.801177+00:00"
 }
