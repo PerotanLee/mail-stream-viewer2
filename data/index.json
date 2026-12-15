@@ -186,7 +186,7 @@
       "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
       "subject": "Dow Erases 2026 Gains",
       "date": "Tue, 15 Dec 2026 16:29:08 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "e5c3d062e0756afcfbe8d6cc2482ebb472dd812087efb1c769dba86bc4f15557.json"
     },
     {
