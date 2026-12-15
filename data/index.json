@@ -231,7 +231,7 @@
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
       "subject": "The Return Of Supersonic Air Travel",
       "date": "Tue, 15 Dec 2026 07:01:14 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "f8500b116e06aca08df098b071791dd97f52eaa193a48bdc149c55d63dc59030.json"
     },
     {
