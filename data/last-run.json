@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=23112 from=\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-15T16:45:20.840189+00:00",
-  "added": 9,
+  "updated_at": "2026-12-15T16:45:22.472334+00:00",
+  "added": 10,
   "skipped": 12,
   "scanned": 22,
-  "current": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+  "current": "💸 Markets A.M.: More Americans Are Raiding 401(k) Piggy Banks",
   "added_by_filter": {
-    "wsj": 3,
+    "wsj": 4,
     "axios": 4,
     "seekingalpha": 2
   },
