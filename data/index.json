@@ -163,6 +163,24 @@
       "file": "7e38196035c19b0b3bceed9e61de1a8b14a1ae533a6740d4671c751424881e4e.json"
     },
     {
+      "id": "08ed423c11930060b0cae29541ee56bfd7261098dacedd0a93072dae2de95548",
+      "uid": "432711.dY6LaMFuNULE7VYtGQ786oPQfvazILHJt4eU8tEamNY=",
+      "from_addr": "Seeking Alpha <subscriptions@seekingalpha.com>",
+      "subject": "You’re one step away from this month’s Alpha Picks",
+      "date": "Tue, 15 Dec 2026 23:06:00 +0000",
+      "is_read": false,
+      "file": "08ed423c11930060b0cae29541ee56bfd7261098dacedd0a93072dae2de95548.json"
+    },
+    {
+      "id": "7100a23736b3f00b57541e391ad57d94287204ece9f3ac949c1c84d0bfcc68b3",
+      "uid": "432747.fm,pcl0JH4pJenhqU9z4DI,d,CLMtFbWHqELfBLSDHg=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🧶 Axios Finish Line: Borrow it!",
+      "date": "Tue, 15 Dec 2026 21:29:27 -0500",
+      "is_read": false,
+      "file": "7100a23736b3f00b57541e391ad57d94287204ece9f3ac949c1c84d0bfcc68b3.json"
+    },
+    {
       "id": "58a27b4605747de6bb03ca1f3b511a5ccd3cb3deb8c1650442a84e0121c8968d",
       "uid": "432574.TOy7OpDRxGqUK5ckwCWCoNWBSXHinQmZOnF2uZ5xXCs=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -368,15 +386,6 @@
       "date": "Tue, 15 Dec 2026 06:02:33 -0500",
       "is_read": true,
       "file": "cc5d6825581381a21aa7bc6f923bca1db11f1c65897a642afd319da91f7b7518.json"
-    },
-    {
-      "id": "22abfdde9d7d9dcc55faada382d5db7c40411bc1288953270b89bc736edcc7ec",
-      "uid": "431033.nzTzT2eRiHOa04AWd8F64HtjFvsEWRzd1h9Zq1uPAgo=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🚪 Axios Finish Line: Sliding doors",
-      "date": "Tue, 08 Dec 2026 21:29:28 -0500",
-      "is_read": true,
-      "file": "22abfdde9d7d9dcc55faada382d5db7c40411bc1288953270b89bc736edcc7ec.json"
     },
     {
       "id": "01aa2c72198aec2dfabf359bea964083b224aad81704f58cce8d30e111a75cb9",
