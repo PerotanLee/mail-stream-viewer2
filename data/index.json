@@ -42,7 +42,7 @@
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
       "subject": "Nvidia Down 50% From Peak",
       "date": "Wed, 16 Dec 2026 07:36:24 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "6d3b5c8fa1ac5337cf9901293bb0e33232f0c3b3c59cc6a76193e24cda1c9bc0.json"
     },
     {
