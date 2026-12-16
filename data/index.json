@@ -1,6 +1,78 @@
 {
   "emails": [
     {
+      "id": "269aca53ccf26b6b75668d8e706645fda1b1634dc11162fdb95427b83e669867",
+      "uid": "432834.pzZo3N+As53eXKMV,qSK0fBv3vgTvu9BmUEcgkO18wc=",
+      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
+      "subject": "Today's Wall Street Journal Print Edition",
+      "date": "Wed, 16 Dec 2026 19:09:50 +1100",
+      "is_read": false,
+      "file": "269aca53ccf26b6b75668d8e706645fda1b1634dc11162fdb95427b83e669867.json"
+    },
+    {
+      "id": "6d3b5c8fa1ac5337cf9901293bb0e33232f0c3b3c59cc6a76193e24cda1c9bc0",
+      "uid": "432904.Q7YqVH+5cqWhgd45Y2,Lk11lPXM4s4MlqATIPwI+Izg=",
+      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
+      "subject": "Nvidia Down 50% From Peak",
+      "date": "Wed, 16 Dec 2026 07:36:24 -0500",
+      "is_read": false,
+      "file": "6d3b5c8fa1ac5337cf9901293bb0e33232f0c3b3c59cc6a76193e24cda1c9bc0.json"
+    },
+    {
+      "id": "3b47188a88bf6e09f02316dc084fc998b75dfc2ee3306c4814d3d7cc7fbb44ba",
+      "uid": "432903.K1Si1btXNsgafqG1KmzdnU,m+cLG1RfxkwflIGL1FIc=",
+      "from_addr": "Axios Markets <markets@axios.com>",
+      "subject": "😳 Trust busters",
+      "date": "Wed, 16 Dec 2026 07:28:34 -0500",
+      "is_read": false,
+      "file": "3b47188a88bf6e09f02316dc084fc998b75dfc2ee3306c4814d3d7cc7fbb44ba.json"
+    },
+    {
+      "id": "1f69452e0e470055c2141f2254ebfd2ee8c46cd910a87dc1220af8218f68d475",
+      "uid": "432899.wjQX63XlC3,sw7dqxDuj1LU88C4kfPLQ5xnLVDLvDFM=",
+      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
+      "subject": "WSJ Politics: Lutnick’s Biggest Risk",
+      "date": "Wed, 16 Dec 2026 06:58:29 -0500",
+      "is_read": false,
+      "file": "1f69452e0e470055c2141f2254ebfd2ee8c46cd910a87dc1220af8218f68d475.json"
+    },
+    {
+      "id": "dfc709475bc53b8508ce04a3e531ffdd4fef9704e55ee61f99fc2dbeb22f0291",
+      "uid": "432895.Xs4l+G7DeD7hZEdZ6n7MxW6v5apFkX,ss5qaJNddC7Q=",
+      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+      "subject": "JD Vance Backs Companies Giving Workers Ownership Stakes to Build Wealth",
+      "date": "Wed, 16 Dec 2026 06:33:47 -0500",
+      "is_read": false,
+      "file": "dfc709475bc53b8508ce04a3e531ffdd4fef9704e55ee61f99fc2dbeb22f0291.json"
+    },
+    {
+      "id": "aa798bac695de765f0c464e4d32adc6ab3f1ff8922c41f444bd4ed8a3077f1d5",
+      "uid": "432891.zNhvI2n5fJwQUdAApZQq5y5+Watvmw62KXd5cLYtlUk=",
+      "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+      "subject": "📉 Markets A.M.: Trillion Dollar Companies Will be Mediocre Investments",
+      "date": "Wed, 16 Dec 2026 06:16:45 -0500",
+      "is_read": false,
+      "file": "aa798bac695de765f0c464e4d32adc6ab3f1ff8922c41f444bd4ed8a3077f1d5.json"
+    },
+    {
+      "id": "389f43997d097d442469ffe497e7b45d8cd3bdeca623fb3358897c27072fdb8b",
+      "uid": "432887.3PoLQuu9CbE0eiSUHMYfgPMNiYNG8+tPK3j4,lEcVCQ=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: China’s Military Won’t Stop Seeking Nvidia Chips",
+      "date": "Wed, 16 Dec 2026 06:02:30 -0500",
+      "is_read": false,
+      "file": "389f43997d097d442469ffe497e7b45d8cd3bdeca623fb3358897c27072fdb8b.json"
+    },
+    {
+      "id": "8368e7815d36d9337b22e680ab318a20480036458e894a15f6823a811e7fc80d",
+      "uid": "432884.WL2JhI9GiYqZN3oMugMt26ptvyen3d7rHvHN7Sho1E8=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "⚡ Axios AM: America’s AI edge",
+      "date": "Wed, 16 Dec 2026 05:37:50 -0500",
+      "is_read": false,
+      "file": "8368e7815d36d9337b22e680ab318a20480036458e894a15f6823a811e7fc80d.json"
+    },
+    {
       "id": "e82e86b70f77a2a7e1d2f4837b44cd79c23264b93f1833ed548018dc328345d0",
       "uid": "431332.lRUh8p4S0D,Z7hA1Piq3EKhwE2pWkV+FkVOQN+YdXTo=",
       "from_addr": "Mike Allen <mike@axios.com>",
@@ -8,15 +80,6 @@
       "date": "Wed, 09 Dec 2026 21:29:27 -0500",
       "is_read": true,
       "file": "e82e86b70f77a2a7e1d2f4837b44cd79c23264b93f1833ed548018dc328345d0.json"
-    },
-    {
-      "id": "c5b2ddf1e9f2e6f690e498aea81ac54d8435d3e84a30579852f4c9f103b67506",
-      "uid": "431138.PskqUjYAXEV6tTOvhCxS8yK3GuGDLTuFwoF27KqubrA=",
-      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
-      "subject": "Today's Wall Street Journal Print Edition",
-      "date": "Wed, 09 Dec 2026 19:09:49 +1100",
-      "is_read": true,
-      "file": "c5b2ddf1e9f2e6f690e498aea81ac54d8435d3e84a30579852f4c9f103b67506.json"
     },
     {
       "id": "410a823332e8bb25cbd04d24be1bfcb199a6c345dfb9eed727efd2163fc07a04",
@@ -98,69 +161,6 @@
       "date": "Wed, 09 Dec 2026 09:28:18 -0500",
       "is_read": true,
       "file": "cab832f027efcf6493f9567110a4952a1305effbf81ff4f8a811ab28489cabc5.json"
-    },
-    {
-      "id": "3a7ccfc84a1d7d7012625e37dddde14230ece4abe6c4b89bcd186ee2f39b5f59",
-      "uid": "431215.9LQrg6TmE4YXF1gVnbbZvu7TYs6MCroNu8ShnHBtwig=",
-      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
-      "subject": "Investors Await Fed's Dot Plot",
-      "date": "Wed, 09 Dec 2026 07:35:04 -0500",
-      "is_read": true,
-      "file": "3a7ccfc84a1d7d7012625e37dddde14230ece4abe6c4b89bcd186ee2f39b5f59.json"
-    },
-    {
-      "id": "889ed6ca393069ff8b199c45e8182f0360ad6d54da3c8202f52860edb22345c7",
-      "uid": "431214.YXATDnNiITNOO3ASiVk1WNxoemK8+FiyLrWVp8SuNoU=",
-      "from_addr": "Axios Markets <markets@axios.com>",
-      "subject": "🍳 Alt-nest eggs",
-      "date": "Wed, 09 Dec 2026 07:29:05 -0500",
-      "is_read": true,
-      "file": "889ed6ca393069ff8b199c45e8182f0360ad6d54da3c8202f52860edb22345c7.json"
-    },
-    {
-      "id": "fad7839fa254f5e2fcbad8d4751080a5c5c4be1f351a6617b5392c2bbf15d470",
-      "uid": "431206.pAtnuk6Db+OYElyJCLAgLze6yjVERhhAnbrh+VqNl5M=",
-      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
-      "subject": "WSJ Politics: AOC Makes Her Move. Who Will Be Next?",
-      "date": "Wed, 09 Dec 2026 06:58:53 -0500",
-      "is_read": true,
-      "file": "fad7839fa254f5e2fcbad8d4751080a5c5c4be1f351a6617b5392c2bbf15d470.json"
-    },
-    {
-      "id": "07fd746dfbe22ce3388b340b1cea04130bfab0761687ec3bfdbcc3f20aab0df3",
-      "uid": "431203.kG0tetkxwZaSKOHOzHUmS6gm6El2GklrUnhcpGcbmwY=",
-      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
-      "subject": "Seeking Clues in the Projections of Central-Bank Officials",
-      "date": "Wed, 09 Dec 2026 06:32:57 -0500",
-      "is_read": true,
-      "file": "07fd746dfbe22ce3388b340b1cea04130bfab0761687ec3bfdbcc3f20aab0df3.json"
-    },
-    {
-      "id": "14ced2a5ee26afdf4951293ab98983b104d9b8794613bcdcad79e48f23bf5bdd",
-      "uid": "431202.Sugq0SnC08bh31vrpzCYOjcudoMc9++Pw5kjBEfVAIg=",
-      "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
-      "subject": "⚖️ Markets A.M.: This Successful Index Is Due for Another Run",
-      "date": "Wed, 09 Dec 2026 06:31:45 -0500",
-      "is_read": true,
-      "file": "14ced2a5ee26afdf4951293ab98983b104d9b8794613bcdcad79e48f23bf5bdd.json"
-    },
-    {
-      "id": "209b0359424b3798475d0f502b8527035a62d6c85bad1d33225576cb62e56d72",
-      "uid": "431198.JFamLYsbi54Ai1UtNSQno1YtjqHJLneoIRRzX4i2hsE=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: The AI Drag on Stocks Is Worse Than It Looks",
-      "date": "Wed, 09 Dec 2026 06:11:29 -0500",
-      "is_read": true,
-      "file": "209b0359424b3798475d0f502b8527035a62d6c85bad1d33225576cb62e56d72.json"
-    },
-    {
-      "id": "7e38196035c19b0b3bceed9e61de1a8b14a1ae533a6740d4671c751424881e4e",
-      "uid": "431193.dHFWMIBaTJVHJNrppDiSfY+jOG9hhdpytsMllRdGeUQ=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🌉 Axios AM: San Francisco's AI whiplash",
-      "date": "Wed, 09 Dec 2026 06:03:18 -0500",
-      "is_read": true,
-      "file": "7e38196035c19b0b3bceed9e61de1a8b14a1ae533a6740d4671c751424881e4e.json"
     },
     {
       "id": "08ed423c11930060b0cae29541ee56bfd7261098dacedd0a93072dae2de95548",
