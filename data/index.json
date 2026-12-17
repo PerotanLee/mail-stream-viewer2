@@ -1,6 +1,15 @@
 {
   "emails": [
     {
+      "id": "be2e7a57eaf2838560fe8391c04c378551abddef4a2f1d3b61f50d1f18401f64",
+      "uid": "433003.dc8AAmf6rwSMR86mIgDRiLlfRcMZ5HYdChlCaZ5yJrg=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🏄 Axios Finish Line: Leaving LA",
+      "date": "Wed, 16 Dec 2026 21:29:32 -0500",
+      "is_read": false,
+      "file": "be2e7a57eaf2838560fe8391c04c378551abddef4a2f1d3b61f50d1f18401f64.json"
+    },
+    {
       "id": "269aca53ccf26b6b75668d8e706645fda1b1634dc11162fdb95427b83e669867",
       "uid": "432834.pzZo3N+As53eXKMV,qSK0fBv3vgTvu9BmUEcgkO18wc=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -8,6 +17,78 @@
       "date": "Wed, 16 Dec 2026 19:09:50 +1100",
       "is_read": true,
       "file": "269aca53ccf26b6b75668d8e706645fda1b1634dc11162fdb95427b83e669867.json"
+    },
+    {
+      "id": "9bc2f489ed5fd53167bda0092f639d844d296f20998d8fc91a7ab0059cfed96a",
+      "uid": "432950.v0YbHfG1TgRaFWLPjEzD2TlNINPN++rC9F15RRqEGdg=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "👀 Nvidia's timelines",
+      "date": "Wed, 16 Dec 2026 17:30:44 -0500",
+      "is_read": false,
+      "file": "9bc2f489ed5fd53167bda0092f639d844d296f20998d8fc91a7ab0059cfed96a.json"
+    },
+    {
+      "id": "cfe5605414c39534cea3f38d0f4187283f22a5734d562b0c1bd19b52aa33a066",
+      "uid": "432934.ojkHzso5YY5G793,Fpu+D7pJosh016Ch6qHzq4iuCsw=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "Nvidia: Once-In-A-Decade Opportunity",
+      "date": "Wed, 16 Dec 2026 16:16:31 -0500",
+      "is_read": false,
+      "file": "cfe5605414c39534cea3f38d0f4187283f22a5734d562b0c1bd19b52aa33a066.json"
+    },
+    {
+      "id": "40fa9f593a10a77d47bc6559cf521eacdd91e0b774819608929fd0f920e545ef",
+      "uid": "432933.TSIxIGTQqqkFMFen8wT2UmsBv7VKEQCXIlVPZYuDw+8=",
+      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+      "subject": "Tech Rally",
+      "date": "Wed, 16 Dec 2026 16:16:00 -0500",
+      "is_read": false,
+      "file": "40fa9f593a10a77d47bc6559cf521eacdd91e0b774819608929fd0f920e545ef.json"
+    },
+    {
+      "id": "a86e4c63033b4ba697a6b9e5853fc93de25171e972e6f29aaea8553ef9898fe2",
+      "uid": "432931.6+zDsQGkV9Edyku8H0Wjn5dazC0kazRC,7K6iLrt0mg=",
+      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+      "subject": "Mansion Deals Alert: A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals",
+      "date": "Wed, 16 Dec 2026 16:15:28 -0500",
+      "is_read": false,
+      "file": "a86e4c63033b4ba697a6b9e5853fc93de25171e972e6f29aaea8553ef9898fe2.json"
+    },
+    {
+      "id": "b4ea284b33bb5208b66acc4316f037ff6baf74e5f9e0d0352cee4d3c4bd56af6",
+      "uid": "432920.p0,8gmUDFM7YaGIaLpdhKt50hYpyfybRuz+2U,6JEMY=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🤖 Axios PM: Huge AI suit",
+      "date": "Wed, 16 Dec 2026 15:15:31 -0500",
+      "is_read": false,
+      "file": "b4ea284b33bb5208b66acc4316f037ff6baf74e5f9e0d0352cee4d3c4bd56af6.json"
+    },
+    {
+      "id": "e694acde03c74ab922180dc28062f47f6feb72ef425dbfafb046ad45c02e2abb",
+      "uid": "432917.EPOjVXduMA5rSLuBEVFtpJJfCeQWnj7Tru,owAsHTSE=",
+      "from_addr": "Media Trends Executive <mediatrends-executive@axios.com>",
+      "subject": "Start 2027 smarter with our end of year sale",
+      "date": "Wed, 16 Dec 2026 14:30:24 -0500",
+      "is_read": false,
+      "file": "e694acde03c74ab922180dc28062f47f6feb72ef425dbfafb046ad45c02e2abb.json"
+    },
+    {
+      "id": "f0760af68397d636d7d1575b99b2022e9d515591f583ffdc2911f0433b4e796f",
+      "uid": "432915.2AAcf+4,nAc3L4x6UvhcbCxFE2BbxQ8IIfcqib5emIw=",
+      "from_addr": "Axios Macro <macro@axios.com>",
+      "subject": "🎁 Holiday spending surprise",
+      "date": "Wed, 16 Dec 2026 11:58:26 -0500",
+      "is_read": false,
+      "file": "f0760af68397d636d7d1575b99b2022e9d515591f583ffdc2911f0433b4e796f.json"
+    },
+    {
+      "id": "412cb34a3b03175747fb940f0b95bdfc304fd584c6d815f77ac15c82123927b3",
+      "uid": "432914.B7z6IsnAOanGKAo0e+hQkDDPJ4fSrrykrbPXyYZICNE=",
+      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+      "subject": "Mansion Deals Alert: A 500-Acre Napa Valley Estate Co-Owned by Chef Thomas Keller Asks $39 Million",
+      "date": "Wed, 16 Dec 2026 11:30:33 -0500",
+      "is_read": false,
+      "file": "412cb34a3b03175747fb940f0b95bdfc304fd584c6d815f77ac15c82123927b3.json"
     },
     {
       "id": "b5eef6b90e82470c12377f2c2c50e0ce634424cb3e9a4d779ff274d7e9cd71c9",
@@ -98,69 +179,6 @@
       "date": "Wed, 16 Dec 2026 05:37:50 -0500",
       "is_read": true,
       "file": "8368e7815d36d9337b22e680ab318a20480036458e894a15f6823a811e7fc80d.json"
-    },
-    {
-      "id": "e82e86b70f77a2a7e1d2f4837b44cd79c23264b93f1833ed548018dc328345d0",
-      "uid": "431332.lRUh8p4S0D,Z7hA1Piq3EKhwE2pWkV+FkVOQN+YdXTo=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🌟 Axios Finish Line: Start traditions",
-      "date": "Wed, 09 Dec 2026 21:29:27 -0500",
-      "is_read": true,
-      "file": "e82e86b70f77a2a7e1d2f4837b44cd79c23264b93f1833ed548018dc328345d0.json"
-    },
-    {
-      "id": "410a823332e8bb25cbd04d24be1bfcb199a6c345dfb9eed727efd2163fc07a04",
-      "uid": "431275.dfw7u0qsXgVh487ieVz0hGK+lO4RNptIbIAaaDrPTwI=",
-      "from_addr": "Axios Closer <closer@axios.com>",
-      "subject": "📁 Nvidia just under the wire",
-      "date": "Wed, 09 Dec 2026 17:52:09 -0500",
-      "is_read": true,
-      "file": "410a823332e8bb25cbd04d24be1bfcb199a6c345dfb9eed727efd2163fc07a04.json"
-    },
-    {
-      "id": "cb240154c9a791b114e138d462de33834352296108587eaeb6d1deb3fbbffc26",
-      "uid": "431254.85pYPR7tvhjKsLjQQTpnW7LvBuxmHfFYuWk0NuDrpzY=",
-      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
-      "subject": "Fed vs. Inflation",
-      "date": "Wed, 09 Dec 2026 16:25:10 -0500",
-      "is_read": true,
-      "file": "cb240154c9a791b114e138d462de33834352296108587eaeb6d1deb3fbbffc26.json"
-    },
-    {
-      "id": "492a3592203d30fb939d57284e850cb139f5bf4fe1b82b9b3ac470be9f215b67",
-      "uid": "431250.PQkqwz0xu9sG+TL7mYV6ESvRn6cBRf0UfPK4dLcCgEI=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "The Fed's Coming Debt Trap Is Creating A Golden Buying Opportunity",
-      "date": "Wed, 09 Dec 2026 16:06:52 -0500",
-      "is_read": false,
-      "file": "492a3592203d30fb939d57284e850cb139f5bf4fe1b82b9b3ac470be9f215b67.json"
-    },
-    {
-      "id": "ced93633ec18d2d39616332d7653bdd1f7f5fbfcfd9ff66fd0a5eb54816fc2b2",
-      "uid": "431242.z028ai+MTTIwHnAtvgd4JSkylKZE733IWqJcSI3yQv8=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🗳️ Axios PM: Obama's '28 advice",
-      "date": "Wed, 09 Dec 2026 15:17:07 -0500",
-      "is_read": true,
-      "file": "ced93633ec18d2d39616332d7653bdd1f7f5fbfcfd9ff66fd0a5eb54816fc2b2.json"
-    },
-    {
-      "id": "3e2d1c40a6cf41821e9b6447bed4ad8fcacade0bf57c9ebf2ec6f0b798f0d621",
-      "uid": "431234.OhlGrx,QgeLD4FMv6cWATeeKwmdiIvhxqQq8USB3oRs=",
-      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
-      "subject": "Mansion Deals Alert: A Riverfront Compound on One of Aspen’s Most Exclusive Streets Asks $89 Million",
-      "date": "Wed, 09 Dec 2026 12:15:15 -0500",
-      "is_read": false,
-      "file": "3e2d1c40a6cf41821e9b6447bed4ad8fcacade0bf57c9ebf2ec6f0b798f0d621.json"
-    },
-    {
-      "id": "6e8194627535a5da42f38694cebc05bac239430d251afb699b2e43fa1baf0dd4",
-      "uid": "431232.InyjGajMdCPqrF55gQ,D0GJAQGEc,C+gBKV6DiPXhmw=",
-      "from_addr": "Axios Macro <macro@axios.com>",
-      "subject": "🤔 Un-MAGAfied Fed",
-      "date": "Wed, 09 Dec 2026 11:58:26 -0500",
-      "is_read": true,
-      "file": "6e8194627535a5da42f38694cebc05bac239430d251afb699b2e43fa1baf0dd4.json"
     },
     {
       "id": "08ed423c11930060b0cae29541ee56bfd7261098dacedd0a93072dae2de95548",
