@@ -60,7 +60,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "🤖 Axios PM: Huge AI suit",
       "date": "Wed, 16 Dec 2026 15:15:31 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "b4ea284b33bb5208b66acc4316f037ff6baf74e5f9e0d0352cee4d3c4bd56af6.json"
     },
     {
