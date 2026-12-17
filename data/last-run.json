@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=23358 from=Media Trends Executive <mediatrends-executive@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-17T05:18:22.278552+00:00",
-  "added": 6,
+  "updated_at": "2026-12-17T05:18:23.864307+00:00",
+  "added": 7,
   "skipped": 104,
   "scanned": 111,
-  "current": "Media Trends Executive <mediatrends-executive@axios.com>",
+  "current": "Start 2027 smarter with our end of year sale",
   "added_by_filter": {
     "wsj": 2,
-    "axios": 3,
+    "axios": 4,
     "seekingalpha": 1
   },
   "last_newest_num": 23353,
