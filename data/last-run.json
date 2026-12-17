@@ -1,15 +1,22 @@
 {
   "ok": false,
   "running": true,
-  "step": "フィルタ開始",
-  "phase": "scan",
+  "step": "本文取得 num=23591 from=Axios Intelligence <research@axios.com>",
+  "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-17T16:35:15.662034+00:00",
+  "updated_at": "2026-12-17T16:35:17.595503+00:00",
   "added": 0,
   "skipped": 0,
-  "scanned": 0,
-  "current": "",
-  "added_by_filter": {},
-  "last_newest_num": 23590
+  "scanned": 1,
+  "current": "Axios Intelligence <research@axios.com>",
+  "added_by_filter": {
+    "wsj": 0,
+    "axios": 0,
+    "seekingalpha": 0
+  },
+  "last_newest_num": 23590,
+  "newest_num": 23591,
+  "scan_mode": "new",
+  "since": "2026-12-17T15:15:25.522267+00:00"
 }
