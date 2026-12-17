@@ -415,6 +415,15 @@
       "file": "f59c851cde7347c479d50161668f7cec1020c3a7fb32c15c04422559146f7180.json"
     },
     {
+      "id": "51531ef3f3a4553a76ffc3144b92b514cd5d0e017a1195c4e8fd43c27570e277",
+      "uid": "433187.CPiMEaSpXxw9Nbm52W,r2L6Bg70iP5EFwjdPMVsvDSM=",
+      "from_addr": "Axios Macro <macro@axios.com>",
+      "subject": "💸 2027 inflation risk",
+      "date": "Thu, 17 Dec 2026 11:58:46 -0500",
+      "is_read": false,
+      "file": "51531ef3f3a4553a76ffc3144b92b514cd5d0e017a1195c4e8fd43c27570e277.json"
+    },
+    {
       "id": "d9512008302f6965f2cb4973bf4e60215aafa1c556c6449a60769a1dc1ae45bf",
       "uid": "433186.a59U75Rh7t4RX8s8YvUncc3CR8+5VWtwqaEiGLZEIJI=",
       "from_addr": "Axios Intelligence <research@axios.com>",
@@ -575,15 +584,6 @@
       "date": "Thu, 10 Dec 2026 15:27:45 -0500",
       "is_read": true,
       "file": "aad57ef1e8934abb0d790cb7ea022375acf3ed0c7bd70174a591b649b711e088.json"
-    },
-    {
-      "id": "b242a100d2cfd030a81600366fbd421a57d5f3d2f3d2de128df0d530ceab1b29",
-      "uid": "431521.MqNz3geO9eQX6SlhEpjQGLt8DZWn7Tkh47OOLKDHlA8=",
-      "from_addr": "Axios Macro <macro@axios.com>",
-      "subject": "🚦 Mixed inflation signals",
-      "date": "Thu, 10 Dec 2026 11:58:31 -0500",
-      "is_read": true,
-      "file": "b242a100d2cfd030a81600366fbd421a57d5f3d2f3d2de128df0d530ceab1b29.json"
     },
     {
       "id": "c88fe2231c725d8f7ab4ef8a5f40a5817f3334a013062258560f29af0dccdfe5",
