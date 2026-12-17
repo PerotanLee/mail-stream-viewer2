@@ -1,15 +1,22 @@
 {
   "ok": false,
   "running": true,
-  "step": "フィルタ開始",
-  "phase": "scan",
+  "step": "本文取得 num=23589 from=Dan Primack <dan@axios.com>",
+  "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-17T15:30:14.443242+00:00",
+  "updated_at": "2026-12-17T15:30:16.662023+00:00",
   "added": 0,
-  "skipped": 0,
-  "scanned": 0,
-  "current": "",
-  "added_by_filter": {},
-  "last_newest_num": 23585
+  "skipped": 1,
+  "scanned": 2,
+  "current": "Dan Primack <dan@axios.com>",
+  "added_by_filter": {
+    "wsj": 0,
+    "axios": 0,
+    "seekingalpha": 0
+  },
+  "last_newest_num": 23585,
+  "newest_num": 23590,
+  "scan_mode": "new",
+  "since": "2026-12-17T13:27:01.609376+00:00"
 }
