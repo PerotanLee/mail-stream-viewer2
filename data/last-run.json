@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=23355 from=\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-17T05:18:28.692092+00:00",
-  "added": 8,
+  "updated_at": "2026-12-17T05:18:30.380757+00:00",
+  "added": 9,
   "skipped": 105,
   "scanned": 114,
-  "current": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+  "current": "Mansion Deals Alert: A 500-Acre Napa Valley Estate Co-Owned by Chef Thomas Keller Asks $39 Million",
   "added_by_filter": {
-    "wsj": 2,
+    "wsj": 3,
     "axios": 5,
     "seekingalpha": 1
   },
