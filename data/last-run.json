@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=23814 from=Mike Allen <mike@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-18T17:31:25.543979+00:00",
-  "added": 13,
+  "updated_at": "2026-12-18T17:31:26.959532+00:00",
+  "added": 14,
   "skipped": 36,
   "scanned": 50,
-  "current": "Mike Allen <mike@axios.com>",
+  "current": "🫣 Axios AM: AI's rough ramp-up",
   "added_by_filter": {
     "wsj": 7,
-    "axios": 4,
+    "axios": 5,
     "seekingalpha": 2
   },
   "last_newest_num": 23750,
