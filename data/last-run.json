@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=23845 from=\"Dawn Gilbertson, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-18T17:30:53.689426+00:00",
-  "added": 5,
+  "updated_at": "2026-12-18T17:30:55.507845+00:00",
+  "added": 6,
   "skipped": 13,
   "scanned": 19,
-  "current": "\"Dawn Gilbertson, WSJ\" <access@interactive.wsj.com>",
+  "current": "WSJ Travel: Tips to Smooth Holiday Travels 😥",
   "added_by_filter": {
-    "wsj": 2,
+    "wsj": 3,
     "axios": 3,
     "seekingalpha": 0
   },
