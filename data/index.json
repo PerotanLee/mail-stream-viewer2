@@ -406,6 +406,15 @@
       "file": "cc5d6825581381a21aa7bc6f923bca1db11f1c65897a642afd319da91f7b7518.json"
     },
     {
+      "id": "15aab68dd5dfcf551bfaae1be6c6f588833df535db42b6d8128c7752a3dc7060",
+      "uid": "433290.J,gQXhCNXU7qlohq81An9kVBH6tcJ4L7RjyeajKCquU=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🥂 Axios Finish Line: The good in '26",
+      "date": "Thu, 17 Dec 2026 21:29:24 -0500",
+      "is_read": false,
+      "file": "15aab68dd5dfcf551bfaae1be6c6f588833df535db42b6d8128c7752a3dc7060.json"
+    },
+    {
       "id": "f59c851cde7347c479d50161668f7cec1020c3a7fb32c15c04422559146f7180",
       "uid": "433096.2uA6FChk2xAipWCnU1hFOfv2RioC+dEcbjdR8pAXBpQ=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -413,6 +422,42 @@
       "date": "Thu, 17 Dec 2026 19:09:47 +1100",
       "is_read": true,
       "file": "f59c851cde7347c479d50161668f7cec1020c3a7fb32c15c04422559146f7180.json"
+    },
+    {
+      "id": "63f9f54beda5c6f24f82b5ad0d454f9d63947a2735f933583dc2d732214b9118",
+      "uid": "433226.IUKZmSgo,4whTXF9nc8uQrt7DFfGLGDr+b0WqgvIcmU=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "🏛️ Nvidia's good Lutnick",
+      "date": "Thu, 17 Dec 2026 17:57:25 -0500",
+      "is_read": false,
+      "file": "63f9f54beda5c6f24f82b5ad0d454f9d63947a2735f933583dc2d732214b9118.json"
+    },
+    {
+      "id": "4b287c858b73518efec2fcfc6fe642ad87658437d30e43125e581c7192efea47",
+      "uid": "433210.uJfadwUTYk2nV7GY2m6VhdiAY75o3mvFZC4AJoKqx30=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "Nvidia: Buy Ahead Of The U.S. Government (Rating Upgrade)",
+      "date": "Thu, 17 Dec 2026 16:16:33 -0500",
+      "is_read": false,
+      "file": "4b287c858b73518efec2fcfc6fe642ad87658437d30e43125e581c7192efea47.json"
+    },
+    {
+      "id": "c634452c590ff2831537d55f86a59f76498266ae0ed14a13e8153c07ca48ec85",
+      "uid": "433208.9aAOLk,ZEKIABEMR290xa8b278H,cHqdxG0YnNbd7Qw=",
+      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+      "subject": "Tech Rally",
+      "date": "Thu, 17 Dec 2026 16:13:24 -0500",
+      "is_read": false,
+      "file": "c634452c590ff2831537d55f86a59f76498266ae0ed14a13e8153c07ca48ec85.json"
+    },
+    {
+      "id": "f2bc8a6ecac00a1034750419692d1e9df2ebf068abf55eced13ee0d160477bcf",
+      "uid": "433196.7Xs+,HMXMr0ZN,2F5F9V3lZW67nTfCw2gdAHL,RrIi0=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "👉 Axios PM: Lutnick points fingers",
+      "date": "Thu, 17 Dec 2026 15:00:54 -0500",
+      "is_read": false,
+      "file": "f2bc8a6ecac00a1034750419692d1e9df2ebf068abf55eced13ee0d160477bcf.json"
     },
     {
       "id": "51531ef3f3a4553a76ffc3144b92b514cd5d0e017a1195c4e8fd43c27570e277",
@@ -530,60 +575,6 @@
       "date": "Thu, 17 Dec 2026 05:59:11 -0500",
       "is_read": true,
       "file": "9449521746036a0904cab1df2692dee61c9b2a988e554642393a554e0c9eb3a3.json"
-    },
-    {
-      "id": "01aa2c72198aec2dfabf359bea964083b224aad81704f58cce8d30e111a75cb9",
-      "uid": "431616.PYOTMOaRZY+nfhZbu4Ps5FNvLUGEWnPZLUyDwGheV5Q=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🧘 Axios Finish Line: Global reset",
-      "date": "Thu, 10 Dec 2026 21:29:27 -0500",
-      "is_read": true,
-      "file": "01aa2c72198aec2dfabf359bea964083b224aad81704f58cce8d30e111a75cb9.json"
-    },
-    {
-      "id": "dd89ca90a71745c1120f10562ad10a4987344a546aee457642be69ef7a1676cb",
-      "uid": "431573.RlQd8v67VYliSGnX86hS9QLF0AcxTlsl3M4Ywov4ONc=",
-      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
-      "subject": "Mansion Deals Alert: Mamdani’s Pied-à-Terre Tax Hasn’t Made a Dent in New York’s Luxury Market",
-      "date": "Thu, 10 Dec 2026 18:15:14 -0500",
-      "is_read": false,
-      "file": "dd89ca90a71745c1120f10562ad10a4987344a546aee457642be69ef7a1676cb.json"
-    },
-    {
-      "id": "dbc2e14e111e25442f8948ba531131febbfab22cc96ef3f3ef811655ab4deff2",
-      "uid": "431554.yFnKBHBA8cYe8IFN2r+LJLoqTnqyKGWgrGtx43rD+Ew=",
-      "from_addr": "Axios Closer <closer@axios.com>",
-      "subject": "🤖 Nscale sparks jitters",
-      "date": "Thu, 10 Dec 2026 17:24:26 -0500",
-      "is_read": true,
-      "file": "dbc2e14e111e25442f8948ba531131febbfab22cc96ef3f3ef811655ab4deff2.json"
-    },
-    {
-      "id": "89c9332dabb7815fe2d32c42b5d6e925ccccaf8e4f3ada1b9865bf87f34da370",
-      "uid": "431540.UeAQFrof1w5Kov6krLb3hmAL9kqTwIXp+n9v1i4tcLQ=",
-      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
-      "subject": "Downward Dow",
-      "date": "Thu, 10 Dec 2026 16:28:08 -0500",
-      "is_read": true,
-      "file": "89c9332dabb7815fe2d32c42b5d6e925ccccaf8e4f3ada1b9865bf87f34da370.json"
-    },
-    {
-      "id": "0bad807de6dd302744af1460d11b4a6af1d86923b5da904f7aeba72d14aa4ec7",
-      "uid": "431535.xdpBX3U2J9hfIVbNm8bba,8duKqDSoYUJSoy3dAN7dg=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Nvidia: The Late 10-Q Was Worth The Wait",
-      "date": "Thu, 10 Dec 2026 16:06:38 -0500",
-      "is_read": false,
-      "file": "0bad807de6dd302744af1460d11b4a6af1d86923b5da904f7aeba72d14aa4ec7.json"
-    },
-    {
-      "id": "aad57ef1e8934abb0d790cb7ea022375acf3ed0c7bd70174a591b649b711e088",
-      "uid": "431528.,+JPFLo,5ZYmtJLZM9AORn3v3SA3RuBZvve,6dgYVew=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🇮🇱 Axios PM: Israel's new leader",
-      "date": "Thu, 10 Dec 2026 15:27:45 -0500",
-      "is_read": true,
-      "file": "aad57ef1e8934abb0d790cb7ea022375acf3ed0c7bd70174a591b649b711e088.json"
     },
     {
       "id": "c88fe2231c725d8f7ab4ef8a5f40a5817f3334a013062258560f29af0dccdfe5",
