@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=23839 from=\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-18T17:31:04.514049+00:00",
-  "added": 8,
+  "updated_at": "2026-12-18T17:31:06.093351+00:00",
+  "added": 9,
   "skipped": 16,
   "scanned": 25,
-  "current": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
+  "current": "WSJ Politics: What Tucker Carlson’s AmericaFest Absence Says About MAGA",
   "added_by_filter": {
-    "wsj": 3,
+    "wsj": 4,
     "axios": 4,
     "seekingalpha": 1
   },
