@@ -852,7 +852,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "🏥 Axios PM: Big insurance change",
       "date": "Fri, 18 Dec 2026 15:09:39 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "a65c78537f3870d8432feff7f80e902b8caa10fb4a1cd1aee197fd466fc00237.json"
     },
     {
