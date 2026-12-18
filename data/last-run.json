@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=23841 from=Axios Markets <markets@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-18T17:31:01.195320+00:00",
-  "added": 7,
+  "updated_at": "2026-12-18T17:31:02.667115+00:00",
+  "added": 8,
   "skipped": 15,
   "scanned": 23,
-  "current": "Axios Markets <markets@axios.com>",
+  "current": "🏠 Bleak housing",
   "added_by_filter": {
     "wsj": 3,
-    "axios": 3,
+    "axios": 4,
     "seekingalpha": 1
   },
   "last_newest_num": 23750,
