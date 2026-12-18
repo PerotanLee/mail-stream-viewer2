@@ -838,6 +838,24 @@
       "file": "45c589bdadf851b9639ab97b0da3aa0e242836cc896c018ba7cc6d828f3d5029.json"
     },
     {
+      "id": "48397902e9d26a139b3efddd94e4729b74e8950ba3f34dfc3556bb0fb6402fa4",
+      "uid": "433505.ktqXUOVoHg99li,A3oWfu8i5QLyvf,GJs4,vc6+pgGc=",
+      "from_addr": "WSJ Homes <wsj-homes@interactive.wsj.com>",
+      "subject": "Chattanooga's Luxury Market Has Entered the Chat ⛰️",
+      "date": "Fri, 18 Dec 2026 15:31:23 -0500",
+      "is_read": false,
+      "file": "48397902e9d26a139b3efddd94e4729b74e8950ba3f34dfc3556bb0fb6402fa4.json"
+    },
+    {
+      "id": "a65c78537f3870d8432feff7f80e902b8caa10fb4a1cd1aee197fd466fc00237",
+      "uid": "433503.,zSek4YGAeaTaPHfinrCP894KmlGITAaF+922vD1aR8=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🏥 Axios PM: Big insurance change",
+      "date": "Fri, 18 Dec 2026 15:09:39 -0500",
+      "is_read": false,
+      "file": "a65c78537f3870d8432feff7f80e902b8caa10fb4a1cd1aee197fd466fc00237.json"
+    },
+    {
       "id": "dc9718f6e737b57edde3b96eaa9b2e12acb5664d0a788c22ac87dbc191530101",
       "uid": "433499.oiLJ,ve4pLE9GNjls0IwVB4eW0g9Fu9WShBr0nlb,fc=",
       "from_addr": "Axios <newsletters@email.axios.com>",
@@ -998,33 +1016,6 @@
       "date": "Fri, 11 Dec 2026 16:06:49 -0500",
       "is_read": false,
       "file": "f1e5c5b5547fcdc0469676e9eef6fcefb02b3d21b85b1f58007826c704d739ab.json"
-    },
-    {
-      "id": "532bfb4ff616271b9230c746ac30b1d8229dfb0148fbb0c9216dd6957a5cf1ac",
-      "uid": "431837.kp,HVeb1P+A4hV1RzzPsuIHHCIRXfdmvYbutMme62Xk=",
-      "from_addr": "WSJ Homes <wsj-homes@interactive.wsj.com>",
-      "subject": "The Invasive Weed Costing Lake Austin Homeowners Thousands",
-      "date": "Fri, 11 Dec 2026 15:31:07 -0500",
-      "is_read": true,
-      "file": "532bfb4ff616271b9230c746ac30b1d8229dfb0148fbb0c9216dd6957a5cf1ac.json"
-    },
-    {
-      "id": "5fad81050a780bac76c05a9f435ac0ee1f6c88455bb42b2a24179a9840c2fd1d",
-      "uid": "431835.fOLzfR1xvnro3NhNnr5vj4EDp8r5YEwnWZqS1G7vEc8=",
-      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
-      "subject": "Mansion Deals Alert: House of the Week: A Private Jet Broker’s Los Angeles Home",
-      "date": "Fri, 11 Dec 2026 15:15:24 -0500",
-      "is_read": false,
-      "file": "5fad81050a780bac76c05a9f435ac0ee1f6c88455bb42b2a24179a9840c2fd1d.json"
-    },
-    {
-      "id": "14aab117e683a40df0147965c16627a4287b4bb4bbc4dc96749edb1d3bc41b82",
-      "uid": "431834.F,zMbpCv8Q5EFQRk9eWBzMnTIfLBtEdlBJkzoj1cZjk=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🤝 Axios PM — Scoop: Trump's surprise offer",
-      "date": "Fri, 11 Dec 2026 15:14:44 -0500",
-      "is_read": true,
-      "file": "14aab117e683a40df0147965c16627a4287b4bb4bbc4dc96749edb1d3bc41b82.json"
     }
   ]
 }
