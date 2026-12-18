@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=23848 from=\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-18T17:30:50.015729+00:00",
-  "added": 4,
+  "updated_at": "2026-12-18T17:30:51.627351+00:00",
+  "added": 5,
   "skipped": 11,
   "scanned": 16,
-  "current": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+  "current": "Jason Zweig: Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
   "added_by_filter": {
-    "wsj": 1,
+    "wsj": 2,
     "axios": 3,
     "seekingalpha": 0
   },
