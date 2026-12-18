@@ -888,7 +888,7 @@
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
       "subject": "Move Over Barbenheimer, Here Comes Dunesday",
       "date": "Fri, 18 Dec 2026 07:48:51 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "cb451be746777a34ab037d1afc27fbed1fbef8d192cccac9f95a4eeaa0c4f7f1.json"
     },
     {
