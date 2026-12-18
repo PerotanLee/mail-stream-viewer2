@@ -834,7 +834,7 @@
       "from_addr": "The Wall Street Journal <WallStreetJournal@em.wsj.com>",
       "subject": "Thanks For Another Headline Year",
       "date": "Fri, 18 Dec 2026 16:04:23 +0000",
-      "is_read": false,
+      "is_read": true,
       "file": "45c589bdadf851b9639ab97b0da3aa0e242836cc896c018ba7cc6d828f3d5029.json"
     },
     {
