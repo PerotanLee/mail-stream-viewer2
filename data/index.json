@@ -622,49 +622,49 @@
       "file": "2fc138148686258dc7ebdf1f2be694ba84348a2882e527391511f0a2b6070e28.json"
     },
     {
-      "id": "ad56a5eea6db2857fb08e7f806e2770dadb9db7a4654bcf19d9a4f717dacc5a2",
-      "uid": "432021.PQI5iMfHP2oNmrrl7buewZ5+IB8e+ZKm0yKy92mw8sE=",
+      "id": "5a1ed7767ca3ec91d8384dc63a92afdc3c052d17a95396e67036525f2b239059",
+      "uid": "433674.M9SKm3gF0EHeO,v07636Mc0u1tnGV9PCbIj4wSNvxmk=",
       "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Nvidia's Absurd Valuation Is The Real Crime",
-      "date": "Sat, 12 Dec 2026 16:07:08 -0500",
+      "subject": "My 2027 Outlook: 6 Stocks I Would Buy As The Market Changes",
+      "date": "Sat, 19 Dec 2026 16:07:22 -0500",
       "is_read": false,
-      "file": "ad56a5eea6db2857fb08e7f806e2770dadb9db7a4654bcf19d9a4f717dacc5a2.json"
+      "file": "5a1ed7767ca3ec91d8384dc63a92afdc3c052d17a95396e67036525f2b239059.json"
     },
     {
-      "id": "381ac1c9c97e85cda16b5236980911f095b59df04fbb8602a2c5754b010de0d1",
-      "uid": "432012.AXn3nRwEVk497KDme,Kmq93ATvZHRu5MJN7PiX7O8Lg=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🔮 Axios AM Deep Dive: Glimpse the future",
-      "date": "Sat, 12 Dec 2026 12:30:54 -0500",
-      "is_read": true,
-      "file": "381ac1c9c97e85cda16b5236980911f095b59df04fbb8602a2c5754b010de0d1.json"
-    },
-    {
-      "id": "aabbac75668c2d6d44a91f5b4d6e9d0326cddd8c8e5a4a6df16556f4838e137f",
-      "uid": "432009.siXgHniD63jZ6vdsd+G9rHPXf,Fecicen4Fjd74IKvQ=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🔥 Axios AM: AI fuels chaos",
-      "date": "Sat, 12 Dec 2026 08:58:14 -0500",
-      "is_read": true,
-      "file": "aabbac75668c2d6d44a91f5b4d6e9d0326cddd8c8e5a4a6df16556f4838e137f.json"
-    },
-    {
-      "id": "92625e9ea5f7b6a5c311acd38fd097405bb750efa8b83cab078dc08307abc51c",
-      "uid": "432001.HxpFO8BodFLKUWh4Ll9MAVu0Ol07yQpwkmte,W2V37Q=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: Vance’s Warning to Republicans",
-      "date": "Sat, 12 Dec 2026 07:13:02 -0500",
-      "is_read": true,
-      "file": "92625e9ea5f7b6a5c311acd38fd097405bb750efa8b83cab078dc08307abc51c.json"
-    },
-    {
-      "id": "eab5473cde40b8322d76851d46c74852578c1a78817bb215dc783bf4b96cc637",
-      "uid": "431998.oVtJz0MOOGS2dGl3H92eW8SvWOjhgZuUR0h+Q25nuC8=",
+      "id": "e92e7c650b0cee98f537a8ae3d26d8ecf70cef22f2c7042a975f0e87e93e0bfa",
+      "uid": "433668.xFeI8SGCClyOTupcu0GJjfAX045MOPv6xr8sO0UzPBs=",
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
       "subject": "What Moved Markets This Week",
-      "date": "Sat, 12 Dec 2026 06:55:41 -0500",
-      "is_read": true,
-      "file": "eab5473cde40b8322d76851d46c74852578c1a78817bb215dc783bf4b96cc637.json"
+      "date": "Sat, 19 Dec 2026 14:31:05 -0500",
+      "is_read": false,
+      "file": "e92e7c650b0cee98f537a8ae3d26d8ecf70cef22f2c7042a975f0e87e93e0bfa.json"
+    },
+    {
+      "id": "b2b0ab6aeb495432394f5627ee5c27c59ca116f6ce5a6172d5be89c8b0711c32",
+      "uid": "433667.v2AEhVjQtZVFrtzuvNo656rZ+ynrcQH1CXOz3VL1yg8=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🚀 America's next top cities",
+      "date": "Sat, 19 Dec 2026 14:30:58 -0500",
+      "is_read": false,
+      "file": "b2b0ab6aeb495432394f5627ee5c27c59ca116f6ce5a6172d5be89c8b0711c32.json"
+    },
+    {
+      "id": "2fd5d2bf72dc56b03b58bebd840c10282f39e3875046a014d591c4304d7b58c6",
+      "uid": "433663.bTjQw1G7+SHkrWvbMgMy6OtCg7VcPdwnVPct,EDRzKc=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "👯 Axios AM: Your AI double",
+      "date": "Sat, 19 Dec 2026 09:32:11 -0500",
+      "is_read": false,
+      "file": "2fd5d2bf72dc56b03b58bebd840c10282f39e3875046a014d591c4304d7b58c6.json"
+    },
+    {
+      "id": "f71b22b88c25e77dce8dd0466f8ee4b325e2c8db98b045f35738fff2fd3b7a34",
+      "uid": "433657.cHcsjIqT6Phg8t4q,rWEEcxs8Nst,nruMxpKeWLvUYQ=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: The Great CEO Cyber Freakout",
+      "date": "Sat, 19 Dec 2026 07:03:35 -0500",
+      "is_read": false,
+      "file": "f71b22b88c25e77dce8dd0466f8ee4b325e2c8db98b045f35738fff2fd3b7a34.json"
     },
     {
       "id": "d625e0c559161ba1e2c3709d04dcc9b41825aa37aee280f33b8f0428d15d8100",
