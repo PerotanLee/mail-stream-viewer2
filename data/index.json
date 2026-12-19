@@ -825,7 +825,7 @@
       "from_addr": "Seeking Alpha <subscriptions@seekingalpha.com>",
       "subject": "Ready to finally see what Alpha Picks can do?",
       "date": "Fri, 18 Dec 2026 23:06:00 +0000",
-      "is_read": false,
+      "is_read": true,
       "file": "5bde12bb756f40e8423b5744da2fbc4a2cb3a39529fa184ef1e936b60befcb98.json"
     },
     {
