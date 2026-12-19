@@ -852,7 +852,7 @@
       "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
       "subject": "Santa Comes Early",
       "date": "Fri, 18 Dec 2026 16:37:49 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "eb37cd658028b8a41a617c81a6a747e78cc1790a1b9d78f22329e66ce1dde26b.json"
     },
     {
