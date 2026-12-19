@@ -843,7 +843,7 @@
       "from_addr": "Axios Closer <closer@axios.com>",
       "subject": "🚫 Blacklist expanded",
       "date": "Fri, 18 Dec 2026 17:11:02 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "73e0383c16e5ab626a2ba2474ca9f43327ba44f972f3be15ca66baebfaa3a5b4.json"
     },
     {
