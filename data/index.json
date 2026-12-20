@@ -600,7 +600,7 @@
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
       "subject": "Wall Street Week Ahead",
       "date": "Sun, 20 Dec 2026 06:35:38 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "ae536d40945094915c6944a1431b70814992a8f0ad1b88d876ded9a1de657be7.json"
     },
     {
