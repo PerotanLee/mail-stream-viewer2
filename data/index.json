@@ -654,7 +654,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "👯 Axios AM: Your AI double",
       "date": "Sat, 19 Dec 2026 09:32:11 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "2fd5d2bf72dc56b03b58bebd840c10282f39e3875046a014d591c4304d7b58c6.json"
     },
     {
