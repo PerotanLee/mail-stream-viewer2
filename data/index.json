@@ -645,7 +645,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "🚀 America's next top cities",
       "date": "Sat, 19 Dec 2026 14:30:58 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "b2b0ab6aeb495432394f5627ee5c27c59ca116f6ce5a6172d5be89c8b0711c32.json"
     },
     {
