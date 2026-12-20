@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=24085 from=\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-20T20:37:37.290540+00:00",
-  "added": 1,
+  "updated_at": "2026-12-20T20:37:38.633102+00:00",
+  "added": 2,
   "skipped": 7,
   "scanned": 9,
-  "current": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+  "current": "The 10-Point: Trump's Ukraine Peace Push Has Europe on Edge",
   "added_by_filter": {
-    "wsj": 0,
+    "wsj": 1,
     "axios": 1,
     "seekingalpha": 0
   },
