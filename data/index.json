@@ -582,7 +582,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "😮 Axios AM: New AI can imitate you",
       "date": "Sun, 20 Dec 2026 09:18:26 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "3012f3cd743b5453189913b1bfe0d5aaf4f0ed470fc50b0e05273fb25587f9fd.json"
     },
     {
