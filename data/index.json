@@ -667,6 +667,105 @@
       "file": "f71b22b88c25e77dce8dd0466f8ee4b325e2c8db98b045f35738fff2fd3b7a34.json"
     },
     {
+      "id": "f3cb234ab1d00c63e7a26001c145ca6451ff59181c5e358cfc260ec9f2ffe0be",
+      "uid": "433920.CkmPT6B9BnHp9EQQ44QXaIgCvvkPus48Zn2TKWaTTxQ=",
+      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
+      "subject": "Today's Wall Street Journal Print Edition",
+      "date": "Mon, 21 Dec 2026 19:09:48 +1100",
+      "is_read": false,
+      "file": "f3cb234ab1d00c63e7a26001c145ca6451ff59181c5e358cfc260ec9f2ffe0be.json"
+    },
+    {
+      "id": "f7f601907b19e828b28241856f67e545568c1b4b4a1d5c11d4ca9a4c8aa6c1c6",
+      "uid": "433996.bYOxeru2SiQqccjP4aw9Mrl++kWEfFm0OkgKB0dTf8g=",
+      "from_addr": "Dan Primack <dan@axios.com>",
+      "subject": "Axios Pro Rata: College cash",
+      "date": "Mon, 21 Dec 2026 10:03:30 -0500",
+      "is_read": false,
+      "file": "f7f601907b19e828b28241856f67e545568c1b4b4a1d5c11d4ca9a4c8aa6c1c6.json"
+    },
+    {
+      "id": "cb9cc4e09ab1648b5d1b133e41f6da19416bfb52c77b63cfe7a4a7b73c6a982d",
+      "uid": "433995.F8oFvDEwkDgcXe6WT0fAdT4qCm1uC35tH8E,n1IZ,ag=",
+      "from_addr": "Axios AI+ <ai.plus@axios.com>",
+      "subject": "💰 A frontier paywall",
+      "date": "Mon, 21 Dec 2026 09:28:13 -0500",
+      "is_read": false,
+      "file": "cb9cc4e09ab1648b5d1b133e41f6da19416bfb52c77b63cfe7a4a7b73c6a982d.json"
+    },
+    {
+      "id": "cfaedf34a3a6089e753bc8d13a7fbc477745d9d6d0a2fb9e7cca564f7e95cd84",
+      "uid": "433990.d3E2AnRXylPdL41UxasoijX5YQeDps9o,nJPFZeQItk=",
+      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
+      "subject": "Anthropic Hits The Big Leagues",
+      "date": "Mon, 21 Dec 2026 07:56:02 -0500",
+      "is_read": false,
+      "file": "cfaedf34a3a6089e753bc8d13a7fbc477745d9d6d0a2fb9e7cca564f7e95cd84.json"
+    },
+    {
+      "id": "d5f902e1d075269b55de0577f59f244a8509ed79d870df289e3d00469be6f5fa",
+      "uid": "433988.emGmBFmHAEom8k6xS3SdTI+S4pL0,UFj2uMCPYu03zg=",
+      "from_addr": "Axios Markets <markets@axios.com>",
+      "subject": "🗣️ Word on the Street",
+      "date": "Mon, 21 Dec 2026 07:28:33 -0500",
+      "is_read": false,
+      "file": "d5f902e1d075269b55de0577f59f244a8509ed79d870df289e3d00469be6f5fa.json"
+    },
+    {
+      "id": "994813ca9805607ac25ed833d44ba8c6718dee85e7ddeb4edb704338112dd0b1",
+      "uid": "433983.sMeo7Uq,YfdGJbcpN,bu5uHmb6FcyXaE8AHLY6Ne1Fw=",
+      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
+      "subject": "WSJ Politics: Washington Is Anything but Quiet Ahead of Christmas",
+      "date": "Mon, 21 Dec 2026 07:11:37 -0500",
+      "is_read": false,
+      "file": "994813ca9805607ac25ed833d44ba8c6718dee85e7ddeb4edb704338112dd0b1.json"
+    },
+    {
+      "id": "c8ee60fa5d897596281dc4eff14baee94d2834bbbb706055ce3949425080fd5c",
+      "uid": "433979.10qjDDOS15WLY9EVyBdZ25O4Q49CWiBgmopfnXTKo,k=",
+      "from_addr": "Seeking Alpha Events <events@seekingalpha.com>",
+      "subject": "A note from our Quant team: Where we're looking in 2027",
+      "date": "Mon, 21 Dec 2026 06:54:12 -0500",
+      "is_read": false,
+      "file": "c8ee60fa5d897596281dc4eff14baee94d2834bbbb706055ce3949425080fd5c.json"
+    },
+    {
+      "id": "e851b45a50811585771126744b9401baa43edd08e54d759efde07c6b99995e6a",
+      "uid": "433977.jERn2B6i2HAcnXU6TNfPes8kz4efY0K,Ow5qmJ0+8wU=",
+      "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+      "subject": "💸 Markets A.M.: The Mighty Dollar Will Dent Corporate Profits",
+      "date": "Mon, 21 Dec 2026 06:46:18 -0500",
+      "is_read": false,
+      "file": "e851b45a50811585771126744b9401baa43edd08e54d759efde07c6b99995e6a.json"
+    },
+    {
+      "id": "384f4f096390046b3d8f82a3ea9c4106c7d6ffc6b838ba18e1f40f9707c2d027",
+      "uid": "433974.,rfhKAF3bNkWVEy87UhqRsggx5nXr5+dz36NCRTwPzw=",
+      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+      "subject": "When Investors Try To Make Sense of the Unpredictable",
+      "date": "Mon, 21 Dec 2026 06:30:52 -0500",
+      "is_read": false,
+      "file": "384f4f096390046b3d8f82a3ea9c4106c7d6ffc6b838ba18e1f40f9707c2d027.json"
+    },
+    {
+      "id": "3258c9f6fbb97083f674d9227a53ccbd6c7f23f9ea1f8fcd0e1c01951a79f63b",
+      "uid": "433965.XJ2BnBqVi1tAQ0bqRp2JEo9fMinKykpBT0grMt3dexE=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "💸 Axios AM: How to spread American wealth",
+      "date": "Mon, 21 Dec 2026 06:02:31 -0500",
+      "is_read": false,
+      "file": "3258c9f6fbb97083f674d9227a53ccbd6c7f23f9ea1f8fcd0e1c01951a79f63b.json"
+    },
+    {
+      "id": "7f9a5bbcc233ce0988a9a090cdf9dbc4a038b7ad2cfeff1747a4f7a6a926352a",
+      "uid": "433961.uRE9vn8K4gvKRYaLIORuSBiwzkuQSYPqb5kTtcHNCHM=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: How Nvidia Struck Gold in China",
+      "date": "Mon, 21 Dec 2026 05:59:45 -0500",
+      "is_read": false,
+      "file": "7f9a5bbcc233ce0988a9a090cdf9dbc4a038b7ad2cfeff1747a4f7a6a926352a.json"
+    },
+    {
       "id": "d625e0c559161ba1e2c3709d04dcc9b41825aa37aee280f33b8f0428d15d8100",
       "uid": "432484.6S7AoiyoiJG3hmB6+0RnwdgOrGRn0mZQKknkOZd5ve0=",
       "from_addr": "Mike Allen <mike@axios.com>",
@@ -674,15 +773,6 @@
       "date": "Mon, 14 Dec 2026 21:29:33 -0500",
       "is_read": true,
       "file": "d625e0c559161ba1e2c3709d04dcc9b41825aa37aee280f33b8f0428d15d8100.json"
-    },
-    {
-      "id": "d32e82e89777eef03c348fb21adc55b6e32c96cc2ef998a5d59efeb35d0a7668",
-      "uid": "432299.DVFUfe1AYp1bXL6spxkzaxa6reqmwUoA2,wXFW+wsQw=",
-      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
-      "subject": "Today's Wall Street Journal Print Edition",
-      "date": "Mon, 14 Dec 2026 19:09:51 +1100",
-      "is_read": true,
-      "file": "d32e82e89777eef03c348fb21adc55b6e32c96cc2ef998a5d59efeb35d0a7668.json"
     },
     {
       "id": "11b9243788675bf0b14005e70d4e3034b5c6b49fd1e33121478b22b5af6d99e0",
@@ -737,87 +827,6 @@
       "date": "Mon, 14 Dec 2026 11:56:20 -0500",
       "is_read": false,
       "file": "45ac726b5192239cca66265664a5d708836548241271ddc1ee5bd3ca746fc660.json"
-    },
-    {
-      "id": "d201d02a29f271490204a9c37b58251ef5e37559ab0dd4254357b3569db2c575",
-      "uid": "432382.s,M8saz1mIWOSH+LkqD1USzdGRmPal2sLsdd5JhlEow=",
-      "from_addr": "Dan Primack <dan@axios.com>",
-      "subject": "Axios Pro Rata: Carry quake",
-      "date": "Mon, 14 Dec 2026 09:58:41 -0500",
-      "is_read": true,
-      "file": "d201d02a29f271490204a9c37b58251ef5e37559ab0dd4254357b3569db2c575.json"
-    },
-    {
-      "id": "aadb796925b7e57f0a9e808c9bf749a8ed00f5f643710ffeb3a6a506881a75a7",
-      "uid": "432381.OWL2iLtHpF2UDL47pPife023lOfaeZ7iEhkfzvcl7ig=",
-      "from_addr": "Axios AI+ <ai.plus@axios.com>",
-      "subject": "🔐 Encryption secrets fight",
-      "date": "Mon, 14 Dec 2026 09:28:17 -0500",
-      "is_read": true,
-      "file": "aadb796925b7e57f0a9e808c9bf749a8ed00f5f643710ffeb3a6a506881a75a7.json"
-    },
-    {
-      "id": "1fc4e51c136f59c99441f2caf7a8644a7ef4c7fb2973dcf045c8e0a72ea1ac12",
-      "uid": "432374.qJIshEjAqzI9sGPjdfEgCOk6T16CIC4K,zYu1SovGfk=",
-      "from_addr": "Axios Markets <markets@axios.com>",
-      "subject": "🪄 Profit illusion",
-      "date": "Mon, 14 Dec 2026 07:28:38 -0500",
-      "is_read": true,
-      "file": "1fc4e51c136f59c99441f2caf7a8644a7ef4c7fb2973dcf045c8e0a72ea1ac12.json"
-    },
-    {
-      "id": "870ade733e54074ac9ac7a5f8f804b6f4792c396eba64169f1bde3a86d5f9f4c",
-      "uid": "432372.nwQW0OCVHYpBBhBphHjnjBoHZaR1CeThYhy8dC,FRKo=",
-      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
-      "subject": "WSJ Politics: Putin to Dial In to G-20 as Trump’s Foreign Policy Faces a Huge Test",
-      "date": "Mon, 14 Dec 2026 07:11:31 -0500",
-      "is_read": true,
-      "file": "870ade733e54074ac9ac7a5f8f804b6f4792c396eba64169f1bde3a86d5f9f4c.json"
-    },
-    {
-      "id": "b0825f3147ad9edfb167c0631e9ca8a4c49f222727dac5173d93d0ea205a9078",
-      "uid": "432370.bPePEFJEv4N6oEidxxMnUaIrniZZn3nazlBr,CNBKc8=",
-      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
-      "subject": "The Art Of The Side Deal",
-      "date": "Mon, 14 Dec 2026 07:10:56 -0500",
-      "is_read": true,
-      "file": "b0825f3147ad9edfb167c0631e9ca8a4c49f222727dac5173d93d0ea205a9078.json"
-    },
-    {
-      "id": "e47c9a7844883876676bdd5358961c5dbfd5e9ca945b77a85163e65a003ee283",
-      "uid": "432364.stuadV+8grB+XW,3x5TQ0O2m3uWfCMTxVo6k6iQLNvk=",
-      "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
-      "subject": "🏷️Markets A.M.: Your Hot Growth Stocks Are Officially in the Bargain Bin",
-      "date": "Mon, 14 Dec 2026 06:35:53 -0500",
-      "is_read": true,
-      "file": "e47c9a7844883876676bdd5358961c5dbfd5e9ca945b77a85163e65a003ee283.json"
-    },
-    {
-      "id": "dd5867978b24bf69565972b43f788559a9018853ec17182dd837c638149ab75b",
-      "uid": "432361.sNnwq7XEVmiOIVUdr,kU1dtD31G4GXZ+oXsd+ydS3Jc=",
-      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
-      "subject": "The Promise of Safety Can Prove Perilous for Investors",
-      "date": "Mon, 14 Dec 2026 06:32:30 -0500",
-      "is_read": true,
-      "file": "dd5867978b24bf69565972b43f788559a9018853ec17182dd837c638149ab75b.json"
-    },
-    {
-      "id": "c894811cbcb15b3a861ab3d9e3f9fef75674ef49bd0ab707124dc0148b09b8e6",
-      "uid": "432355.3R2VVepXm1jB4WCnqOyX2We+Pk23ccXUL4i1OvuTEWc=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "📱 Axios AM: Flunking social media",
-      "date": "Mon, 14 Dec 2026 06:17:31 -0500",
-      "is_read": true,
-      "file": "c894811cbcb15b3a861ab3d9e3f9fef75674ef49bd0ab707124dc0148b09b8e6.json"
-    },
-    {
-      "id": "3ffce624fb61481700dffce1e56db8de6164176a168560f4203382ccd7adc9ed",
-      "uid": "432350.aa38B55nm8867FQxAEISE7ixNnXMLyfWynaM9fesIUc=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: Market Volatility Tests America’s Retirement Boom",
-      "date": "Mon, 14 Dec 2026 06:04:24 -0500",
-      "is_read": true,
-      "file": "3ffce624fb61481700dffce1e56db8de6164176a168560f4203382ccd7adc9ed.json"
     },
     {
       "id": "5bde12bb756f40e8423b5744da2fbc4a2cb3a39529fa184ef1e936b60befcb98",
