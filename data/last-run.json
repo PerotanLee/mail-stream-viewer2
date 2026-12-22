@@ -1,19 +1,19 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=24297 from=Must Reads <account@seekingalpha.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-22T09:22:41.430767+00:00",
-  "added": 3,
+  "updated_at": "2026-12-22T09:22:42.805847+00:00",
+  "added": 4,
   "skipped": 146,
   "scanned": 150,
-  "current": "Must Reads <account@seekingalpha.com>",
+  "current": "3 'SWAN' REITs For 2027: Up To 7.8% Yields",
   "added_by_filter": {
     "wsj": 2,
     "axios": 1,
-    "seekingalpha": 0
+    "seekingalpha": 1
   },
   "last_newest_num": 24293,
   "newest_num": 24446,
