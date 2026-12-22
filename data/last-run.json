@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=24485 from=\"Lingling Wei, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-22T20:29:25.514804+00:00",
-  "added": 8,
+  "updated_at": "2026-12-22T20:29:27.439385+00:00",
+  "added": 9,
   "skipped": 15,
   "scanned": 24,
-  "current": "\"Lingling Wei, WSJ\" <access@interactive.wsj.com>",
+  "current": "WSJ China: Readers Ask, I Answer",
   "added_by_filter": {
-    "wsj": 2,
+    "wsj": 3,
     "axios": 5,
     "seekingalpha": 1
   },
