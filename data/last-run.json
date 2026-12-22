@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=24305 from=Axios Closer <closer@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-22T09:22:33.351867+00:00",
-  "added": 1,
+  "updated_at": "2026-12-22T09:22:34.919083+00:00",
+  "added": 2,
   "skipped": 140,
   "scanned": 142,
-  "current": "Axios Closer <closer@axios.com>",
+  "current": "💸 AI's shifting playbook",
   "added_by_filter": {
     "wsj": 1,
-    "axios": 0,
+    "axios": 1,
     "seekingalpha": 0
   },
   "last_newest_num": 24293,
