@@ -181,6 +181,15 @@
       "file": "8368e7815d36d9337b22e680ab318a20480036458e894a15f6823a811e7fc80d.json"
     },
     {
+      "id": "9f25e7747d23d533c36091efe545ddbd390b02ec0241e729a4afdefd8681f37b",
+      "uid": "434170.ZUz1yfNLuve,7tooH7T8L5N8Wz3SXJLUKeML6c3BaWQ=",
+      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
+      "subject": "Today's Wall Street Journal Print Edition",
+      "date": "Tue, 22 Dec 2026 19:09:47 +1100",
+      "is_read": false,
+      "file": "9f25e7747d23d533c36091efe545ddbd390b02ec0241e729a4afdefd8681f37b.json"
+    },
+    {
       "id": "08ed423c11930060b0cae29541ee56bfd7261098dacedd0a93072dae2de95548",
       "uid": "432711.dY6LaMFuNULE7VYtGQ786oPQfvazILHJt4eU8tEamNY=",
       "from_addr": "Seeking Alpha <subscriptions@seekingalpha.com>",
@@ -197,15 +206,6 @@
       "date": "Tue, 15 Dec 2026 21:29:27 -0500",
       "is_read": true,
       "file": "7100a23736b3f00b57541e391ad57d94287204ece9f3ac949c1c84d0bfcc68b3.json"
-    },
-    {
-      "id": "58a27b4605747de6bb03ca1f3b511a5ccd3cb3deb8c1650442a84e0121c8968d",
-      "uid": "432574.TOy7OpDRxGqUK5ckwCWCoNWBSXHinQmZOnF2uZ5xXCs=",
-      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
-      "subject": "Today's Wall Street Journal Print Edition",
-      "date": "Tue, 15 Dec 2026 19:09:48 +1100",
-      "is_read": true,
-      "file": "58a27b4605747de6bb03ca1f3b511a5ccd3cb3deb8c1650442a84e0121c8968d.json"
     },
     {
       "id": "492c2da72951fe7eadb144ee1dfc724d3baf9fcf23c0182300e4d087cb91b842",
@@ -676,6 +676,33 @@
       "file": "f3cb234ab1d00c63e7a26001c145ca6451ff59181c5e358cfc260ec9f2ffe0be.json"
     },
     {
+      "id": "c9670ecff1fe8080922024e790c3c1d7e83931bdc3ac02b0e67229694ef94503",
+      "uid": "434029.TVMF7vpf3ltYdyuJS,wonkjtEdiOgZb9VLgpDkD5mks=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "💸 AI's shifting playbook",
+      "date": "Mon, 21 Dec 2026 17:01:02 -0500",
+      "is_read": false,
+      "file": "c9670ecff1fe8080922024e790c3c1d7e83931bdc3ac02b0e67229694ef94503.json"
+    },
+    {
+      "id": "793e6997f51b90bc02fa595e52eb1fcace22bdc927bb9411b8bc9de90b6cff78",
+      "uid": "434023.FobWCLMsJQ7McvlL1iK6AysyDWF6eKkkWmrDpdABbvg=",
+      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+      "subject": "Holiday Cheer Continues",
+      "date": "Mon, 21 Dec 2026 16:28:42 -0500",
+      "is_read": false,
+      "file": "793e6997f51b90bc02fa595e52eb1fcace22bdc927bb9411b8bc9de90b6cff78.json"
+    },
+    {
+      "id": "17f1546ff59bc8f9623b19bd1ba323aa801c1f5ae0f4573c8b498c1c82aece45",
+      "uid": "434020.aLDdQWZLwILf6LpoO1Ot,4SQ,OI4m73,FPx7Il7O6Jc=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "3 'SWAN' REITs For 2027: Up To 7.8% Yields",
+      "date": "Mon, 21 Dec 2026 16:06:43 -0500",
+      "is_read": false,
+      "file": "17f1546ff59bc8f9623b19bd1ba323aa801c1f5ae0f4573c8b498c1c82aece45.json"
+    },
+    {
       "id": "de583a4f6b20479d12fd40775ee8715e786298b3247f25457e6a4e4738095682",
       "uid": "434010.CSr1mQQoR0ISO4IGBQBU8avwe934GMnAEZzLbILWpsQ=",
       "from_addr": "Mike Allen <mike@axios.com>",
@@ -791,42 +818,6 @@
       "date": "Mon, 21 Dec 2026 05:59:45 -0500",
       "is_read": true,
       "file": "7f9a5bbcc233ce0988a9a090cdf9dbc4a038b7ad2cfeff1747a4f7a6a926352a.json"
-    },
-    {
-      "id": "d625e0c559161ba1e2c3709d04dcc9b41825aa37aee280f33b8f0428d15d8100",
-      "uid": "432484.6S7AoiyoiJG3hmB6+0RnwdgOrGRn0mZQKknkOZd5ve0=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "⭐ Axios Finish Line: Search for magic",
-      "date": "Mon, 14 Dec 2026 21:29:33 -0500",
-      "is_read": true,
-      "file": "d625e0c559161ba1e2c3709d04dcc9b41825aa37aee280f33b8f0428d15d8100.json"
-    },
-    {
-      "id": "11b9243788675bf0b14005e70d4e3034b5c6b49fd1e33121478b22b5af6d99e0",
-      "uid": "432425.FT+8pwYihaYAm7uOqcjbR5RMj,WmtH0MA007PA,+3To=",
-      "from_addr": "Axios Closer <closer@axios.com>",
-      "subject": "🤖 Bulls on parade",
-      "date": "Mon, 14 Dec 2026 17:56:51 -0500",
-      "is_read": true,
-      "file": "11b9243788675bf0b14005e70d4e3034b5c6b49fd1e33121478b22b5af6d99e0.json"
-    },
-    {
-      "id": "5315e3401c964b0dfa885ba8afa922f0ba1813a8ef7440e72315afb271f16311",
-      "uid": "432408.ljXDa7ClAftGvaLKzCwYk,ZqhSAUpZIB7wpHlfVOvxM=",
-      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
-      "subject": "Tech Leads Stocks Lower",
-      "date": "Mon, 14 Dec 2026 16:32:49 -0500",
-      "is_read": true,
-      "file": "5315e3401c964b0dfa885ba8afa922f0ba1813a8ef7440e72315afb271f16311.json"
-    },
-    {
-      "id": "6c3dd706c71c05ff727a01e7028d586c093a465756c579a1d70ede5966229e3c",
-      "uid": "432406.q5iqrpXwjZETpGyknN5USuFRamsJO8XhbpMl3DQJWjw=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Nvidia: The Market Is Making A Historic Mistake (Rating Upgrade)",
-      "date": "Mon, 14 Dec 2026 16:06:56 -0500",
-      "is_read": false,
-      "file": "6c3dd706c71c05ff727a01e7028d586c093a465756c579a1d70ede5966229e3c.json"
     },
     {
       "id": "5bde12bb756f40e8423b5744da2fbc4a2cb3a39529fa184ef1e936b60befcb98",
