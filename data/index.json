@@ -681,7 +681,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "🤑 Axios PM: AI hits paywall",
       "date": "Mon, 21 Dec 2026 15:15:31 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "de583a4f6b20479d12fd40775ee8715e786298b3247f25457e6a4e4738095682.json"
     },
     {
