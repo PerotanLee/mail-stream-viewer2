@@ -753,7 +753,7 @@
       "from_addr": "Seeking Alpha Events <events@seekingalpha.com>",
       "subject": "A note from our Quant team: Where we're looking in 2027",
       "date": "Mon, 21 Dec 2026 06:54:12 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "c8ee60fa5d897596281dc4eff14baee94d2834bbbb706055ce3949425080fd5c.json"
     },
     {
