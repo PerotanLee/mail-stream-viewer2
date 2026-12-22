@@ -190,6 +190,87 @@
       "file": "9f25e7747d23d533c36091efe545ddbd390b02ec0241e729a4afdefd8681f37b.json"
     },
     {
+      "id": "75c1ca9a76a9d0efb875a6269a90b14d1cf073e0ae2323ad03b3539bce0c90e8",
+      "uid": "434255.SGF3sGpJezzhkCc,Ll9FxlzISNT68JVUm8q8FOVCCPA=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🎅 Axios PM: Robo-Santa",
+      "date": "Tue, 22 Dec 2026 15:00:54 -0500",
+      "is_read": false,
+      "file": "75c1ca9a76a9d0efb875a6269a90b14d1cf073e0ae2323ad03b3539bce0c90e8.json"
+    },
+    {
+      "id": "2ac61fa115a9c380cb172c3621ee6edb65e15c1afd7d5cfaee96b36e95e5cedd",
+      "uid": "434252.qo3I6pNVzccWuzLdXN,0gCHqn7UL4o1uXgynwfYuDHM=",
+      "from_addr": "WSJ AI & Business <access@interactive.wsj.com>",
+      "subject": "2027’s AI Answers",
+      "date": "Tue, 22 Dec 2026 12:06:06 -0500",
+      "is_read": false,
+      "file": "2ac61fa115a9c380cb172c3621ee6edb65e15c1afd7d5cfaee96b36e95e5cedd.json"
+    },
+    {
+      "id": "6a76834e10ce153818825db1149993083f2f4442fc7ba15b2748193122bbe654",
+      "uid": "434250.igvWiSY8Ng077dsUuQM3EQplrursFc,ozby02WVZ6Yg=",
+      "from_addr": "Axios Macro <macro@axios.com>",
+      "subject": "🤖 AI's stealth drag",
+      "date": "Tue, 22 Dec 2026 11:58:23 -0500",
+      "is_read": false,
+      "file": "6a76834e10ce153818825db1149993083f2f4442fc7ba15b2748193122bbe654.json"
+    },
+    {
+      "id": "fad2cc415df825f5c040cf8b465957791585c7c39895b9bbf782074b3b3ef91e",
+      "uid": "434245.x56GkBDMxulfT+qTB+cXlBOpbMmCVVQcxqvjCSXq9lE=",
+      "from_addr": "Dan Primack <dan@axios.com>",
+      "subject": "🔮 Axios Pro Rata: 2027 predictions",
+      "date": "Tue, 22 Dec 2026 09:56:47 -0500",
+      "is_read": false,
+      "file": "fad2cc415df825f5c040cf8b465957791585c7c39895b9bbf782074b3b3ef91e.json"
+    },
+    {
+      "id": "518de2334833a82f5141667b5d59fef7f8cdf57862f5392c7d6bbff75f9196d1",
+      "uid": "434243.W,DsJ5gacOirdKFU0PfinHvjs6ijsN2InapebtITNrs=",
+      "from_addr": "Axios AI+ <ai.plus@axios.com>",
+      "subject": "🎭 Safety theater",
+      "date": "Tue, 22 Dec 2026 09:28:18 -0500",
+      "is_read": false,
+      "file": "518de2334833a82f5141667b5d59fef7f8cdf57862f5392c7d6bbff75f9196d1.json"
+    },
+    {
+      "id": "1be8fc3367b22beae1f8cf5b07f8f100cc89fa21ca01b73bfb740cbf53e8935f",
+      "uid": "434237.NlZdNR8,8cRCKXGlt,RW5yv8Hwgu4FCehk5KQiXQYQk=",
+      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
+      "subject": "U.S. Raises The Great Wall Of Silicon",
+      "date": "Tue, 22 Dec 2026 07:37:46 -0500",
+      "is_read": false,
+      "file": "1be8fc3367b22beae1f8cf5b07f8f100cc89fa21ca01b73bfb740cbf53e8935f.json"
+    },
+    {
+      "id": "4c2eec9d6cfd257d39c367e20fb0bfeeb757ac67d110b3fb131aa6957bb4e73e",
+      "uid": "434236.G+Ba8MPUrBm4A+LmFHN6EnloLStQtTGHB2,49+H2C1o=",
+      "from_addr": "Axios Markets <markets@axios.com>",
+      "subject": "🛢️ Oil's new worry: a surplus",
+      "date": "Tue, 22 Dec 2026 07:28:34 -0500",
+      "is_read": false,
+      "file": "4c2eec9d6cfd257d39c367e20fb0bfeeb757ac67d110b3fb131aa6957bb4e73e.json"
+    },
+    {
+      "id": "57be3feefc629d161fea4e3c58310891cfd371c5166cb4ad456a71dcdad65ebf",
+      "uid": "434231.iksqsXD36Tk6Pc1eiS,nuPG9EPCzGKnDc0BYIieQGAk=",
+      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
+      "subject": "WSJ Politics: A Fed-Up Trump Is Looking for Credit",
+      "date": "Tue, 22 Dec 2026 07:05:14 -0500",
+      "is_read": false,
+      "file": "57be3feefc629d161fea4e3c58310891cfd371c5166cb4ad456a71dcdad65ebf.json"
+    },
+    {
+      "id": "b094da2833b125138c6e42fd7b4e3afb52856fffd7a7886a80b66b155cda1609",
+      "uid": "434230.ifh7rxyyjH1VeVo6QUSJhVMP1yQMr3UdPeH4QuCr9ns=",
+      "from_addr": "\"Lingling Wei, WSJ\" <access@interactive.wsj.com>",
+      "subject": "WSJ China: Readers Ask, I Answer",
+      "date": "Tue, 22 Dec 2026 07:04:48 -0500",
+      "is_read": false,
+      "file": "b094da2833b125138c6e42fd7b4e3afb52856fffd7a7886a80b66b155cda1609.json"
+    },
+    {
       "id": "97c52f2eb06fd0b71d2c2ece1cf668e568477864e7217c6f9b039c9436c2e12f",
       "uid": "434225.TcSG,eN9G38Rzwfo7bh9CA9VweO1gMFLLbQ4gb1ThPI=",
       "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
@@ -287,114 +368,6 @@
       "date": "Tue, 15 Dec 2026 16:16:37 -0500",
       "is_read": false,
       "file": "5e4ecb693e14eca0de50cc16be503f02f738f751d531074b007937096a89dc28.json"
-    },
-    {
-      "id": "d3fcc2a5ed5938a2b5c6de3ae7eb99931e52b00d5b90a77773df10e873d8c273",
-      "uid": "432665.80BhKjxhv8xmBRhCS,bsD15anvkrbI+ojLLuuvIX9ik=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🏗️ Axios PM: Trump's D.C. deadline",
-      "date": "Tue, 15 Dec 2026 15:00:47 -0500",
-      "is_read": true,
-      "file": "d3fcc2a5ed5938a2b5c6de3ae7eb99931e52b00d5b90a77773df10e873d8c273.json"
-    },
-    {
-      "id": "d84b7945a6ee8f0c6023136833d6051d9b484e3b6406d31c44ff3a2cb12165e1",
-      "uid": "432658.FGVQDjbiUv6upNcab2VodEf6aKZ1Pw5e9yaOqa2TKI4=",
-      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
-      "subject": "WSJ Politics: Top Trump Officials Schmoozing With Lavrov Is the G-20’s Viral Moment",
-      "date": "Tue, 15 Dec 2026 12:26:30 -0500",
-      "is_read": true,
-      "file": "d84b7945a6ee8f0c6023136833d6051d9b484e3b6406d31c44ff3a2cb12165e1.json"
-    },
-    {
-      "id": "f669748e9e94a31f67922c127748b88e5fc591f347f8252add8a15fffb3f82ca",
-      "uid": "432657.Oovh8UsF+Ds3VW1XlVl7qXuD3BhYiaJrqBnogZ12dW0=",
-      "from_addr": "WSJ AI & Business <access@interactive.wsj.com>",
-      "subject": "The Data-Center Rate Squeeze",
-      "date": "Tue, 15 Dec 2026 12:06:05 -0500",
-      "is_read": true,
-      "file": "f669748e9e94a31f67922c127748b88e5fc591f347f8252add8a15fffb3f82ca.json"
-    },
-    {
-      "id": "84c61a204282a00ccb95c97300122d091fc63b64cf547622c8005dfd50708bcf",
-      "uid": "432655.zhskKrA2rMS0qGgetFpD3fdWFcumv2tqNrEGB6hKrMA=",
-      "from_addr": "Axios Macro <macro@axios.com>",
-      "subject": "🌍 G20 vibe shift",
-      "date": "Tue, 15 Dec 2026 12:02:42 -0500",
-      "is_read": true,
-      "file": "84c61a204282a00ccb95c97300122d091fc63b64cf547622c8005dfd50708bcf.json"
-    },
-    {
-      "id": "90c7c845bc7ec27146366094870c2150cf5e6d8f21211802b33eaafac4e1495d",
-      "uid": "432654.Lb,v8uex1SekSRRADoy0FGvw,SwoOXy1rbn+Pt+gbGs=",
-      "from_addr": "\"Jason Zweig, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The Intelligent Investor: When the Ducks Quack, Feed 'em",
-      "date": "Tue, 15 Dec 2026 11:06:06 -0500",
-      "is_read": true,
-      "file": "90c7c845bc7ec27146366094870c2150cf5e6d8f21211802b33eaafac4e1495d.json"
-    },
-    {
-      "id": "f31947584bc0e8ad1f6f34c24b1cbc01fcf2fea0999b17b9a6905e835430ec9b",
-      "uid": "432653.t90rBGUurGHUZ+ZWGY,tgXYwOx1jfUgWKxT504L,JIc=",
-      "from_addr": "Axios Intelligence <research@axios.com>",
-      "subject": "💬 Share your thoughts— and enter to win $250!",
-      "date": "Tue, 15 Dec 2026 11:02:34 -0500",
-      "is_read": true,
-      "file": "f31947584bc0e8ad1f6f34c24b1cbc01fcf2fea0999b17b9a6905e835430ec9b.json"
-    },
-    {
-      "id": "7e07b1714931857c7f83339a5f8fb08c20654fc925287051921b38de831a0e0a",
-      "uid": "432652.FFsPP4MLfwsHUlI73y5CPKdws75,QxaEkIoS1KkgzQs=",
-      "from_addr": "Dan Primack <dan@axios.com>",
-      "subject": "Axios Pro Rata: VC+CV",
-      "date": "Tue, 15 Dec 2026 10:05:29 -0500",
-      "is_read": true,
-      "file": "7e07b1714931857c7f83339a5f8fb08c20654fc925287051921b38de831a0e0a.json"
-    },
-    {
-      "id": "1c450bf05f345748a9eb2041b93b61079a80f3225c20b7fb38faa6450fb41fed",
-      "uid": "432649.x8cdHMBqrtquDeg5yx6vAy9zcwoIbqbeL1KXz0nfl2o=",
-      "from_addr": "Axios AI+ <ai.plus@axios.com>",
-      "subject": "⚡ Speed of thought AI",
-      "date": "Tue, 15 Dec 2026 09:28:26 -0500",
-      "is_read": true,
-      "file": "1c450bf05f345748a9eb2041b93b61079a80f3225c20b7fb38faa6450fb41fed.json"
-    },
-    {
-      "id": "5e9e9cb4d3e9d4f9888d09ed1cfe247eaa36fd4113ebfca213e501f966af8cbd",
-      "uid": "432644.Iz8N69p2c3vxGrXTOp41ZaYMxMzP7kZAL+AZoM0H4iA=",
-      "from_addr": "Axios Markets <markets@axios.com>",
-      "subject": "🤔 What Oracle foretells",
-      "date": "Tue, 15 Dec 2026 07:28:52 -0500",
-      "is_read": true,
-      "file": "5e9e9cb4d3e9d4f9888d09ed1cfe247eaa36fd4113ebfca213e501f966af8cbd.json"
-    },
-    {
-      "id": "4024cd0255d4754662434ab5b543705311c91f0805b10b8ff952ff33af907b8d",
-      "uid": "432641.7z,U51kkz+Ry5FVa6rIaDuqbGuUn,M5TpUlM6PzkWzA=",
-      "from_addr": "\"Lingling Wei, WSJ\" <access@interactive.wsj.com>",
-      "subject": "WSJ China:",
-      "date": "Tue, 15 Dec 2026 07:07:03 -0500",
-      "is_read": true,
-      "file": "4024cd0255d4754662434ab5b543705311c91f0805b10b8ff952ff33af907b8d.json"
-    },
-    {
-      "id": "f8500b116e06aca08df098b071791dd97f52eaa193a48bdc149c55d63dc59030",
-      "uid": "432639.JozDp4OCk2IwDYXv2kbD5,,7vzYeNV4Pf94inMIOviI=",
-      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
-      "subject": "The Return Of Supersonic Air Travel",
-      "date": "Tue, 15 Dec 2026 07:01:14 -0500",
-      "is_read": true,
-      "file": "f8500b116e06aca08df098b071791dd97f52eaa193a48bdc149c55d63dc59030.json"
-    },
-    {
-      "id": "d66b8f57af22d64c805e39bab8fd89ba86020f6542d51e90d06f3102c8042197",
-      "uid": "432638.nM8IklxyWmY6nKnavRRaTKgx+dalOvM07G3sZ1WHrcg=",
-      "from_addr": "Seeking Alpha Events <events@seekingalpha.com>",
-      "subject": "Which 10 stocks could lead in 2027? Join us live on January 5.",
-      "date": "Tue, 15 Dec 2026 06:55:10 -0500",
-      "is_read": false,
-      "file": "d66b8f57af22d64c805e39bab8fd89ba86020f6542d51e90d06f3102c8042197.json"
     },
     {
       "id": "15aab68dd5dfcf551bfaae1be6c6f588833df535db42b6d8128c7752a3dc7060",
