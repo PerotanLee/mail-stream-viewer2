@@ -195,7 +195,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "🎅 Axios PM: Robo-Santa",
       "date": "Tue, 22 Dec 2026 15:00:54 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "75c1ca9a76a9d0efb875a6269a90b14d1cf073e0ae2323ad03b3539bce0c90e8.json"
     },
     {
