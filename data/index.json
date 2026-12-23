@@ -1,6 +1,15 @@
 {
   "emails": [
     {
+      "id": "c5065faa994de6397fbf1a313844d72c9bb49d0ad85448088dc03c6879aee23d",
+      "uid": "434403.u9zPBfThZZhGKIeWO6nUs42ujgOa+wmvVtAqtPtC7JM=",
+      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
+      "subject": "Today's Wall Street Journal Print Edition",
+      "date": "Wed, 23 Dec 2026 19:09:48 +1100",
+      "is_read": false,
+      "file": "c5065faa994de6397fbf1a313844d72c9bb49d0ad85448088dc03c6879aee23d.json"
+    },
+    {
       "id": "be2e7a57eaf2838560fe8391c04c378551abddef4a2f1d3b61f50d1f18401f64",
       "uid": "433003.dc8AAmf6rwSMR86mIgDRiLlfRcMZ5HYdChlCaZ5yJrg=",
       "from_addr": "Mike Allen <mike@axios.com>",
@@ -8,15 +17,6 @@
       "date": "Wed, 16 Dec 2026 21:29:32 -0500",
       "is_read": true,
       "file": "be2e7a57eaf2838560fe8391c04c378551abddef4a2f1d3b61f50d1f18401f64.json"
-    },
-    {
-      "id": "269aca53ccf26b6b75668d8e706645fda1b1634dc11162fdb95427b83e669867",
-      "uid": "432834.pzZo3N+As53eXKMV,qSK0fBv3vgTvu9BmUEcgkO18wc=",
-      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
-      "subject": "Today's Wall Street Journal Print Edition",
-      "date": "Wed, 16 Dec 2026 19:09:50 +1100",
-      "is_read": true,
-      "file": "269aca53ccf26b6b75668d8e706645fda1b1634dc11162fdb95427b83e669867.json"
     },
     {
       "id": "9bc2f489ed5fd53167bda0092f639d844d296f20998d8fc91a7ab0059cfed96a",
@@ -190,6 +190,24 @@
       "file": "9f25e7747d23d533c36091efe545ddbd390b02ec0241e729a4afdefd8681f37b.json"
     },
     {
+      "id": "47d4f0744b5624249f79582a11b8bb899e40fb0854f41784d791196127d8fd34",
+      "uid": "434274.rAO2vUwXSe77D3aR3fV8QwNI,BIJ81noqxI0Ix2sTSc=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "🏛️ Silicon squeeze",
+      "date": "Tue, 22 Dec 2026 16:53:30 -0500",
+      "is_read": false,
+      "file": "47d4f0744b5624249f79582a11b8bb899e40fb0854f41784d791196127d8fd34.json"
+    },
+    {
+      "id": "5b2bee701a5106cc5d5db2f7bf2a80e0105f73027c690c03f20dc5866ebb56c4",
+      "uid": "434263.Kj7PxsSplW8O6riu20NpEB5X5Jj7grw4Bx8to6e8Fko=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "I'd Buy These 3 Beaten-Down Dividend Stocks Before 2027",
+      "date": "Tue, 22 Dec 2026 16:06:47 -0500",
+      "is_read": false,
+      "file": "5b2bee701a5106cc5d5db2f7bf2a80e0105f73027c690c03f20dc5866ebb56c4.json"
+    },
+    {
       "id": "75c1ca9a76a9d0efb875a6269a90b14d1cf073e0ae2323ad03b3539bce0c90e8",
       "uid": "434255.SGF3sGpJezzhkCc,Ll9FxlzISNT68JVUm8q8FOVCCPA=",
       "from_addr": "Mike Allen <mike@axios.com>",
@@ -323,51 +341,6 @@
       "date": "Tue, 22 Dec 2026 05:46:47 -0500",
       "is_read": true,
       "file": "ccec547795650474093eded38159e7fed33678e331885ac48b6ddd9cf5ffe75a.json"
-    },
-    {
-      "id": "08ed423c11930060b0cae29541ee56bfd7261098dacedd0a93072dae2de95548",
-      "uid": "432711.dY6LaMFuNULE7VYtGQ786oPQfvazILHJt4eU8tEamNY=",
-      "from_addr": "Seeking Alpha <subscriptions@seekingalpha.com>",
-      "subject": "You’re one step away from this month’s Alpha Picks",
-      "date": "Tue, 15 Dec 2026 23:06:00 +0000",
-      "is_read": true,
-      "file": "08ed423c11930060b0cae29541ee56bfd7261098dacedd0a93072dae2de95548.json"
-    },
-    {
-      "id": "7100a23736b3f00b57541e391ad57d94287204ece9f3ac949c1c84d0bfcc68b3",
-      "uid": "432747.fm,pcl0JH4pJenhqU9z4DI,d,CLMtFbWHqELfBLSDHg=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🧶 Axios Finish Line: Borrow it!",
-      "date": "Tue, 15 Dec 2026 21:29:27 -0500",
-      "is_read": true,
-      "file": "7100a23736b3f00b57541e391ad57d94287204ece9f3ac949c1c84d0bfcc68b3.json"
-    },
-    {
-      "id": "492c2da72951fe7eadb144ee1dfc724d3baf9fcf23c0182300e4d087cb91b842",
-      "uid": "432696.3A4hxqOZyrzZ,Bs2WCCyaCC5KPpzSm9bJsBHfLIKc7c=",
-      "from_addr": "Axios Closer <closer@axios.com>",
-      "subject": "💼 GM's heirs apparent",
-      "date": "Tue, 15 Dec 2026 17:10:03 -0500",
-      "is_read": true,
-      "file": "492c2da72951fe7eadb144ee1dfc724d3baf9fcf23c0182300e4d087cb91b842.json"
-    },
-    {
-      "id": "e5c3d062e0756afcfbe8d6cc2482ebb472dd812087efb1c769dba86bc4f15557",
-      "uid": "432682.LwzvLFqWERxxWF41A0+24GyZFjjyNXokdMBF,h1hV1s=",
-      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
-      "subject": "Dow Erases 2026 Gains",
-      "date": "Tue, 15 Dec 2026 16:29:08 -0500",
-      "is_read": true,
-      "file": "e5c3d062e0756afcfbe8d6cc2482ebb472dd812087efb1c769dba86bc4f15557.json"
-    },
-    {
-      "id": "5e4ecb693e14eca0de50cc16be503f02f738f751d531074b007937096a89dc28",
-      "uid": "432681.Re3IckA9RtBRIGT7TzIv7DddBLPqV9QeUYBrE3sjxXQ=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Nvidia: Sell Rating Is Gone, And So Is The Aura Of Invincibility",
-      "date": "Tue, 15 Dec 2026 16:16:37 -0500",
-      "is_read": false,
-      "file": "5e4ecb693e14eca0de50cc16be503f02f738f751d531074b007937096a89dc28.json"
     },
     {
       "id": "15aab68dd5dfcf551bfaae1be6c6f588833df535db42b6d8128c7752a3dc7060",
