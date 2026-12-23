@@ -10,6 +10,24 @@
       "file": "c5065faa994de6397fbf1a313844d72c9bb49d0ad85448088dc03c6879aee23d.json"
     },
     {
+      "id": "eb4fba1447fd21c392af30d4878b2a35f2ecf8aa43dc73ac4990c29fee8e8f49",
+      "uid": "434505.Jj+Ws5N80GiIGyLuAP2ebbRe295Hb95EbK2BEklF,bY=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🕹️ Axios PM: Playing AI games",
+      "date": "Wed, 23 Dec 2026 15:15:31 -0500",
+      "is_read": false,
+      "file": "eb4fba1447fd21c392af30d4878b2a35f2ecf8aa43dc73ac4990c29fee8e8f49.json"
+    },
+    {
+      "id": "013bf636b516957665686ebca124c053bf9b65e2a2bcb44f899509435f41c91e",
+      "uid": "434501.EewNQ4zuW6KTXdTKzP9QYNvVj2ufkgHOvSAtUv65UJc=",
+      "from_addr": "Media Trends Executive <mediatrends-executive@axios.com>",
+      "subject": "Media Trends Executive: $300 for a full year",
+      "date": "Wed, 23 Dec 2026 14:45:18 -0500",
+      "is_read": false,
+      "file": "013bf636b516957665686ebca124c053bf9b65e2a2bcb44f899509435f41c91e.json"
+    },
+    {
       "id": "804bc644dc7cec74c61111322e663d8c2313ba096824a2c9160033726bbd04a8",
       "uid": "434496.OiV317Cly46Ybyin4ih5HS4AnNTdF3d5ParTUCI8928=",
       "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
@@ -152,24 +170,6 @@
       "date": "Wed, 16 Dec 2026 16:15:28 -0500",
       "is_read": false,
       "file": "a86e4c63033b4ba697a6b9e5853fc93de25171e972e6f29aaea8553ef9898fe2.json"
-    },
-    {
-      "id": "b4ea284b33bb5208b66acc4316f037ff6baf74e5f9e0d0352cee4d3c4bd56af6",
-      "uid": "432920.p0,8gmUDFM7YaGIaLpdhKt50hYpyfybRuz+2U,6JEMY=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🤖 Axios PM: Huge AI suit",
-      "date": "Wed, 16 Dec 2026 15:15:31 -0500",
-      "is_read": true,
-      "file": "b4ea284b33bb5208b66acc4316f037ff6baf74e5f9e0d0352cee4d3c4bd56af6.json"
-    },
-    {
-      "id": "e694acde03c74ab922180dc28062f47f6feb72ef425dbfafb046ad45c02e2abb",
-      "uid": "432917.EPOjVXduMA5rSLuBEVFtpJJfCeQWnj7Tru,owAsHTSE=",
-      "from_addr": "Media Trends Executive <mediatrends-executive@axios.com>",
-      "subject": "Start 2027 smarter with our end of year sale",
-      "date": "Wed, 16 Dec 2026 14:30:24 -0500",
-      "is_read": true,
-      "file": "e694acde03c74ab922180dc28062f47f6feb72ef425dbfafb046ad45c02e2abb.json"
     },
     {
       "id": "9f25e7747d23d533c36091efe545ddbd390b02ec0241e729a4afdefd8681f37b",
