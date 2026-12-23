@@ -10,6 +10,24 @@
       "file": "c5065faa994de6397fbf1a313844d72c9bb49d0ad85448088dc03c6879aee23d.json"
     },
     {
+      "id": "804bc644dc7cec74c61111322e663d8c2313ba096824a2c9160033726bbd04a8",
+      "uid": "434496.OiV317Cly46Ybyin4ih5HS4AnNTdF3d5ParTUCI8928=",
+      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
+      "subject": "Mansion Deals Alert: L.A. Mansion With Rooftop Pickleball Court and Car Gallery Sells for $50 Million",
+      "date": "Wed, 23 Dec 2026 12:31:29 -0500",
+      "is_read": false,
+      "file": "804bc644dc7cec74c61111322e663d8c2313ba096824a2c9160033726bbd04a8.json"
+    },
+    {
+      "id": "57534cb6ce585e31af38d52e5660d96a7ce438ae00f6878679c3908a07b51a28",
+      "uid": "434494.9YjiJWkd8r0PJjmLSDzcAhZ4hZijftQirxQT8y+ZU4Q=",
+      "from_addr": "Axios Macro <macro@axios.com>",
+      "subject": "🔭 Steady as she goes",
+      "date": "Wed, 23 Dec 2026 11:58:25 -0500",
+      "is_read": false,
+      "file": "57534cb6ce585e31af38d52e5660d96a7ce438ae00f6878679c3908a07b51a28.json"
+    },
+    {
       "id": "e0a27ff1ae763b33be398880ac9a80e02fba47d1f8875289297af0392df283df",
       "uid": "434489.Bgc6MZO6G4OQqFJPoyUUgT0k0FwkGVTODr,YjKZF2Wc=",
       "from_addr": "Axios AI+ <ai.plus@axios.com>",
@@ -152,24 +170,6 @@
       "date": "Wed, 16 Dec 2026 14:30:24 -0500",
       "is_read": true,
       "file": "e694acde03c74ab922180dc28062f47f6feb72ef425dbfafb046ad45c02e2abb.json"
-    },
-    {
-      "id": "f0760af68397d636d7d1575b99b2022e9d515591f583ffdc2911f0433b4e796f",
-      "uid": "432915.2AAcf+4,nAc3L4x6UvhcbCxFE2BbxQ8IIfcqib5emIw=",
-      "from_addr": "Axios Macro <macro@axios.com>",
-      "subject": "🎁 Holiday spending surprise",
-      "date": "Wed, 16 Dec 2026 11:58:26 -0500",
-      "is_read": true,
-      "file": "f0760af68397d636d7d1575b99b2022e9d515591f583ffdc2911f0433b4e796f.json"
-    },
-    {
-      "id": "412cb34a3b03175747fb940f0b95bdfc304fd584c6d815f77ac15c82123927b3",
-      "uid": "432914.B7z6IsnAOanGKAo0e+hQkDDPJ4fSrrykrbPXyYZICNE=",
-      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
-      "subject": "Mansion Deals Alert: A 500-Acre Napa Valley Estate Co-Owned by Chef Thomas Keller Asks $39 Million",
-      "date": "Wed, 16 Dec 2026 11:30:33 -0500",
-      "is_read": false,
-      "file": "412cb34a3b03175747fb940f0b95bdfc304fd584c6d815f77ac15c82123927b3.json"
     },
     {
       "id": "9f25e7747d23d533c36091efe545ddbd390b02ec0241e729a4afdefd8681f37b",
