@@ -1,19 +1,19 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=24737 from=Must Reads <account@seekingalpha.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-24T05:55:20.595387+00:00",
-  "added": 2,
+  "updated_at": "2026-12-24T05:55:22.040432+00:00",
+  "added": 3,
   "skipped": 110,
   "scanned": 113,
-  "current": "Must Reads <account@seekingalpha.com>",
+  "current": "Micron: The Cycle Will Hold Your Hand And Walk You Off A Cliff",
   "added_by_filter": {
     "wsj": 1,
     "axios": 1,
-    "seekingalpha": 0
+    "seekingalpha": 1
   },
   "last_newest_num": 24733,
   "newest_num": 24849,
