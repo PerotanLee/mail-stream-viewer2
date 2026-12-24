@@ -10,6 +10,33 @@
       "file": "c5065faa994de6397fbf1a313844d72c9bb49d0ad85448088dc03c6879aee23d.json"
     },
     {
+      "id": "60ebb90744b88fe30d52e74c84692cad527ea56cb35f78c99fc68f721d750a04",
+      "uid": "434523.9bFHlwvnN8AnJ,VEdlxjWl+fDMC9uMkyF4T,zl98GYk=",
+      "from_addr": "Axios Closer <closer@axios.com>",
+      "subject": "👋 Our last edition",
+      "date": "Wed, 23 Dec 2026 16:51:57 -0500",
+      "is_read": false,
+      "file": "60ebb90744b88fe30d52e74c84692cad527ea56cb35f78c99fc68f721d750a04.json"
+    },
+    {
+      "id": "c891aa34386d168be9ef7b2d671e956f8678dd27d04efe40518077e13f7982f7",
+      "uid": "434518.BN03xMjsyuJZOAtTNSU57kKifN0JkjvPhY8EY+bDCnA=",
+      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
+      "subject": "Chip Stocks Swing",
+      "date": "Wed, 23 Dec 2026 16:28:34 -0500",
+      "is_read": false,
+      "file": "c891aa34386d168be9ef7b2d671e956f8678dd27d04efe40518077e13f7982f7.json"
+    },
+    {
+      "id": "7360c81ad350ca9c65e3db83eff7dcc0ee67341e4471bf1b4fb72013aa10a6f1",
+      "uid": "434513.hg4NIrO,nieXYUOIbjDtFYx6zyqH5CSWvBUS64dufAU=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "Micron: The Cycle Will Hold Your Hand And Walk You Off A Cliff",
+      "date": "Wed, 23 Dec 2026 16:06:55 -0500",
+      "is_read": false,
+      "file": "7360c81ad350ca9c65e3db83eff7dcc0ee67341e4471bf1b4fb72013aa10a6f1.json"
+    },
+    {
       "id": "eb4fba1447fd21c392af30d4878b2a35f2ecf8aa43dc73ac4990c29fee8e8f49",
       "uid": "434505.Jj+Ws5N80GiIGyLuAP2ebbRe295Hb95EbK2BEklF,bY=",
       "from_addr": "Mike Allen <mike@axios.com>",
@@ -125,51 +152,6 @@
       "date": "Wed, 23 Dec 2026 05:49:08 -0500",
       "is_read": true,
       "file": "b139bf02319b0d5daaaf7256fbffd6192b5cc206fe3a9e0fd704ce7383b13061.json"
-    },
-    {
-      "id": "be2e7a57eaf2838560fe8391c04c378551abddef4a2f1d3b61f50d1f18401f64",
-      "uid": "433003.dc8AAmf6rwSMR86mIgDRiLlfRcMZ5HYdChlCaZ5yJrg=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🏄 Axios Finish Line: Leaving LA",
-      "date": "Wed, 16 Dec 2026 21:29:32 -0500",
-      "is_read": true,
-      "file": "be2e7a57eaf2838560fe8391c04c378551abddef4a2f1d3b61f50d1f18401f64.json"
-    },
-    {
-      "id": "9bc2f489ed5fd53167bda0092f639d844d296f20998d8fc91a7ab0059cfed96a",
-      "uid": "432950.v0YbHfG1TgRaFWLPjEzD2TlNINPN++rC9F15RRqEGdg=",
-      "from_addr": "Axios Closer <closer@axios.com>",
-      "subject": "👀 Nvidia's timelines",
-      "date": "Wed, 16 Dec 2026 17:30:44 -0500",
-      "is_read": true,
-      "file": "9bc2f489ed5fd53167bda0092f639d844d296f20998d8fc91a7ab0059cfed96a.json"
-    },
-    {
-      "id": "cfe5605414c39534cea3f38d0f4187283f22a5734d562b0c1bd19b52aa33a066",
-      "uid": "432934.ojkHzso5YY5G793,Fpu+D7pJosh016Ch6qHzq4iuCsw=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Nvidia: Once-In-A-Decade Opportunity",
-      "date": "Wed, 16 Dec 2026 16:16:31 -0500",
-      "is_read": false,
-      "file": "cfe5605414c39534cea3f38d0f4187283f22a5734d562b0c1bd19b52aa33a066.json"
-    },
-    {
-      "id": "40fa9f593a10a77d47bc6559cf521eacdd91e0b774819608929fd0f920e545ef",
-      "uid": "432933.TSIxIGTQqqkFMFen8wT2UmsBv7VKEQCXIlVPZYuDw+8=",
-      "from_addr": "\"WSJ Markets P.M.\" <access@interactive.wsj.com>",
-      "subject": "Tech Rally",
-      "date": "Wed, 16 Dec 2026 16:16:00 -0500",
-      "is_read": true,
-      "file": "40fa9f593a10a77d47bc6559cf521eacdd91e0b774819608929fd0f920e545ef.json"
-    },
-    {
-      "id": "a86e4c63033b4ba697a6b9e5853fc93de25171e972e6f29aaea8553ef9898fe2",
-      "uid": "432931.6+zDsQGkV9Edyku8H0Wjn5dazC0kazRC,7K6iLrt0mg=",
-      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
-      "subject": "Mansion Deals Alert: A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals",
-      "date": "Wed, 16 Dec 2026 16:15:28 -0500",
-      "is_read": false,
-      "file": "a86e4c63033b4ba697a6b9e5853fc93de25171e972e6f29aaea8553ef9898fe2.json"
     },
     {
       "id": "9f25e7747d23d533c36091efe545ddbd390b02ec0241e729a4afdefd8681f37b",
