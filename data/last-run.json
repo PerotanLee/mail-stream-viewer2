@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=24853 from=Axios Future of Health Care <healthcare@email.axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-24T09:36:25.497350+00:00",
-  "added": 1,
+  "updated_at": "2026-12-24T09:36:27.018419+00:00",
+  "added": 2,
   "skipped": 53,
   "scanned": 55,
-  "current": "Axios Future of Health Care <healthcare@email.axios.com>",
+  "current": "Welcome to Axios Future of Health Care",
   "added_by_filter": {
     "wsj": 1,
-    "axios": 0,
+    "axios": 1,
     "seekingalpha": 0
   },
   "last_newest_num": 24849,
