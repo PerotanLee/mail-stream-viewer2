@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=24924 from=\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-25T06:05:34.898844+00:00",
-  "added": 9,
+  "updated_at": "2026-12-25T06:05:36.104207+00:00",
+  "added": 10,
   "skipped": 155,
   "scanned": 165,
-  "current": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+  "current": "The 10-Point: Trump Weighs Cuba Strikes as Advisers Debate Risks",
   "added_by_filter": {
-    "wsj": 5,
+    "wsj": 6,
     "axios": 2,
     "seekingalpha": 2
   },
