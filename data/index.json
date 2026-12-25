@@ -348,7 +348,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "🎲 Axios PM: Betting on snow",
       "date": "Thu, 24 Dec 2026 15:00:48 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "7df6735f2b91efe8c0e0f3cc9a6fa102dc728207995ecbf81d4e5051c48e8445.json"
     },
     {
