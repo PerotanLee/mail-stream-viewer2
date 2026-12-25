@@ -1,15 +1,22 @@
 {
   "ok": false,
   "running": true,
-  "step": "フィルタ開始",
+  "step": "スキャン",
   "phase": "scan",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-25T06:04:42.824492+00:00",
+  "updated_at": "2026-12-25T06:05:02.831735+00:00",
   "added": 0,
-  "skipped": 0,
-  "scanned": 0,
-  "current": "",
-  "added_by_filter": {},
-  "last_newest_num": 24907
+  "skipped": 119,
+  "scanned": 120,
+  "current": "対象外をスキップ中 119通",
+  "added_by_filter": {
+    "wsj": 0,
+    "axios": 0,
+    "seekingalpha": 0
+  },
+  "last_newest_num": 24907,
+  "newest_num": 25088,
+  "scan_mode": "new",
+  "since": "2026-12-24T09:21:33.373610+00:00"
 }
