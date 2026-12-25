@@ -681,7 +681,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "🎄 Axios AM: Our changing Christmas",
       "date": "Fri, 25 Dec 2026 08:10:50 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "2a2ed1bde7bf0cfd5b06270d57bca6659cb5ec2cf767c7a454850c476cc6ac95.json"
     },
     {
