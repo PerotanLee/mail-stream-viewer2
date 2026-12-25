@@ -676,6 +676,24 @@
       "file": "7f9a5bbcc233ce0988a9a090cdf9dbc4a038b7ad2cfeff1747a4f7a6a926352a.json"
     },
     {
+      "id": "2a2ed1bde7bf0cfd5b06270d57bca6659cb5ec2cf767c7a454850c476cc6ac95",
+      "uid": "435013.tJaEh0mZoCCQ57SGaTuex2y5QJdruk,QyEY3H8zqyn0=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🎄 Axios AM: Our changing Christmas",
+      "date": "Fri, 25 Dec 2026 08:10:50 -0500",
+      "is_read": false,
+      "file": "2a2ed1bde7bf0cfd5b06270d57bca6659cb5ec2cf767c7a454850c476cc6ac95.json"
+    },
+    {
+      "id": "78cc5cc2275eb3c819354ffea7539246c781fd64d064c39e65858eaf977af4aa",
+      "uid": "434986.eWPD0Gt,uKHS,XH+GCga2H+CQ3jxTn3nfUmu4KBCZpk=",
+      "from_addr": "Seeking Alpha Quiz <subscriptions@seekingalpha.com>",
+      "subject": "Investment News Quiz - Friday, Dec. 25",
+      "date": "Fri, 25 Dec 2026 05:04:04 -0500",
+      "is_read": false,
+      "file": "78cc5cc2275eb3c819354ffea7539246c781fd64d064c39e65858eaf977af4aa.json"
+    },
+    {
       "id": "5bde12bb756f40e8423b5744da2fbc4a2cb3a39529fa184ef1e936b60befcb98",
       "uid": "433530.XoB2x3P+Z+4ocAi5gQnIlyC0i5rtjtkz6+9jrIKhp0Y=",
       "from_addr": "Seeking Alpha <subscriptions@seekingalpha.com>",
@@ -712,15 +730,6 @@
       "file": "a8c84794c3e0aa5da08054b135d9bf0e71cd7b0de23a237dcd83655ce699a6a4.json"
     },
     {
-      "id": "45c589bdadf851b9639ab97b0da3aa0e242836cc896c018ba7cc6d828f3d5029",
-      "uid": "433494.GWq5SWUkjlzGTlNL35RnqA4uj1atW0liPlVHYdWhWzc=",
-      "from_addr": "The Wall Street Journal <WallStreetJournal@em.wsj.com>",
-      "subject": "Thanks For Another Headline Year",
-      "date": "Fri, 18 Dec 2026 16:04:23 +0000",
-      "is_read": true,
-      "file": "45c589bdadf851b9639ab97b0da3aa0e242836cc896c018ba7cc6d828f3d5029.json"
-    },
-    {
       "id": "48397902e9d26a139b3efddd94e4729b74e8950ba3f34dfc3556bb0fb6402fa4",
       "uid": "433505.ktqXUOVoHg99li,A3oWfu8i5QLyvf,GJs4,vc6+pgGc=",
       "from_addr": "WSJ Homes <wsj-homes@interactive.wsj.com>",
@@ -737,141 +746,6 @@
       "date": "Fri, 18 Dec 2026 15:09:39 -0500",
       "is_read": true,
       "file": "a65c78537f3870d8432feff7f80e902b8caa10fb4a1cd1aee197fd466fc00237.json"
-    },
-    {
-      "id": "dc9718f6e737b57edde3b96eaa9b2e12acb5664d0a788c22ac87dbc191530101",
-      "uid": "433499.oiLJ,ve4pLE9GNjls0IwVB4eW0g9Fu9WShBr0nlb,fc=",
-      "from_addr": "Axios <newsletters@email.axios.com>",
-      "subject": "🏛️ Rep. Rosa DeLauro on “The Axios Show”",
-      "date": "Fri, 18 Dec 2026 13:31:35 -0500",
-      "is_read": true,
-      "file": "dc9718f6e737b57edde3b96eaa9b2e12acb5664d0a788c22ac87dbc191530101.json"
-    },
-    {
-      "id": "f6b5153eee5dbf8e31bdf0cadbb22fe3b4262c37d63b4437cde5843164e4b764",
-      "uid": "433497.R7mZKUdlETmeGbc7hzZcrq1Vxd6TV6AT3pzu4tzuy3w=",
-      "from_addr": "Axios Macro <macro@axios.com>",
-      "subject": "🔭 Prediction whiff",
-      "date": "Fri, 18 Dec 2026 12:03:17 -0500",
-      "is_read": true,
-      "file": "f6b5153eee5dbf8e31bdf0cadbb22fe3b4262c37d63b4437cde5843164e4b764.json"
-    },
-    {
-      "id": "20d6c9293582b8042360215ce39a9c9b29465571f335408469bbe348b213c6c9",
-      "uid": "433486.A61takLleBWDlQHN27US967lFsneiUXkWTNKMGv,ifc=",
-      "from_addr": "Dan Primack <dan@axios.com>",
-      "subject": "Axios Pro Rata: $5 trillion year",
-      "date": "Fri, 18 Dec 2026 09:46:53 -0500",
-      "is_read": true,
-      "file": "20d6c9293582b8042360215ce39a9c9b29465571f335408469bbe348b213c6c9.json"
-    },
-    {
-      "id": "7ee4a3fa78b0dff06a30780c3d690196cdf4964056040343e51032ef138b4459",
-      "uid": "433484.s8PdAuSsj,lpLcfyB97KLa+Q+mA8Cyy1I+Fc8l9W5wA=",
-      "from_addr": "Axios AI+ <ai.plus@axios.com>",
-      "subject": "🚲 Tandem AI",
-      "date": "Fri, 18 Dec 2026 09:28:17 -0500",
-      "is_read": true,
-      "file": "7ee4a3fa78b0dff06a30780c3d690196cdf4964056040343e51032ef138b4459.json"
-    },
-    {
-      "id": "e291c6a960ea8c812c079d7fc510f48c77165db7425966afc470b43cc3f80300",
-      "uid": "433482.,2yLzFsBG6wDYjaSeDhkwVD0BrOCJS,ZqZDPRr+lq+c=",
-      "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
-      "subject": "Jason Zweig: Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
-      "date": "Fri, 18 Dec 2026 09:15:19 -0500",
-      "is_read": false,
-      "file": "e291c6a960ea8c812c079d7fc510f48c77165db7425966afc470b43cc3f80300.json"
-    },
-    {
-      "id": "dc3941ede1433927bedcb18790862279f6f81182ccd3d3b427d0b1647fcef0fb",
-      "uid": "433479.9XmOGiCadwjgJ7eIVnBFTCyZdZBYRwXE2uS9,LiT0Qs=",
-      "from_addr": "\"Dawn Gilbertson, WSJ\" <access@interactive.wsj.com>",
-      "subject": "WSJ Travel: Tips to Smooth Holiday Travels 😥",
-      "date": "Fri, 18 Dec 2026 08:31:07 -0500",
-      "is_read": false,
-      "file": "dc3941ede1433927bedcb18790862279f6f81182ccd3d3b427d0b1647fcef0fb.json"
-    },
-    {
-      "id": "cb451be746777a34ab037d1afc27fbed1fbef8d192cccac9f95a4eeaa0c4f7f1",
-      "uid": "433476.QGW+wEQAVshDOJKSdd3QdeK3,APw4ngVOyveS+CLiew=",
-      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
-      "subject": "Move Over Barbenheimer, Here Comes Dunesday",
-      "date": "Fri, 18 Dec 2026 07:48:51 -0500",
-      "is_read": true,
-      "file": "cb451be746777a34ab037d1afc27fbed1fbef8d192cccac9f95a4eeaa0c4f7f1.json"
-    },
-    {
-      "id": "ed17fa4ce01c6b552d86d5a9f7731f7710bb78ae01f161b81b285ca7f8d759e1",
-      "uid": "433475.U+taFmYkelobylMjI1o1aWRq,pBefBXdIR4fE7cUQU0=",
-      "from_addr": "Axios Markets <markets@axios.com>",
-      "subject": "🏠 Bleak housing",
-      "date": "Fri, 18 Dec 2026 07:28:49 -0500",
-      "is_read": true,
-      "file": "ed17fa4ce01c6b552d86d5a9f7731f7710bb78ae01f161b81b285ca7f8d759e1.json"
-    },
-    {
-      "id": "0ce01ac8a715c7ba17c0a6b8c53ae4242f5d38d9fb2059b524d7449fdbb5bcfb",
-      "uid": "433473.+F9GOhS+mJxnfeNJ9aFcUwkXS8kQQt73HryxD0pIuf4=",
-      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
-      "subject": "WSJ Politics: What Tucker Carlson’s AmericaFest Absence Says About MAGA",
-      "date": "Fri, 18 Dec 2026 07:08:21 -0500",
-      "is_read": true,
-      "file": "0ce01ac8a715c7ba17c0a6b8c53ae4242f5d38d9fb2059b524d7449fdbb5bcfb.json"
-    },
-    {
-      "id": "0fcb878dec679b6f5915d1b058ba23d8c8841c8ac01602e70d821aaa71c203e5",
-      "uid": "433465.SLNEOKtYlitK59ot81jOxqX6d,0R1Oq6WOQftsekUaE=",
-      "from_addr": "Seeking Alpha <subscriptions@seekingalpha.com>",
-      "subject": "See what’s moving the markets this week",
-      "date": "Fri, 18 Dec 2026 06:50:50 -0500",
-      "is_read": true,
-      "file": "0fcb878dec679b6f5915d1b058ba23d8c8841c8ac01602e70d821aaa71c203e5.json"
-    },
-    {
-      "id": "38e3d2032b2a6578f6e813a2ad3ed083272d56df12f4c435b56724ffb028ad1f",
-      "uid": "433463.5CZRTFDs+L7HBAvVNFuHdJQ5W1wXS9Qkuq2Zhtm8FSs=",
-      "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
-      "subject": "🏚️ Markets A.M.: Housing Looks Awful. These Housing-Related Stocks Don’t.",
-      "date": "Fri, 18 Dec 2026 06:46:51 -0500",
-      "is_read": true,
-      "file": "38e3d2032b2a6578f6e813a2ad3ed083272d56df12f4c435b56724ffb028ad1f.json"
-    },
-    {
-      "id": "0380c140ef60cdc0b86433d884a9e0554a8dbe707eab48eb62767339129c932b",
-      "uid": "433459.MnFvzHHIWSZenkThdQUt73RGcA761JWmr6SFFeuKKSA=",
-      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
-      "subject": "Cheap Stocks Are Now More Expensive Than Expensive Stocks",
-      "date": "Fri, 18 Dec 2026 06:30:43 -0500",
-      "is_read": true,
-      "file": "0380c140ef60cdc0b86433d884a9e0554a8dbe707eab48eb62767339129c932b.json"
-    },
-    {
-      "id": "9628ff448f15d0a26f180ecbda94178bfe6684c8882c6c6fd313749bf41c9dc8",
-      "uid": "433454.+wQZUCYJ,qODUU1HtC5+EHP+N5U+XkLPBwh0X9pmxnc=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: China’s Upper Hand in the Chip Export Wars",
-      "date": "Fri, 18 Dec 2026 06:17:36 -0500",
-      "is_read": true,
-      "file": "9628ff448f15d0a26f180ecbda94178bfe6684c8882c6c6fd313749bf41c9dc8.json"
-    },
-    {
-      "id": "25055694a091fe91a7a6f6a0646faae7af014c5cd716fb201c47f4a712dfb78c",
-      "uid": "433445.RuKnza1sJ4TltGAIRWh5iiUVEjP22IKhW0HtB8rDX08=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🫣 Axios AM: AI's rough ramp-up",
-      "date": "Fri, 18 Dec 2026 05:58:20 -0500",
-      "is_read": true,
-      "file": "25055694a091fe91a7a6f6a0646faae7af014c5cd716fb201c47f4a712dfb78c.json"
-    },
-    {
-      "id": "31ef7381f0a6e8552283ae2ab31b07e989e2f7fc40202383660f3142d6aabf5a",
-      "uid": "433429.oTiJcGsRzdIFrMawxA5qvP1UguD9woGXqSFemfN8DAQ=",
-      "from_addr": "Seeking Alpha Quiz <subscriptions@seekingalpha.com>",
-      "subject": "Investment News Quiz - Friday, Dec. 18",
-      "date": "Fri, 18 Dec 2026 05:03:59 -0500",
-      "is_read": false,
-      "file": "31ef7381f0a6e8552283ae2ab31b07e989e2f7fc40202383660f3142d6aabf5a.json"
     }
   ]
 }
