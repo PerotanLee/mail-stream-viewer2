@@ -393,7 +393,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "⚠️ Axios AM: We're not ready",
       "date": "Thu, 24 Dec 2026 06:41:15 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "c1ff9fdca7dfb659b6d71f678171cd94fafb57d18a5277343fa9ea5ff2fd1b07.json"
     },
     {
