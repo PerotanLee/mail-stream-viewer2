@@ -478,49 +478,40 @@
       "file": "482ee39478dc5cd52021663b4c18f55611aa43f9ad182519373787532e840987.json"
     },
     {
-      "id": "5a1ed7767ca3ec91d8384dc63a92afdc3c052d17a95396e67036525f2b239059",
-      "uid": "433674.M9SKm3gF0EHeO,v07636Mc0u1tnGV9PCbIj4wSNvxmk=",
+      "id": "32545064aecc0724d4d05da8c1777833fa30163165c5adadf4a4d9655402eac7",
+      "uid": "435163.dD+41HMEElQ4CicDAKy1DsSfWfRCraV6BOfuYQ41mtU=",
       "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "My 2027 Outlook: 6 Stocks I Would Buy As The Market Changes",
-      "date": "Sat, 19 Dec 2026 16:07:22 -0500",
+      "subject": "Trump Struck Twice On A Saturday; A Cuba Weekend Could Be Coming Next",
+      "date": "Sat, 26 Dec 2026 16:07:58 -0500",
       "is_read": false,
-      "file": "5a1ed7767ca3ec91d8384dc63a92afdc3c052d17a95396e67036525f2b239059.json"
+      "file": "32545064aecc0724d4d05da8c1777833fa30163165c5adadf4a4d9655402eac7.json"
     },
     {
-      "id": "e92e7c650b0cee98f537a8ae3d26d8ecf70cef22f2c7042a975f0e87e93e0bfa",
-      "uid": "433668.xFeI8SGCClyOTupcu0GJjfAX045MOPv6xr8sO0UzPBs=",
+      "id": "585155a0e59d8cb49cfc3a019c08303b1a1e6b6b468f722edf33431f670eaac8",
+      "uid": "435156.vgyYVMkWyBKEx9ITCEtsgJEB1gWnLDsynUYjOyyc75c=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "⚡️ Axios AM: AI zaps Congress",
+      "date": "Sat, 26 Dec 2026 08:34:54 -0500",
+      "is_read": false,
+      "file": "585155a0e59d8cb49cfc3a019c08303b1a1e6b6b468f722edf33431f670eaac8.json"
+    },
+    {
+      "id": "16ea72942692a86083482790a653c673b64402dc7717513335c144f1468f5c9d",
+      "uid": "435153.ED7iRTkTF4CXoVdZwLxLCoBHSYDUBoBl,jOTWNE3hCc=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: Why Companies Keep Raising Prices",
+      "date": "Sat, 26 Dec 2026 07:07:40 -0500",
+      "is_read": false,
+      "file": "16ea72942692a86083482790a653c673b64402dc7717513335c144f1468f5c9d.json"
+    },
+    {
+      "id": "edd6b04ca3e65a518c102a9fcb46dc3850e0b655daf76e0b8697ae86023e1727",
+      "uid": "435151.bcrWQR,nRLC4EzZSSFlv8oRpvmUkHLfpvRhSitWLcT8=",
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
       "subject": "What Moved Markets This Week",
-      "date": "Sat, 19 Dec 2026 14:31:05 -0500",
-      "is_read": true,
-      "file": "e92e7c650b0cee98f537a8ae3d26d8ecf70cef22f2c7042a975f0e87e93e0bfa.json"
-    },
-    {
-      "id": "b2b0ab6aeb495432394f5627ee5c27c59ca116f6ce5a6172d5be89c8b0711c32",
-      "uid": "433667.v2AEhVjQtZVFrtzuvNo656rZ+ynrcQH1CXOz3VL1yg8=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🚀 America's next top cities",
-      "date": "Sat, 19 Dec 2026 14:30:58 -0500",
-      "is_read": true,
-      "file": "b2b0ab6aeb495432394f5627ee5c27c59ca116f6ce5a6172d5be89c8b0711c32.json"
-    },
-    {
-      "id": "2fd5d2bf72dc56b03b58bebd840c10282f39e3875046a014d591c4304d7b58c6",
-      "uid": "433663.bTjQw1G7+SHkrWvbMgMy6OtCg7VcPdwnVPct,EDRzKc=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "👯 Axios AM: Your AI double",
-      "date": "Sat, 19 Dec 2026 09:32:11 -0500",
-      "is_read": true,
-      "file": "2fd5d2bf72dc56b03b58bebd840c10282f39e3875046a014d591c4304d7b58c6.json"
-    },
-    {
-      "id": "f71b22b88c25e77dce8dd0466f8ee4b325e2c8db98b045f35738fff2fd3b7a34",
-      "uid": "433657.cHcsjIqT6Phg8t4q,rWEEcxs8Nst,nruMxpKeWLvUYQ=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: The Great CEO Cyber Freakout",
-      "date": "Sat, 19 Dec 2026 07:03:35 -0500",
-      "is_read": true,
-      "file": "f71b22b88c25e77dce8dd0466f8ee4b325e2c8db98b045f35738fff2fd3b7a34.json"
+      "date": "Sat, 26 Dec 2026 06:56:18 -0500",
+      "is_read": false,
+      "file": "edd6b04ca3e65a518c102a9fcb46dc3850e0b655daf76e0b8697ae86023e1727.json"
     },
     {
       "id": "f3cb234ab1d00c63e7a26001c145ca6451ff59181c5e358cfc260ec9f2ffe0be",
