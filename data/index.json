@@ -690,7 +690,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "🍿 Axios PM: Movies' big year",
       "date": "Fri, 25 Dec 2026 15:00:55 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "3e34ef16abff728f3bc2caaf51b81d1fa4b4a47a05455b81d7b9ca4a3a4396b4.json"
     },
     {
