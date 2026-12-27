@@ -447,7 +447,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "🤖 Axios AM: AI stops waiting",
       "date": "Sun, 27 Dec 2026 09:13:49 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "0782e4d25d7564a443661284478b476ae1f07c439f422a2be484fa934146b407.json"
     },
     {
