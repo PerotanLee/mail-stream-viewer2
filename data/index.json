@@ -546,7 +546,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "🇨🇺 Axios PM: \"We're not finished\"",
       "date": "Mon, 28 Dec 2026 14:54:13 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "dea3cdfb11ff8d14d4a58b67f9e7536bf5626b6ae040cde81c7570ed9932e639.json"
     },
     {
