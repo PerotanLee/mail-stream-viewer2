@@ -1,19 +1,19 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=25580 from=Must Reads <account@seekingalpha.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-28T22:07:05.074740+00:00",
-  "added": 0,
+  "updated_at": "2026-12-28T22:07:06.795613+00:00",
+  "added": 1,
   "skipped": 6,
   "scanned": 7,
-  "current": "Must Reads <account@seekingalpha.com>",
+  "current": "Make Your Portfolio Generate +10% Yield In 2027",
   "added_by_filter": {
     "wsj": 0,
     "axios": 0,
-    "seekingalpha": 0
+    "seekingalpha": 1
   },
   "last_newest_num": 25572,
   "newest_num": 25586,
