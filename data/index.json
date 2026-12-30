@@ -213,7 +213,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "💥 Axios AM: \"Taste for blood\"",
       "date": "Tue, 29 Dec 2026 05:32:22 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "f64a6a1883474c1bc6a9a4d6f4e31a0d19689d8713b3b738bb5bd14e0959a7fc.json"
     },
     {
