@@ -1,18 +1,18 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=25775 from=Mike Allen <mike@axios.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-30T12:12:22.733650+00:00",
-  "added": 3,
+  "updated_at": "2026-12-30T12:12:24.598408+00:00",
+  "added": 4,
   "skipped": 4,
   "scanned": 8,
-  "current": "Mike Allen <mike@axios.com>",
+  "current": "😵‍💫 Axios AM: America's dizzying year",
   "added_by_filter": {
     "wsj": 3,
-    "axios": 0,
+    "axios": 1,
     "seekingalpha": 0
   },
   "last_newest_num": 25752,
