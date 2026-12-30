@@ -154,6 +154,69 @@
       "file": "b139bf02319b0d5daaaf7256fbffd6192b5cc206fe3a9e0fd704ce7383b13061.json"
     },
     {
+      "id": "3d400ef8e27e44ba6120a70d79dc8cabe2226428b79b31789c198f1d5c9ccdaa",
+      "uid": "435541.+A8clqoFYCMD86I4qZlti6027Q5XTOYl+kpg5+clmN8=",
+      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
+      "subject": "Today's Wall Street Journal Print Edition",
+      "date": "Tue, 29 Dec 2026 19:09:45 +1100",
+      "is_read": false,
+      "file": "3d400ef8e27e44ba6120a70d79dc8cabe2226428b79b31789c198f1d5c9ccdaa.json"
+    },
+    {
+      "id": "ca53577f90eed79806717bdf886d120df2589ea7389ea1b355cf6dbeb6d8acfa",
+      "uid": "435606.U4Ms8HveS+DtL8n9dDIJsjPn7NEdgh0qIVa2ZDhdSuk=",
+      "from_addr": "Must Reads <account@seekingalpha.com>",
+      "subject": "3 Monthly Dividend REITs To Earn High Passive Income In 2027",
+      "date": "Tue, 29 Dec 2026 16:06:27 -0500",
+      "is_read": false,
+      "file": "ca53577f90eed79806717bdf886d120df2589ea7389ea1b355cf6dbeb6d8acfa.json"
+    },
+    {
+      "id": "2c2f379ce4138421fba82900d8c8f2014ceb52e0bee2e9ad8b937a4c4b259e49",
+      "uid": "435595.tdV5REiuehnsB7IGTcMQawtLtUOmeeL9GoIdR4J03RA=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🕶️ Axios PM: How to PTO-max",
+      "date": "Tue, 29 Dec 2026 15:00:34 -0500",
+      "is_read": false,
+      "file": "2c2f379ce4138421fba82900d8c8f2014ceb52e0bee2e9ad8b937a4c4b259e49.json"
+    },
+    {
+      "id": "1290068260034802ff82a87d02714431b360ba8eeb7011214a125c8b3d30dbe6",
+      "uid": "435585.ffi0kD4IQEJK3dPYFU9TJ3+gLXKyRwbK6GCesdVU0Lc=",
+      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
+      "subject": "The Best (And Worst) Investments Of 2026",
+      "date": "Tue, 29 Dec 2026 07:45:44 -0500",
+      "is_read": false,
+      "file": "1290068260034802ff82a87d02714431b360ba8eeb7011214a125c8b3d30dbe6.json"
+    },
+    {
+      "id": "91545f29c6916260878093adaa1c3ceeb8c082aa14704fd2cacdb74a0e171c7d",
+      "uid": "435581.CwVbW+lLLAVMQoXmhm7xvPjytkDMReb,FgUU2GpEucI=",
+      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+      "subject": "Wall Street Puts Megacap Tech Stocks Back on Top",
+      "date": "Tue, 29 Dec 2026 06:52:15 -0500",
+      "is_read": false,
+      "file": "91545f29c6916260878093adaa1c3ceeb8c082aa14704fd2cacdb74a0e171c7d.json"
+    },
+    {
+      "id": "97acfc52f4c5e50ed75cc475dd0da1cd904971d47379b82f0ca9797d2cf0ebfa",
+      "uid": "435577.eetMC3Selmnj6KBpV0CCCP9Y8u2Hj6SJLvqgDJpaWr4=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: Trump Says Cuba Attack Is ‘Phase One’",
+      "date": "Tue, 29 Dec 2026 06:13:42 -0500",
+      "is_read": false,
+      "file": "97acfc52f4c5e50ed75cc475dd0da1cd904971d47379b82f0ca9797d2cf0ebfa.json"
+    },
+    {
+      "id": "f64a6a1883474c1bc6a9a4d6f4e31a0d19689d8713b3b738bb5bd14e0959a7fc",
+      "uid": "435571.ECQTPAA5VaTRXHk2gw6JQQshdubnzrzjc4g31vrxn+E=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "💥 Axios AM: \"Taste for blood\"",
+      "date": "Tue, 29 Dec 2026 05:32:22 -0500",
+      "is_read": false,
+      "file": "f64a6a1883474c1bc6a9a4d6f4e31a0d19689d8713b3b738bb5bd14e0959a7fc.json"
+    },
+    {
       "id": "828a102cc4b40f9c6741549ae1313253b5f51b958cee1894861bb57d0e7b1416",
       "uid": "435451.jqBZ,NDxggvQLfyq3UxBKJxmuLppI7gRMhJs1xgQ81o=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -161,168 +224,6 @@
       "date": "Tue, 29 Dec 2026 05:23:42 +1100",
       "is_read": true,
       "file": "828a102cc4b40f9c6741549ae1313253b5f51b958cee1894861bb57d0e7b1416.json"
-    },
-    {
-      "id": "9f25e7747d23d533c36091efe545ddbd390b02ec0241e729a4afdefd8681f37b",
-      "uid": "434170.ZUz1yfNLuve,7tooH7T8L5N8Wz3SXJLUKeML6c3BaWQ=",
-      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
-      "subject": "Today's Wall Street Journal Print Edition",
-      "date": "Tue, 22 Dec 2026 19:09:47 +1100",
-      "is_read": true,
-      "file": "9f25e7747d23d533c36091efe545ddbd390b02ec0241e729a4afdefd8681f37b.json"
-    },
-    {
-      "id": "47d4f0744b5624249f79582a11b8bb899e40fb0854f41784d791196127d8fd34",
-      "uid": "434274.rAO2vUwXSe77D3aR3fV8QwNI,BIJ81noqxI0Ix2sTSc=",
-      "from_addr": "Axios Closer <closer@axios.com>",
-      "subject": "🏛️ Silicon squeeze",
-      "date": "Tue, 22 Dec 2026 16:53:30 -0500",
-      "is_read": true,
-      "file": "47d4f0744b5624249f79582a11b8bb899e40fb0854f41784d791196127d8fd34.json"
-    },
-    {
-      "id": "5b2bee701a5106cc5d5db2f7bf2a80e0105f73027c690c03f20dc5866ebb56c4",
-      "uid": "434263.Kj7PxsSplW8O6riu20NpEB5X5Jj7grw4Bx8to6e8Fko=",
-      "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "I'd Buy These 3 Beaten-Down Dividend Stocks Before 2027",
-      "date": "Tue, 22 Dec 2026 16:06:47 -0500",
-      "is_read": false,
-      "file": "5b2bee701a5106cc5d5db2f7bf2a80e0105f73027c690c03f20dc5866ebb56c4.json"
-    },
-    {
-      "id": "75c1ca9a76a9d0efb875a6269a90b14d1cf073e0ae2323ad03b3539bce0c90e8",
-      "uid": "434255.SGF3sGpJezzhkCc,Ll9FxlzISNT68JVUm8q8FOVCCPA=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🎅 Axios PM: Robo-Santa",
-      "date": "Tue, 22 Dec 2026 15:00:54 -0500",
-      "is_read": true,
-      "file": "75c1ca9a76a9d0efb875a6269a90b14d1cf073e0ae2323ad03b3539bce0c90e8.json"
-    },
-    {
-      "id": "2ac61fa115a9c380cb172c3621ee6edb65e15c1afd7d5cfaee96b36e95e5cedd",
-      "uid": "434252.qo3I6pNVzccWuzLdXN,0gCHqn7UL4o1uXgynwfYuDHM=",
-      "from_addr": "WSJ AI & Business <access@interactive.wsj.com>",
-      "subject": "2027’s AI Answers",
-      "date": "Tue, 22 Dec 2026 12:06:06 -0500",
-      "is_read": true,
-      "file": "2ac61fa115a9c380cb172c3621ee6edb65e15c1afd7d5cfaee96b36e95e5cedd.json"
-    },
-    {
-      "id": "6a76834e10ce153818825db1149993083f2f4442fc7ba15b2748193122bbe654",
-      "uid": "434250.igvWiSY8Ng077dsUuQM3EQplrursFc,ozby02WVZ6Yg=",
-      "from_addr": "Axios Macro <macro@axios.com>",
-      "subject": "🤖 AI's stealth drag",
-      "date": "Tue, 22 Dec 2026 11:58:23 -0500",
-      "is_read": true,
-      "file": "6a76834e10ce153818825db1149993083f2f4442fc7ba15b2748193122bbe654.json"
-    },
-    {
-      "id": "fad2cc415df825f5c040cf8b465957791585c7c39895b9bbf782074b3b3ef91e",
-      "uid": "434245.x56GkBDMxulfT+qTB+cXlBOpbMmCVVQcxqvjCSXq9lE=",
-      "from_addr": "Dan Primack <dan@axios.com>",
-      "subject": "🔮 Axios Pro Rata: 2027 predictions",
-      "date": "Tue, 22 Dec 2026 09:56:47 -0500",
-      "is_read": true,
-      "file": "fad2cc415df825f5c040cf8b465957791585c7c39895b9bbf782074b3b3ef91e.json"
-    },
-    {
-      "id": "518de2334833a82f5141667b5d59fef7f8cdf57862f5392c7d6bbff75f9196d1",
-      "uid": "434243.W,DsJ5gacOirdKFU0PfinHvjs6ijsN2InapebtITNrs=",
-      "from_addr": "Axios AI+ <ai.plus@axios.com>",
-      "subject": "🎭 Safety theater",
-      "date": "Tue, 22 Dec 2026 09:28:18 -0500",
-      "is_read": true,
-      "file": "518de2334833a82f5141667b5d59fef7f8cdf57862f5392c7d6bbff75f9196d1.json"
-    },
-    {
-      "id": "1be8fc3367b22beae1f8cf5b07f8f100cc89fa21ca01b73bfb740cbf53e8935f",
-      "uid": "434237.NlZdNR8,8cRCKXGlt,RW5yv8Hwgu4FCehk5KQiXQYQk=",
-      "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
-      "subject": "U.S. Raises The Great Wall Of Silicon",
-      "date": "Tue, 22 Dec 2026 07:37:46 -0500",
-      "is_read": true,
-      "file": "1be8fc3367b22beae1f8cf5b07f8f100cc89fa21ca01b73bfb740cbf53e8935f.json"
-    },
-    {
-      "id": "4c2eec9d6cfd257d39c367e20fb0bfeeb757ac67d110b3fb131aa6957bb4e73e",
-      "uid": "434236.G+Ba8MPUrBm4A+LmFHN6EnloLStQtTGHB2,49+H2C1o=",
-      "from_addr": "Axios Markets <markets@axios.com>",
-      "subject": "🛢️ Oil's new worry: a surplus",
-      "date": "Tue, 22 Dec 2026 07:28:34 -0500",
-      "is_read": true,
-      "file": "4c2eec9d6cfd257d39c367e20fb0bfeeb757ac67d110b3fb131aa6957bb4e73e.json"
-    },
-    {
-      "id": "57be3feefc629d161fea4e3c58310891cfd371c5166cb4ad456a71dcdad65ebf",
-      "uid": "434231.iksqsXD36Tk6Pc1eiS,nuPG9EPCzGKnDc0BYIieQGAk=",
-      "from_addr": "\"Damian Paletta, WSJ\" <access@interactive.wsj.com>",
-      "subject": "WSJ Politics: A Fed-Up Trump Is Looking for Credit",
-      "date": "Tue, 22 Dec 2026 07:05:14 -0500",
-      "is_read": true,
-      "file": "57be3feefc629d161fea4e3c58310891cfd371c5166cb4ad456a71dcdad65ebf.json"
-    },
-    {
-      "id": "b094da2833b125138c6e42fd7b4e3afb52856fffd7a7886a80b66b155cda1609",
-      "uid": "434230.ifh7rxyyjH1VeVo6QUSJhVMP1yQMr3UdPeH4QuCr9ns=",
-      "from_addr": "\"Lingling Wei, WSJ\" <access@interactive.wsj.com>",
-      "subject": "WSJ China: Readers Ask, I Answer",
-      "date": "Tue, 22 Dec 2026 07:04:48 -0500",
-      "is_read": true,
-      "file": "b094da2833b125138c6e42fd7b4e3afb52856fffd7a7886a80b66b155cda1609.json"
-    },
-    {
-      "id": "97c52f2eb06fd0b71d2c2ece1cf668e568477864e7217c6f9b039c9436c2e12f",
-      "uid": "434225.TcSG,eN9G38Rzwfo7bh9CA9VweO1gMFLLbQ4gb1ThPI=",
-      "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
-      "subject": "🛢️ Markets A.M.: Analysts Expect a 2027 Oil Glut. Not So Fast.",
-      "date": "Tue, 22 Dec 2026 06:40:55 -0500",
-      "is_read": true,
-      "file": "97c52f2eb06fd0b71d2c2ece1cf668e568477864e7217c6f9b039c9436c2e12f.json"
-    },
-    {
-      "id": "e3b9c5a1d790590246f9c2ca2891536245cf18b60b80ab59ae96ffa7cfadadc5",
-      "uid": "434222.PWBy26OUICOfTHX5oDj9SylbQdInlEzzGCWNxY,KkMo=",
-      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
-      "subject": "Credit Markets Lack of Enthusiasm Worries Stock Investors",
-      "date": "Tue, 22 Dec 2026 06:32:39 -0500",
-      "is_read": true,
-      "file": "e3b9c5a1d790590246f9c2ca2891536245cf18b60b80ab59ae96ffa7cfadadc5.json"
-    },
-    {
-      "id": "4fbb7db1db5b52cad8b38a7cd248752abf41d4d85746ff9fdcb9afe8ca8270a6",
-      "uid": "434220.FTuMn25IqeKn0vufJy4uYj2PSMtkMo2vAATpSZAMt2s=",
-      "from_addr": "Axios Defense <defense@axios.com>",
-      "subject": "🔮 Defense tech's 2027",
-      "date": "Tue, 22 Dec 2026 06:30:23 -0500",
-      "is_read": true,
-      "file": "4fbb7db1db5b52cad8b38a7cd248752abf41d4d85746ff9fdcb9afe8ca8270a6.json"
-    },
-    {
-      "id": "a083ab9f784158bbeea705e7ad42c1adba61529a349f698b0da63ee94bcf346e",
-      "uid": "434216.PQKZzBPOky,MdP3aD9k29J29,3LmNs4BYYBG5HT+al4=",
-      "from_addr": "\"Greg Ip, WSJ\" <access@interactive.wsj.com>",
-      "subject": "WSJ Economics: An End to Housing as an Economic Engine",
-      "date": "Tue, 22 Dec 2026 06:05:04 -0500",
-      "is_read": true,
-      "file": "a083ab9f784158bbeea705e7ad42c1adba61529a349f698b0da63ee94bcf346e.json"
-    },
-    {
-      "id": "435212f8c4248cd750749452d3f134549a0494363442278cc7e3a4277667e320",
-      "uid": "434213.r62cUyWzIS5fqtzVBrEBLmwXFR7pTCSoDx75kHnkrX4=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: Why U.S. Sanctions Are Losing Their Punch",
-      "date": "Tue, 22 Dec 2026 06:01:32 -0500",
-      "is_read": true,
-      "file": "435212f8c4248cd750749452d3f134549a0494363442278cc7e3a4277667e320.json"
-    },
-    {
-      "id": "ccec547795650474093eded38159e7fed33678e331885ac48b6ddd9cf5ffe75a",
-      "uid": "434211.+ZoT4142AqlNp9UDx3FrZ7o1mRNpOnsBcEloDclc9So=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🥊 Axios AM: Vance under siege",
-      "date": "Tue, 22 Dec 2026 05:46:47 -0500",
-      "is_read": true,
-      "file": "ccec547795650474093eded38159e7fed33678e331885ac48b6ddd9cf5ffe75a.json"
     },
     {
       "id": "f61a244652e8c498e18796e6c744a305cca4900f32fbaf23c75731cf4001fc4d",
