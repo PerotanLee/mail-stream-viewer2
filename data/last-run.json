@@ -1,15 +1,22 @@
 {
   "ok": false,
   "running": true,
-  "step": "フィルタ開始",
-  "phase": "scan",
+  "step": "本文取得 num=25793 from=Mike Allen <mike@axios.com>",
+  "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-30T20:44:35.869081+00:00",
+  "updated_at": "2026-12-30T20:44:37.954909+00:00",
   "added": 0,
-  "skipped": 0,
-  "scanned": 0,
-  "current": "",
-  "added_by_filter": {},
-  "last_newest_num": 25791
+  "skipped": 2,
+  "scanned": 3,
+  "current": "Mike Allen <mike@axios.com>",
+  "added_by_filter": {
+    "wsj": 0,
+    "axios": 0,
+    "seekingalpha": 0
+  },
+  "last_newest_num": 25791,
+  "newest_num": 25795,
+  "scan_mode": "new",
+  "since": "2026-12-30T18:40:53.739288+00:00"
 }
