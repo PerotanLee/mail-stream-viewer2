@@ -1,17 +1,17 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=25670 from=\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-30T07:31:52.092914+00:00",
-  "added": 4,
+  "updated_at": "2026-12-30T07:31:53.351433+00:00",
+  "added": 5,
   "skipped": 73,
   "scanned": 78,
-  "current": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+  "current": "The 10-Point: Trump Says Cuba Attack Is ‘Phase One’",
   "added_by_filter": {
-    "wsj": 1,
+    "wsj": 2,
     "axios": 1,
     "seekingalpha": 2
   },
