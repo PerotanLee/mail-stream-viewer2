@@ -159,7 +159,7 @@
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
       "subject": "Wall Street Breakfast - Year In Review",
       "date": "Thu, 31 Dec 2026 07:32:01 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "3ce3a7d29062cc1e1b20ce71f2cdaf93f4dc66f995fd8c3f5f97a0459400ab8b.json"
     },
     {
