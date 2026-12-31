@@ -154,6 +154,33 @@
       "file": "77b4b7e4012ab01aeb7665a93fb2527342e2e7ea6f99e53d80538201d633e8c9.json"
     },
     {
+      "id": "3b08828ef22a057d2d49445089e131ee09e7fe8877e0416d6ffa4eaabcd8dc7e",
+      "uid": "435843.mp9lmr9zzadXqaIk857CjV+VzCIjUcGeVzjyfQJ5DA4=",
+      "from_addr": "WSJ Wealth Adviser Briefing <access@interactive.wsj.com>",
+      "subject": "Democrats Taking Control of Congress to Put Critical Focus on Wall Street",
+      "date": "Thu, 31 Dec 2026 06:34:10 -0500",
+      "is_read": false,
+      "file": "3b08828ef22a057d2d49445089e131ee09e7fe8877e0416d6ffa4eaabcd8dc7e.json"
+    },
+    {
+      "id": "6db090691a6e4d81c5f3e461d952bce427823669ad1906766089f455ef4e1852",
+      "uid": "435839.u,HVvr0Nwdf+X8+6u4+4PNwU3aTRMM0zD6qI9mbmMBU=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: What You Read, Watched and Heard in 2026",
+      "date": "Thu, 31 Dec 2026 06:17:38 -0500",
+      "is_read": false,
+      "file": "6db090691a6e4d81c5f3e461d952bce427823669ad1906766089f455ef4e1852.json"
+    },
+    {
+      "id": "7c262b536ba2102d0217926847cbf9da9126eb8ca163498b3693664dc74cde3a",
+      "uid": "435837.lLOkWuL4vSARCXvb6foMB5Z4bFcVEq8dOpkGCYY5nJY=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "☀️ Axios AM: Reasons for hope",
+      "date": "Thu, 31 Dec 2026 05:45:44 -0500",
+      "is_read": false,
+      "file": "7c262b536ba2102d0217926847cbf9da9126eb8ca163498b3693664dc74cde3a.json"
+    },
+    {
       "id": "4bc3a422c9dbd8cb53420e0b659d46072caed4c85e7b93aca4651f9c76f9d3df",
       "uid": "434776.1onU3CJA7OIiP1+ExCg2uOXxpPGtuQZmOK,Gfz5D4bc=",
       "from_addr": "\"The Wall Street Journal.\" <access@interactive.wsj.com>",
@@ -215,33 +242,6 @@
       "date": "Thu, 24 Dec 2026 06:57:38 -0500",
       "is_read": true,
       "file": "60e8914c7bd4d8188e01c0ad3163f4a96219f6eed6e18559bf61b17275cae41f.json"
-    },
-    {
-      "id": "c1ff9fdca7dfb659b6d71f678171cd94fafb57d18a5277343fa9ea5ff2fd1b07",
-      "uid": "434735.f6BPRukTQYuRyqfpUz2GxBjjeo65GOXmzYPC4kwu7r0=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "⚠️ Axios AM: We're not ready",
-      "date": "Thu, 24 Dec 2026 06:41:15 -0500",
-      "is_read": true,
-      "file": "c1ff9fdca7dfb659b6d71f678171cd94fafb57d18a5277343fa9ea5ff2fd1b07.json"
-    },
-    {
-      "id": "95d04e94b1ea1ddaa11d38d7ce2c96b0b0ecdd9e02b28ae3de290c90570d76da",
-      "uid": "434732.LNjc7SRymPFUK0e7CzW,vswLkaMFqV9j8Etbp0yLfC8=",
-      "from_addr": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
-      "subject": "📊 Markets A.M.: Four Charts That Defined Investing This Year",
-      "date": "Thu, 24 Dec 2026 06:27:22 -0500",
-      "is_read": true,
-      "file": "95d04e94b1ea1ddaa11d38d7ce2c96b0b0ecdd9e02b28ae3de290c90570d76da.json"
-    },
-    {
-      "id": "f52b5edcb542ae7200d991edd47ca64ed1bfad61cc63709d8510db6782aae79e",
-      "uid": "434728.8P3xdxxLocu6n,LHETPcbwFBnRk9H,zmY4kK8989,wo=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: Trump Weighs Cuba Strikes as Advisers Debate Risks",
-      "date": "Thu, 24 Dec 2026 06:10:25 -0500",
-      "is_read": true,
-      "file": "f52b5edcb542ae7200d991edd47ca64ed1bfad61cc63709d8510db6782aae79e.json"
     },
     {
       "id": "b37db7af4fa18cc695d1eb0c3e9cc8003e18d35c2e3811c231c8d88e1fd107b7",
