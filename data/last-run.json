@@ -1,19 +1,19 @@
 {
   "ok": false,
   "running": true,
-  "step": "本文取得 num=25798 from=Must Reads <account@seekingalpha.com>",
+  "step": "本文保存",
   "phase": "retr",
   "error": "",
   "traceback": "",
-  "updated_at": "2026-12-31T07:18:28.998259+00:00",
-  "added": 0,
+  "updated_at": "2026-12-31T07:18:30.230242+00:00",
+  "added": 1,
   "skipped": 60,
   "scanned": 61,
-  "current": "Must Reads <account@seekingalpha.com>",
+  "current": "SCHD And CGDV: My Two-ETF Plan For 2027",
   "added_by_filter": {
     "wsj": 0,
     "axios": 0,
-    "seekingalpha": 0
+    "seekingalpha": 1
   },
   "last_newest_num": 25795,
   "newest_num": 25858,
