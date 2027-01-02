@@ -262,15 +262,6 @@
       "file": "32545064aecc0724d4d05da8c1777833fa30163165c5adadf4a4d9655402eac7.json"
     },
     {
-      "id": "585155a0e59d8cb49cfc3a019c08303b1a1e6b6b468f722edf33431f670eaac8",
-      "uid": "435156.vgyYVMkWyBKEx9ITCEtsgJEB1gWnLDsynUYjOyyc75c=",
-      "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "⚡️ Axios AM: AI zaps Congress",
-      "date": "Sat, 26 Dec 2026 08:34:54 -0500",
-      "is_read": true,
-      "file": "585155a0e59d8cb49cfc3a019c08303b1a1e6b6b468f722edf33431f670eaac8.json"
-    },
-    {
       "id": "cb6bbadf518be8f2f950a56fca738d934dc4e529ca89e7f9c54af0fa7f66ad3e",
       "uid": "436102.HzjX7Xj66PwTKUCbOE,3UmohWj3W1I6s9,BDcvelPYQ=",
       "from_addr": "WSJ Editors <access@interactive.wsj.com>",
@@ -278,6 +269,15 @@
       "date": "Sat, 02 Jan 2027 19:09:46 +1100",
       "is_read": true,
       "file": "cb6bbadf518be8f2f950a56fca738d934dc4e529ca89e7f9c54af0fa7f66ad3e.json"
+    },
+    {
+      "id": "01da135ab4f75d0f6fdc08bb66de573b7d4866cb1eee83ebbafc03be38c79857",
+      "uid": "436130.l1,FoTzTNIzZ,KblnQZ3C5g7lqjwXPyCw25xvhEhNzA=",
+      "from_addr": "Mike Allen <mike@axios.com>",
+      "subject": "🛟 Axios AM: Cyber survival guide",
+      "date": "Sat, 02 Jan 2027 09:14:59 -0500",
+      "is_read": false,
+      "file": "01da135ab4f75d0f6fdc08bb66de573b7d4866cb1eee83ebbafc03be38c79857.json"
     },
     {
       "id": "c4ee0be56c2c8e20fedc3b8838d76333222b7538efa4b8bd4f27f789a8456cc0",
