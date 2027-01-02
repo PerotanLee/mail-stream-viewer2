@@ -253,15 +253,6 @@
       "file": "81dd76981464825d34d7a5d8f225f3f243603f447f44fc2f871fd5093505c62a.json"
     },
     {
-      "id": "482ee39478dc5cd52021663b4c18f55611aa43f9ad182519373787532e840987",
-      "uid": "435125.u0S91gbleCWAB6V9pL+eBDg44cuNjnSHTtI58ifmazA=",
-      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
-      "subject": "Today's Wall Street Journal Print Edition",
-      "date": "Sat, 26 Dec 2026 19:09:46 +1100",
-      "is_read": true,
-      "file": "482ee39478dc5cd52021663b4c18f55611aa43f9ad182519373787532e840987.json"
-    },
-    {
       "id": "32545064aecc0724d4d05da8c1777833fa30163165c5adadf4a4d9655402eac7",
       "uid": "435163.dD+41HMEElQ4CicDAKy1DsSfWfRCraV6BOfuYQ41mtU=",
       "from_addr": "Must Reads <account@seekingalpha.com>",
@@ -280,22 +271,31 @@
       "file": "585155a0e59d8cb49cfc3a019c08303b1a1e6b6b468f722edf33431f670eaac8.json"
     },
     {
-      "id": "16ea72942692a86083482790a653c673b64402dc7717513335c144f1468f5c9d",
-      "uid": "435153.ED7iRTkTF4CXoVdZwLxLCoBHSYDUBoBl,jOTWNE3hCc=",
-      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
-      "subject": "The 10-Point: Why Companies Keep Raising Prices",
-      "date": "Sat, 26 Dec 2026 07:07:40 -0500",
-      "is_read": true,
-      "file": "16ea72942692a86083482790a653c673b64402dc7717513335c144f1468f5c9d.json"
+      "id": "cb6bbadf518be8f2f950a56fca738d934dc4e529ca89e7f9c54af0fa7f66ad3e",
+      "uid": "436102.HzjX7Xj66PwTKUCbOE,3UmohWj3W1I6s9,BDcvelPYQ=",
+      "from_addr": "WSJ Editors <access@interactive.wsj.com>",
+      "subject": "Today's Wall Street Journal Print Edition",
+      "date": "Sat, 02 Jan 2027 19:09:46 +1100",
+      "is_read": false,
+      "file": "cb6bbadf518be8f2f950a56fca738d934dc4e529ca89e7f9c54af0fa7f66ad3e.json"
     },
     {
-      "id": "edd6b04ca3e65a518c102a9fcb46dc3850e0b655daf76e0b8697ae86023e1727",
-      "uid": "435151.bcrWQR,nRLC4EzZSSFlv8oRpvmUkHLfpvRhSitWLcT8=",
+      "id": "c4ee0be56c2c8e20fedc3b8838d76333222b7538efa4b8bd4f27f789a8456cc0",
+      "uid": "436122.F8GK3kcsw7Ebq2DPMij8tUtcMM29qkudVa4,6CohaOA=",
+      "from_addr": "\"Emma Tucker, WSJ\" <access@interactive.wsj.com>",
+      "subject": "The 10-Point: Iran War Reignites",
+      "date": "Sat, 02 Jan 2027 07:14:19 -0500",
+      "is_read": false,
+      "file": "c4ee0be56c2c8e20fedc3b8838d76333222b7538efa4b8bd4f27f789a8456cc0.json"
+    },
+    {
+      "id": "e8b5ef60b24c636ed82b2a5f79f618ca83d3a547c5d0fd835158e6752757a12a",
+      "uid": "436119.RHVTLl8qnG9R+s,Y9yEzZfrsOVGZuFekIJ1Lwu8vMAY=",
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
       "subject": "What Moved Markets This Week",
-      "date": "Sat, 26 Dec 2026 06:56:18 -0500",
-      "is_read": true,
-      "file": "edd6b04ca3e65a518c102a9fcb46dc3850e0b655daf76e0b8697ae86023e1727.json"
+      "date": "Sat, 02 Jan 2027 06:53:20 -0500",
+      "is_read": false,
+      "file": "e8b5ef60b24c636ed82b2a5f79f618ca83d3a547c5d0fd835158e6752757a12a.json"
     },
     {
       "id": "e6f8e8a7596ab95a08b0d3f4418eb31c665ab42c9f2ad90a86450a42ab28dd63",
