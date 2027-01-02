@@ -393,7 +393,7 @@
       "from_addr": "Mike Allen <mike@axios.com>",
       "subject": "🔮 Axios AM: What 2027 rides on",
       "date": "Fri, 01 Jan 2027 07:52:26 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "57ea682335addcdc6c5f5577ed199814078100eb2c56b1b31d05a1744da9aa48.json"
     },
     {
