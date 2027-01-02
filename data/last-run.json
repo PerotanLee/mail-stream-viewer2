@@ -1,15 +1,22 @@
 {
   "ok": false,
   "running": true,
-  "step": "フィルタ開始",
-  "phase": "scan",
+  "step": "保存",
+  "phase": "save",
   "error": "",
   "traceback": "",
-  "updated_at": "2027-01-02T04:32:19.698406+00:00",
+  "updated_at": "2027-01-02T04:32:21.538348+00:00",
   "added": 0,
-  "skipped": 0,
-  "scanned": 0,
+  "skipped": 4,
+  "scanned": 4,
   "current": "",
-  "added_by_filter": {},
-  "last_newest_num": 26092
+  "added_by_filter": {
+    "wsj": 0,
+    "axios": 0,
+    "seekingalpha": 0
+  },
+  "last_newest_num": 26092,
+  "newest_num": 26096,
+  "scan_mode": "new",
+  "since": "2027-01-02T03:41:46.787051+00:00"
 }
