@@ -294,7 +294,7 @@
       "from_addr": "Wall Street Breakfast <account@seekingalpha.com>",
       "subject": "What Moved Markets This Week",
       "date": "Sat, 02 Jan 2027 06:53:20 -0500",
-      "is_read": false,
+      "is_read": true,
       "file": "e8b5ef60b24c636ed82b2a5f79f618ca83d3a547c5d0fd835158e6752757a12a.json"
     },
     {
