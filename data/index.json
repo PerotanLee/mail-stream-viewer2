@@ -361,40 +361,49 @@
       "file": "a7cf3105926006cb0394a9f2298fe96cb8a3a0b45eb6b3c86374ed32bfd619e8.json"
     },
     {
-      "id": "b62192288de55dc4f52302ddc647bfc0c906d9a00eabdfb485e7bd58e4aa9d08",
-      "uid": "435034.X4rol8GV0ravWjEIPzkShrLj8BvrANDW416dHi84iTA=",
+      "id": "cebb089389f5f3c705081c922aece9e1f67771f2806fefec37ead490aed31e6d",
+      "uid": "436032.vcXLSMfD+AljTi7lQsdnnoKfjurzTSOVbYvJJKb6FC0=",
       "from_addr": "Must Reads <account@seekingalpha.com>",
-      "subject": "Micron: Don't Believe The Pricing Projections",
-      "date": "Fri, 25 Dec 2026 16:06:35 -0500",
+      "subject": "Nike: Being 'More Inclusive' Damaged The Brand",
+      "date": "Fri, 01 Jan 2027 16:07:18 -0500",
       "is_read": false,
-      "file": "b62192288de55dc4f52302ddc647bfc0c906d9a00eabdfb485e7bd58e4aa9d08.json"
+      "file": "cebb089389f5f3c705081c922aece9e1f67771f2806fefec37ead490aed31e6d.json"
     },
     {
-      "id": "3e34ef16abff728f3bc2caaf51b81d1fa4b4a47a05455b81d7b9ca4a3a4396b4",
-      "uid": "435026.GBz67Jjy,SuLaEwXNGHDyZ7U7EjkKy5pOSVYYIIxLTA=",
+      "id": "80337f6519b6122c05cd64fb575e3351c17624e4c1226367316bd283e3749a35",
+      "uid": "436029.MW3aqOHyb1FaeI697jRJcqwsVbFg+75WX5Uv2viuu7g=",
       "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🍿 Axios PM: Movies' big year",
-      "date": "Fri, 25 Dec 2026 15:00:55 -0500",
-      "is_read": true,
-      "file": "3e34ef16abff728f3bc2caaf51b81d1fa4b4a47a05455b81d7b9ca4a3a4396b4.json"
+      "subject": "🔥 Axios PM: Hot 2027 trends",
+      "date": "Fri, 01 Jan 2027 15:39:39 -0500",
+      "is_read": false,
+      "file": "80337f6519b6122c05cd64fb575e3351c17624e4c1226367316bd283e3749a35.json"
     },
     {
-      "id": "2a2ed1bde7bf0cfd5b06270d57bca6659cb5ec2cf767c7a454850c476cc6ac95",
-      "uid": "435013.tJaEh0mZoCCQ57SGaTuex2y5QJdruk,QyEY3H8zqyn0=",
+      "id": "11636663abd83faf1a80e034909b0ec4cb5c362623133905d3ac746e7b9128dd",
+      "uid": "436025.PTHuw4VLnbjo9L47MZlEeusqAkGjVNIH+blVmscdG+0=",
+      "from_addr": "Media Trends Executive <mediatrends-executive@axios.com>",
+      "subject": "Start 2027 with a year of exclusive insights",
+      "date": "Fri, 01 Jan 2027 14:00:16 -0500",
+      "is_read": false,
+      "file": "11636663abd83faf1a80e034909b0ec4cb5c362623133905d3ac746e7b9128dd.json"
+    },
+    {
+      "id": "57ea682335addcdc6c5f5577ed199814078100eb2c56b1b31d05a1744da9aa48",
+      "uid": "436019.SYFVTo5ePSsWNyFKmyhmDRDkZTi3ryzduP8b4jk1Ids=",
       "from_addr": "Mike Allen <mike@axios.com>",
-      "subject": "🎄 Axios AM: Our changing Christmas",
-      "date": "Fri, 25 Dec 2026 08:10:50 -0500",
-      "is_read": true,
-      "file": "2a2ed1bde7bf0cfd5b06270d57bca6659cb5ec2cf767c7a454850c476cc6ac95.json"
+      "subject": "🔮 Axios AM: What 2027 rides on",
+      "date": "Fri, 01 Jan 2027 07:52:26 -0500",
+      "is_read": false,
+      "file": "57ea682335addcdc6c5f5577ed199814078100eb2c56b1b31d05a1744da9aa48.json"
     },
     {
-      "id": "78cc5cc2275eb3c819354ffea7539246c781fd64d064c39e65858eaf977af4aa",
-      "uid": "434986.eWPD0Gt,uKHS,XH+GCga2H+CQ3jxTn3nfUmu4KBCZpk=",
+      "id": "e60fbbfd2ef03ffe8dd58304c3600f6979b6f9a1c8a526a7a25543662f4ea9e7",
+      "uid": "436001.3lZjCGhAZ1K6yKePUE0i,e+hBRNHBy9HBiKYWKnbU7I=",
       "from_addr": "Seeking Alpha Quiz <subscriptions@seekingalpha.com>",
-      "subject": "Investment News Quiz - Friday, Dec. 25",
-      "date": "Fri, 25 Dec 2026 05:04:04 -0500",
+      "subject": "Investment News Quiz - Friday, Jan. 1",
+      "date": "Fri, 01 Jan 2027 05:04:30 -0500",
       "is_read": false,
-      "file": "78cc5cc2275eb3c819354ffea7539246c781fd64d064c39e65858eaf977af4aa.json"
+      "file": "e60fbbfd2ef03ffe8dd58304c3600f6979b6f9a1c8a526a7a25543662f4ea9e7.json"
     }
   ]
 }
